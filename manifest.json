@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-06T21:29:39.196Z",
+  "generatedAt": "2026-12-06T21:46:22.413Z",
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
@@ -960,6 +960,78 @@
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/models/item/medicine_table.json"
     },
     {
+      "path": "kubejs/assets/lehavre/font/consolab.ttf",
+      "size": 391756,
+      "sha1": "3339b90308996c977a9751be34a07db2da099e78",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/font/consolab.ttf"
+    },
+    {
+      "path": "kubejs/assets/lehavre/font/hud.json",
+      "size": 167,
+      "sha1": "50639fe00896d55ddfb6f344278fdf96e27b5206",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/font/hud.json"
+    },
+    {
+      "path": "kubejs/assets/lehavre/font/mono.json",
+      "size": 167,
+      "sha1": "bae2531c0d611427cecc3e29f31f916631ee645c",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/font/mono.json"
+    },
+    {
+      "path": "kubejs/assets/lehavre/font/segoeuib.ttf",
+      "size": 947364,
+      "sha1": "03c72b4c7259dfe7457faca8888e4ef37babd330",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/font/segoeuib.ttf"
+    },
+    {
+      "path": "kubejs/assets/lehavre/textures/gui/badge_amber.png",
+      "size": 1196,
+      "sha1": "063b6d2fb03014d1b603cc177a3f24a42bccb535",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/textures/gui/badge_amber.png"
+    },
+    {
+      "path": "kubejs/assets/lehavre/textures/gui/badge_emerald.png",
+      "size": 1114,
+      "sha1": "08041c0dc05333b1c0e157090c10a55f755217cc",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/textures/gui/badge_emerald.png"
+    },
+    {
+      "path": "kubejs/assets/lehavre/textures/gui/header_bar.png",
+      "size": 5413,
+      "sha1": "75c5f492990a848bc786275e67641f1bdf58c7bf",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/textures/gui/header_bar.png"
+    },
+    {
+      "path": "kubejs/assets/lehavre/textures/gui/panel_card.png",
+      "size": 8459,
+      "sha1": "6046bce708633e661724867ec842d5411ec87146",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/textures/gui/panel_card.png"
+    },
+    {
+      "path": "kubejs/assets/lehavre/textures/gui/panel_card_emerald.png",
+      "size": 6453,
+      "sha1": "c2be1a91b1913a3ac5f41d933138e984cb03f617",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/textures/gui/panel_card_emerald.png"
+    },
+    {
+      "path": "kubejs/assets/lehavre/textures/gui/panel_main.png",
+      "size": 38718,
+      "sha1": "cb10f46f284d895e4e14db17a97975400a870668",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/textures/gui/panel_main.png"
+    },
+    {
+      "path": "kubejs/assets/lehavre/textures/gui/slot_hover.png",
+      "size": 1176,
+      "sha1": "cb947621f1f3862f8c4bc30cc46f9a0b4d8d5039",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/textures/gui/slot_hover.png"
+    },
+    {
+      "path": "kubejs/assets/lehavre/textures/gui/slot_socket.png",
+      "size": 857,
+      "sha1": "35ad3556fbc133a100c4924f6fff7c620118c754",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/textures/gui/slot_socket.png"
+    },
+    {
       "path": "kubejs/config/common.properties",
       "size": 342,
       "sha1": "f314f339f79694815c8bef9c33f91e14dc9e56d9",
@@ -1039,8 +1111,8 @@
     },
     {
       "path": "kubejs/startup_scripts/le_havre_hud.js",
-      "size": 33878,
-      "sha1": "2f7e439dbed9acdf448aee12b1cea997c3f24fe5",
+      "size": 35114,
+      "sha1": "d5c69295bfd8491b9ba5b2293ca75fd2ea1094ed",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/le_havre_hud.js"
     },
     {

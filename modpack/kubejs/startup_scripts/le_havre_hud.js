@@ -7,6 +7,21 @@
 if (Platform.isClientEnvironment()) {
     (function initLeHavreTableHud() {
         const Minecraft = Java.loadClass('net.minecraft.client.Minecraft');
+        const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation');
+        const Component = Java.loadClass('net.minecraft.network.chat.Component');
+        const RenderSystem = Java.loadClass('com.mojang.blaze3d.systems.RenderSystem');
+
+        const TEX_PANEL_MAIN     = new ResourceLocation('lehavre', 'textures/gui/panel_main.png');
+        const TEX_PANEL_CARD     = new ResourceLocation('lehavre', 'textures/gui/panel_card.png');
+        const TEX_PANEL_EMERALD  = new ResourceLocation('lehavre', 'textures/gui/panel_card_emerald.png');
+        const TEX_SLOT_SOCKET    = new ResourceLocation('lehavre', 'textures/gui/slot_socket.png');
+        const TEX_SLOT_HOVER     = new ResourceLocation('lehavre', 'textures/gui/slot_hover.png');
+        const TEX_BADGE_EMERALD  = new ResourceLocation('lehavre', 'textures/gui/badge_emerald.png');
+        const TEX_BADGE_AMBER    = new ResourceLocation('lehavre', 'textures/gui/badge_amber.png');
+        const TEX_HEADER_BAR     = new ResourceLocation('lehavre', 'textures/gui/header_bar.png');
+
+        const FONT_HUD  = new ResourceLocation('lehavre', 'hud');
+        const FONT_MONO = new ResourceLocation('lehavre', 'mono');
 
         function argb(a, r, g, b) {
             return ((a & 0xFF) << 24) | ((r & 0xFF) << 16) | ((g & 0xFF) << 8) | (b & 0xFF);
@@ -88,41 +103,53 @@ if (Platform.isClientEnvironment()) {
             }
         }
 
-        function drawCard(g, x, y, w, h, amberTopGlow) {
-            g.fillGradient(x | 0, y | 0, (x + w) | 0, (y + h) | 0, C_PANEL_TOP, C_PANEL_BOT);
-            drawTechPattern(g, x, y, w, h);
-            drawChamferBorder(g, x, y, w, h, C_BORDER);
-            fillRect(g, x + 2, y + 1, w - 4, 1, C_METAL_SPEC);
-            if (amberTopGlow) {
-                let glowW = Math.max(10, (w * 0.65) | 0);
-                let glowX = (x + ((w - glowW) / 2)) | 0;
-                fillRect(g, glowX, y, glowW, 1, C_AMBER);
-                fillRect(g, glowX + 4, y + 1, Math.max(2, glowW - 8), 2, C_AMBER_GLOW);
+        function blitTex(g, tex, x, y, w, h, texW, texH) {
+            RenderSystem.enableBlend();
+            RenderSystem.defaultBlendFunc();
+            g.blit(tex, x | 0, y | 0, w | 0, h | 0, 0.0, 0.0, texW, texH, texW, texH);
+        }
+
+        function makeText(text, fontLoc) {
+            try {
+                let targetFont = fontLoc || FONT_HUD;
+                return Component.literal(String(text)).withStyle(st => st.withFont(targetFont));
+            } catch (e) {
+                return String(text);
             }
         }
 
-        function drawScaledText(g, font, text, x, y, scale, color, shadow) {
+        function drawCard(g, x, y, w, h, amberTopGlow) {
+            blitTex(g, TEX_PANEL_CARD, x - 3, y - 3, w + 6, h + 6, 320, 256);
+            if (amberTopGlow) {
+                let glowW = Math.max(12, (w * 0.58) | 0);
+                let glowX = (x + ((w - glowW) / 2)) | 0;
+                fillRect(g, glowX, y, glowW, 1, C_AMBER);
+            }
+        }
+
+        function drawScaledText(g, font, text, x, y, scale, color, shadow, fontLoc) {
             let pose = g.pose();
             pose.pushPose();
             pose.translate(x, y, 0);
             pose.scale(scale, scale, 1.0);
-            g.drawString(font, text, 0, 0, color, !!shadow);
+            g.drawString(font, makeText(text, fontLoc), 0, 0, color, !!shadow);
             pose.popPose();
         }
 
         function drawBadge(g, font, label, x, y, bgCol, bdCol, txtCol, scale, customH) {
             let sc = scale || 0.72;
-            let tw = Math.ceil(font.width(label) * sc);
-            let bw = tw + 8;
-            let bh = customH || 10;
-            fillRect(g, x, y, bw, bh, bgCol);
-            drawBorder(g, x, y, bw, bh, bdCol);
-            drawScaledText(g, font, label, x + 4, y + ((bh === 9) ? 2 : 2), sc, txtCol, false);
+            let comp = makeText(label, FONT_MONO);
+            let tw = Math.ceil(font.width(comp) * sc);
+            let bw = tw + 10;
+            let bh = customH || 11;
+            let tex = (bdCol === C_EMERALD_BD) ? TEX_BADGE_EMERALD : TEX_BADGE_AMBER;
+            blitTex(g, tex, x - 1, y - 1, bw + 2, bh + 2, 160, 44);
+            drawScaledText(g, font, label, x + 5, y + 2, sc, txtCol, false, FONT_MONO);
             return bw;
         }
 
         function getBadgeWidth(font, label, scale) {
-            return Math.ceil(font.width(label) * (scale || 0.72)) + 8;
+            return Math.ceil(font.width(makeText(label, FONT_MONO)) * (scale || 0.72)) + 10;
         }
 
         function stripColors(str) {
@@ -399,11 +426,10 @@ if (Platform.isClientEnvironment()) {
                 // Bannière verte style "SURVIVANT DÉPLOYÉ SUR LE HAVRE"
                 let boxH = Math.min(34, c2H - 24);
                 let boxY = c2Y + 20;
-                fillRect(g, x + 7, boxY, w - 14, boxH, C_EMERALD_BG);
-                drawBorder(g, x + 7, boxY, w - 14, boxH, C_EMERALD_BD);
-                drawScaledText(g, font, 'SURVIVANT DÉPLOYÉ', x + 15, boxY + 6, 0.68, C_EMERALD_TXT, false);
+                blitTex(g, TEX_PANEL_EMERALD, x + 5, boxY - 2, w - 10, boxH + 4, 320, 128);
+                drawScaledText(g, font, 'SURVIVANT DÉPLOYÉ', x + 14, boxY + 6, 0.68, C_EMERALD_TXT, false);
                 if (boxH >= 26) {
-                    drawScaledText(g, font, 'SUR LE HAVRE', x + 27, boxY + 16, 0.68, C_EMERALD_TXT, false);
+                    drawScaledText(g, font, 'SUR LE HAVRE', x + 26, boxY + 16, 0.68, C_EMERALD_TXT, false);
                 }
                 if (c2H >= 74) {
                     drawScaledText(g, font, 'MODULE: ' + profile.header.slice(0, 16), x + 7, c2Y + c2H - 12, 0.60, C_TEXT_MUTED, false);
@@ -412,11 +438,9 @@ if (Platform.isClientEnvironment()) {
         }
 
         function drawSlotSocket(g, sx, sy, isHovered, accentCol) {
-            fillRect(g, sx - 1, sy - 1, 18, 18, C_SUBCARD);
-            let bd = isHovered ? C_AMBER : (accentCol || C_BORDER);
-            drawBorder(g, sx - 1, sy - 1, 18, 18, bd);
-            if (isHovered) {
-                fillRect(g, sx, sy, 16, 16, C_AMBER_BG);
+            blitTex(g, isHovered ? TEX_SLOT_HOVER : TEX_SLOT_SOCKET, sx - 2, sy - 2, 20, 20, 64, 64);
+            if (!isHovered && accentCol && accentCol !== C_BORDER) {
+                drawBorder(g, sx - 1, sy - 1, 18, 18, accentCol);
             }
         }
 
@@ -555,28 +579,24 @@ if (Platform.isClientEnvironment()) {
                 let sw = screen.width;
                 let sh = screen.height;
 
-                // 1. Châssis extérieur du terminal Le Havre
+                // 1. Châssis extérieur du terminal Le Havre (texture HD + ombre douce)
                 let hasTopBar = gy >= 22;
                 let outerX = gx - 8;
                 let outerY = hasTopBar ? (gy - 21) : (gy - 6);
                 let outerW = gw + 16;
                 let outerH = (hasTopBar ? (gh + 27) : (gh + 12)) + ((gy + gh + 16 <= sh) ? 10 : 0);
 
-                fillRect(g, outerX, outerY, outerW, outerH, C_OUTER_BG);
-                drawTechPattern(g, outerX, outerY, outerW, outerH);
-                drawChamferBorder(g, outerX, outerY, outerW, outerH, C_BORDER);
+                blitTex(g, TEX_PANEL_MAIN, outerX - 5, outerY - 5, outerW + 10, outerH + 10, 512, 512);
 
                 // Barre supérieure style "LE HAVRE B.A.S.E. v1.0.0"
                 if (hasTopBar) {
-                    fillRect(g, outerX + 1, outerY + 1, outerW - 2, 14, C_HEADER_BAR);
-                    fillRect(g, outerX + 1, outerY + 15, outerW - 2, 1, C_BORDER_SUB);
-                    drawHazardBar(g, outerX + 2, outerY + 1, 24);
+                    blitTex(g, TEX_HEADER_BAR, outerX, outerY, outerW, 17, 512, 64);
                     let pulse = (Math.sin(Date.now() / 420) > 0) ? C_AMBER : C_AMBER_LIGHT;
-                    fillRect(g, outerX + 5, outerY + 6, 4, 4, pulse);
-                    drawScaledText(g, font, 'LE HAVRE', outerX + 13, outerY + 5, 0.78, C_AMBER, false);
-                    drawScaledText(g, font, 'B.A.S.E. v1.0.0', outerX + 54, outerY + 6, 0.65, C_TEXT_MUTED, false);
+                    fillRect(g, outerX + 6, outerY + 6, 4, 4, pulse);
+                    drawScaledText(g, font, 'LE HAVRE', outerX + 14, outerY + 5, 0.78, C_AMBER, false, FONT_HUD);
+                    drawScaledText(g, font, 'B.A.S.E. v1.0.0', outerX + 56, outerY + 6, 0.65, C_TEXT_MUTED, false, FONT_MONO);
                     let statusW = getBadgeWidth(font, profile.status, 0.60);
-                    drawBadge(g, font, profile.status, outerX + outerW - statusW - 4, outerY + 4, C_EMERALD_BG, C_EMERALD_BD, C_EMERALD_TXT, 0.60, 9);
+                    drawBadge(g, font, profile.status, outerX + outerW - statusW - 5, outerY + 4, C_EMERALD_BG, C_EMERALD_BD, C_EMERALD_TXT, 0.60, 9);
                 }
 
                 // 2. Ailes latérales tactiques (si l'écran est assez large)
@@ -630,21 +650,19 @@ if (Platform.isClientEnvironment()) {
 
                 // NB : Dans ContainerScreenEvent.Render.Foreground, la matrice est déjà translatée à (leftPos, topPos).
                 // 1. Recouvrir proprement le titre vanilla (titleLabelX=8, titleLabelY=6)
-                let headerH = (profile.mode === 'worktable_framed') ? 11 : 13;
-                fillRect(g, 3, 2, gw - 6, headerH, C_HEADER_BAR);
-                drawBorder(g, 3, 2, gw - 6, headerH, C_BORDER_SUB);
-                fillRect(g, 4, 3, 2, headerH - 2, C_AMBER);
+                let headerH = (profile.mode === 'worktable_framed') ? 12 : 14;
+                blitTex(g, TEX_HEADER_BAR, 2, 1, gw - 4, headerH + 2, 512, 64);
+                fillRect(g, 5, 4, 2, headerH - 4, C_AMBER);
 
-                drawScaledText(g, font, profile.header, 9, 4, 0.78, C_TEXT, false);
-                let subW = getBadgeWidth(font, profile.sub, 0.62);
-                drawBadge(g, font, profile.sub, gw - subW - 4, 3, C_AMBER_BG, C_AMBER_BD, C_AMBER_LIGHT, 0.62, (headerH === 11) ? 9 : 10);
+                drawScaledText(g, font, profile.header, 10, 4, 0.76, C_TEXT, false, FONT_HUD);
+                let subW = getBadgeWidth(font, profile.sub, 0.60);
+                drawBadge(g, font, profile.sub, gw - subW - 4, 3, C_AMBER_BG, C_AMBER_BD, C_AMBER_LIGHT, 0.60, (headerH === 12) ? 9 : 10);
 
                 // 2. Recouvrir proprement le label "Inventaire" (inventoryLabelY = gh - 94)
                 let invBarY = gh - 95;
-                fillRect(g, 5, invBarY, gw - 10, 10, C_HEADER_BAR);
-                drawBorder(g, 5, invBarY, gw - 10, 10, C_BORDER_SUB);
+                blitTex(g, TEX_HEADER_BAR, 4, invBarY - 1, gw - 8, 12, 512, 64);
                 fillRect(g, 8, invBarY + 3, 3, 4, C_AMBER);
-                drawScaledText(g, font, 'INVENTAIRE DU SURVIVANT', 14, invBarY + 2, 0.66, C_TEXT_MUTED, false);
+                drawScaledText(g, font, 'INVENTAIRE DU SURVIVANT', 14, invBarY + 2, 0.64, C_TEXT_MUTED, false, FONT_MONO);
             } catch (err) {
                 if (!loggedFgError) {
                     loggedFgError = true;
