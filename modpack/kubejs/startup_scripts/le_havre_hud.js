@@ -9,6 +9,7 @@ if (Platform.isClientEnvironment()) {
         const Minecraft = Java.loadClass('net.minecraft.client.Minecraft');
         const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation');
         const Component = Java.loadClass('net.minecraft.network.chat.Component');
+        const Style = Java.loadClass('net.minecraft.network.chat.Style');
         const RenderSystem = Java.loadClass('com.mojang.blaze3d.systems.RenderSystem');
 
         const TEX_PANEL_MAIN     = new ResourceLocation('lehavre', 'textures/gui/panel_main.png');
@@ -110,11 +111,12 @@ if (Platform.isClientEnvironment()) {
         }
 
         function makeText(text, fontLoc) {
+            let str = String(text == null ? '' : text);
             try {
                 let targetFont = fontLoc || FONT_HUD;
-                return Component.literal(String(text)).withStyle(st => st.withFont(targetFont));
+                return Component.literal(str).withStyle(Style.EMPTY.withFont(targetFont));
             } catch (e) {
-                return String(text);
+                return Component.literal(str);
             }
         }
 
@@ -130,10 +132,13 @@ if (Platform.isClientEnvironment()) {
         function drawScaledText(g, font, text, x, y, scale, color, shadow, fontLoc) {
             let pose = g.pose();
             pose.pushPose();
-            pose.translate(x, y, 0);
-            pose.scale(scale, scale, 1.0);
-            g.drawString(font, makeText(text, fontLoc), 0, 0, color, !!shadow);
-            pose.popPose();
+            try {
+                pose.translate(x, y, 0);
+                pose.scale(scale, scale, 1.0);
+                g.drawString(font, makeText(text, fontLoc), 0, 0, color | 0, !!shadow);
+            } finally {
+                pose.popPose();
+            }
         }
 
         function drawBadge(g, font, label, x, y, bgCol, bdCol, txtCol, scale, customH) {
