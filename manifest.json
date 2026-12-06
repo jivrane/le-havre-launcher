@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-11-25T19:23:32.649Z",
+  "generatedAt": "2026-12-06T21:21:28.804Z",
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
@@ -985,14 +985,20 @@
     },
     {
       "path": "kubejs/server_scripts/medicine_table.js",
-      "size": 94435,
-      "sha1": "afb3003a594d6f5f11ed7b7dbd153d5b7c88bde7",
+      "size": 94460,
+      "sha1": "6855eced098cd0e6a7a27345993aa49f0b97afb9",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/medicine_table.js"
     },
     {
+      "path": "kubejs/server_scripts/overdose_system.js",
+      "size": 31108,
+      "sha1": "7693c05051ad78bca1d0e3041a2703276af9f821",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/overdose_system.js"
+    },
+    {
       "path": "kubejs/server_scripts/preparation_table.js",
-      "size": 32665,
-      "sha1": "12943d2f8f951e740ae196e33828c057e6c794fc",
+      "size": 33345,
+      "sha1": "110bb98c8a15b5b78109400f1e5036e3e9ef3506",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/preparation_table.js"
     },
     {
@@ -1006,6 +1012,12 @@
       "size": 1281,
       "sha1": "70fe4a8e9d73babdc52dae208b7a6040e932db35",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/recettes_custom.js"
+    },
+    {
+      "path": "kubejs/server_scripts/recolte_medicale.js",
+      "size": 17015,
+      "sha1": "9c93c9c089b4685c11737bb9943d799138c79e07",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/recolte_medicale.js"
     },
     {
       "path": "kubejs/server_scripts/rp_system.js",
@@ -1026,10 +1038,22 @@
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/example.js"
     },
     {
+      "path": "kubejs/startup_scripts/le_havre_hud.js",
+      "size": 31677,
+      "sha1": "560938f53e19028068db463b7463a5d81385283c",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/le_havre_hud.js"
+    },
+    {
       "path": "kubejs/startup_scripts/medicine_table.js",
       "size": 288,
       "sha1": "79a027c05cdc39d7e6dbbe3f005b835432f761fb",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/medicine_table.js"
+    },
+    {
+      "path": "kubejs/startup_scripts/overdose_events.js",
+      "size": 459,
+      "sha1": "e16dd1b6428b9bcf954168f720e7668628ad18f5",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/overdose_events.js"
     },
     {
       "path": "kubejs/startup_scripts/tab_rename.js",

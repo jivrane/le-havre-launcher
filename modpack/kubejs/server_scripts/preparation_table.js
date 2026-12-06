@@ -29,7 +29,7 @@ const PREPARATION_PAGES = [
                 desc: '§7Toile de gaze absorbante pour pansements et compresses.',
                 costs: [
                     { id: 'minecraft:string', count: 4, name: 'Fils & fibres de coton' },
-                    { id: 'minecraft:paper', count: 2, name: 'Papier de cellulose' }
+                    { id: 'minecraft:paper', count: 2, name: 'Papier stérile' }
                 ]
             },
             {
@@ -41,9 +41,9 @@ const PREPARATION_PAGES = [
                 name: '§8Caoutchouc Élastomère (x2)',
                 desc: '§7Latex vulcanisé souple et étanche pour garrots et tubulures.',
                 costs: [
-                    { id: 'minecraft:honeycomb', count: 3, name: 'Rayons de cire et résine' },
-                    { id: 'minecraft:charcoal', count: 2, name: 'Charbon de vulcanisation' },
-                    { id: 'minecraft:clay_ball', count: 1, name: 'Argile de moulage' }
+                    { id: 'minecraft:honeycomb', count: 3, name: 'Rayons de cire d\'abeille' },
+                    { id: 'minecraft:charcoal', count: 2, name: 'Charbon actif purifiant' },
+                    { id: 'minecraft:clay_ball', count: 1, name: 'Argile kaolin coagulante' }
                 ]
             },
             {
@@ -55,9 +55,9 @@ const PREPARATION_PAGES = [
                 name: '§6Polymère Plastique (x2)',
                 desc: '§7Plastique renforcé pour piluliers et boîtiers étanches.',
                 costs: [
-                    { id: 'minecraft:charcoal', count: 4, name: 'Hydrocarbures de synthèse' },
-                    { id: 'minecraft:clay_ball', count: 2, name: 'Argile kaolin' },
-                    { id: 'minecraft:glass_bottle', count: 1, name: 'Fiole en verre de fusion' }
+                    { id: 'minecraft:charcoal', count: 4, name: 'Charbon actif purifiant' },
+                    { id: 'minecraft:clay_ball', count: 2, name: 'Argile kaolin coagulante' },
+                    { id: 'minecraft:glass_bottle', count: 1, name: 'Fioles en verre vides' }
                 ]
             },
             {
@@ -69,9 +69,9 @@ const PREPARATION_PAGES = [
                 name: '§7Plaques d\'Acier Chirurgical (x2)',
                 desc: '§7Acier trempé inoxydable pour boîtiers et matériel opératoire.',
                 costs: [
-                    { id: 'minecraft:iron_ingot', count: 4, name: 'Lingots de fer pur' },
-                    { id: 'minecraft:charcoal', count: 4, name: 'Combustible de forge' },
-                    { id: 'minecraft:copper_ingot', count: 1, name: 'Lingot de cuivre' }
+                    { id: 'minecraft:iron_ingot', count: 4, name: 'Lingots de fer médical' },
+                    { id: 'minecraft:charcoal', count: 4, name: 'Charbon actif purifiant' },
+                    { id: 'minecraft:copper_ingot', count: 1, name: 'Lingots de cuivre pur' }
                 ]
             },
             {
@@ -83,9 +83,9 @@ const PREPARATION_PAGES = [
                 name: '§7Lingots d\'Acier Trempé (x2)',
                 desc: '§7Métal forgé ultra-résistant pour instruments lourds.',
                 costs: [
-                    { id: 'minecraft:iron_ingot', count: 3, name: 'Lingots de fer brut' },
-                    { id: 'minecraft:copper_ingot', count: 2, name: 'Lingots de cuivre' },
-                    { id: 'minecraft:charcoal', count: 6, name: 'Charbon de trempe' }
+                    { id: 'minecraft:iron_ingot', count: 3, name: 'Lingots de fer médical' },
+                    { id: 'minecraft:copper_ingot', count: 2, name: 'Lingots de cuivre pur' },
+                    { id: 'minecraft:charcoal', count: 6, name: 'Charbon actif purifiant' }
                 ]
             },
             {
@@ -97,10 +97,10 @@ const PREPARATION_PAGES = [
                 name: '§3Cartouche Filtrante Décontaminante',
                 desc: '§7Filtre multicouche de stérilisation et élimination bactérienne.',
                 costs: [
-                    { id: 'minecraft:charcoal', count: 8, name: 'Charbon actif microporeux' },
-                    { id: 'minecraft:paper', count: 4, name: 'Feuilles de papier stérile' },
-                    { id: 'minecraft:string', count: 2, name: 'Fils de maintien' },
-                    { id: 'minecraft:clay_ball', count: 1, name: 'Cadre céramique' }
+                    { id: 'minecraft:charcoal', count: 8, name: 'Charbon actif purifiant' },
+                    { id: 'minecraft:paper', count: 4, name: 'Papier stérile' },
+                    { id: 'minecraft:string', count: 2, name: 'Fils & fibres de coton' },
+                    { id: 'minecraft:clay_ball', count: 1, name: 'Argile kaolin coagulante' }
                 ]
             },
             {
@@ -112,10 +112,10 @@ const PREPARATION_PAGES = [
                 name: '§eMicro-Batterie Thermique',
                 desc: '§7Cellule énergétique pour conservation sous vide et cryogénie.',
                 costs: [
-                    { id: 'minecraft:copper_ingot', count: 4, name: 'Plaques de cuivre' },
+                    { id: 'minecraft:copper_ingot', count: 4, name: 'Lingots de cuivre pur' },
                     { id: 'minecraft:iron_nugget', count: 4, name: 'Pépites de fer' },
-                    { id: 'minecraft:charcoal', count: 3, name: 'Électrolyte de charbon' },
-                    { id: 'minecraft:clay_ball', count: 1, name: 'Isolant en argile' }
+                    { id: 'minecraft:charcoal', count: 3, name: 'Charbon actif purifiant' },
+                    { id: 'minecraft:clay_ball', count: 1, name: 'Argile kaolin coagulante' }
                 ]
             }
         ]
@@ -137,7 +137,7 @@ const PREPARATION_PAGES = [
                 desc: '§7Flacons borosilicatés pour solutés et alcools.',
                 costs: [
                     { id: 'minecraft:sand', count: 4, name: 'Sable de silice' },
-                    { id: 'minecraft:charcoal', count: 2, name: 'Charbon de verrerie' }
+                    { id: 'minecraft:charcoal', count: 2, name: 'Charbon actif purifiant' }
                 ]
             },
             {
@@ -149,9 +149,9 @@ const PREPARATION_PAGES = [
                 name: '§fAlcool Distillé 70° (x2)',
                 desc: '§7Éthanol pur pour désinfection et solvant d\'extraction.',
                 costs: [
-                    { id: 'minecraft:wheat', count: 4, name: 'Blé de fermentation' },
-                    { id: 'minecraft:sugar', count: 3, name: 'Sucre réactif' },
-                    { id: 'minecraft:glass_bottle', count: 2, name: 'Fioles en verre' }
+                    { id: 'minecraft:wheat', count: 4, name: 'Blé céréalier' },
+                    { id: 'minecraft:sugar', count: 3, name: 'Sucre / Dextrose' },
+                    { id: 'minecraft:glass_bottle', count: 2, name: 'Fioles en verre vides' }
                 ]
             },
             {
@@ -163,10 +163,10 @@ const PREPARATION_PAGES = [
                 name: '§6Whiskey Chirurgical Fort (x2)',
                 desc: '§7Désinfectant lourd de campagne pour instruments opératoires.',
                 costs: [
-                    { id: 'minecraft:wheat', count: 6, name: 'Moût de blé vieilli' },
-                    { id: 'minecraft:charcoal', count: 3, name: 'Charbon de distillation' },
-                    { id: 'minecraft:glass_bottle', count: 2, name: 'Fioles en verre' },
-                    { id: 'minecraft:sugar', count: 1, name: 'Sucre' }
+                    { id: 'minecraft:wheat', count: 6, name: 'Blé céréalier' },
+                    { id: 'minecraft:charcoal', count: 3, name: 'Charbon actif purifiant' },
+                    { id: 'minecraft:glass_bottle', count: 2, name: 'Fioles en verre vides' },
+                    { id: 'minecraft:sugar', count: 1, name: 'Sucre / Dextrose' }
                 ]
             },
             {
@@ -178,8 +178,8 @@ const PREPARATION_PAGES = [
                 name: '§aFlacon d\'Acide de Synthèse',
                 desc: '§7Composé chimique concentré pour catalyse d\'alcaloïdes.',
                 costs: [
-                    { id: 'minecraft:glass_bottle', count: 3, name: 'Fioles en verre résistant' },
-                    { id: 'minecraft:charcoal', count: 4, name: 'Charbon actif' },
+                    { id: 'minecraft:glass_bottle', count: 3, name: 'Fioles en verre vides' },
+                    { id: 'minecraft:charcoal', count: 4, name: 'Charbon actif purifiant' },
                     { id: 'minecraft:iron_nugget', count: 2, name: 'Pépites de fer' },
                     { id: 'minecraft:gunpowder', count: 1, name: 'Poudre réactive' }
                 ]
@@ -193,9 +193,9 @@ const PREPARATION_PAGES = [
                 name: '§9Eau Distillée Stérile (x2)',
                 desc: '§7Eau apyrogène déminéralisée pour solutés injectables.',
                 costs: [
-                    { id: 'minecraft:glass_bottle', count: 2, name: 'Fioles en verre' },
-                    { id: 'minecraft:charcoal', count: 3, name: 'Charbon filtrant' },
-                    { id: 'minecraft:paper', count: 1, name: 'Papier de microfiltration' }
+                    { id: 'minecraft:glass_bottle', count: 2, name: 'Fioles en verre vides' },
+                    { id: 'minecraft:charcoal', count: 3, name: 'Charbon actif purifiant' },
+                    { id: 'minecraft:paper', count: 1, name: 'Papier stérile' }
                 ]
             },
             {
@@ -207,8 +207,8 @@ const PREPARATION_PAGES = [
                 name: '§fÉcouvillons Applicateurs (x4)',
                 desc: '§7Tampons de coton stérile pour prélèvements et antiseptiques.',
                 costs: [
-                    { id: 'minecraft:string', count: 3, name: 'Fils de coton' },
-                    { id: 'minecraft:stick', count: 2, name: 'Tiges en bois' }
+                    { id: 'minecraft:string', count: 3, name: 'Fils & fibres de coton' },
+                    { id: 'minecraft:stick', count: 2, name: 'Tiges en bois poli' }
                 ]
             },
             {
@@ -220,9 +220,9 @@ const PREPARATION_PAGES = [
                 name: '§bSeringues Hypodermiques (x2)',
                 desc: '§7Seringues stériles à aiguille creuse en acier et piston.',
                 costs: [
-                    { id: 'minecraft:glass_bottle', count: 2, name: 'Corps en verre' },
-                    { id: 'minecraft:iron_nugget', count: 4, name: 'Pépites de fer (aiguilles)' },
-                    { id: 'minecraft:string', count: 1, name: 'Joint du piston' }
+                    { id: 'minecraft:glass_bottle', count: 2, name: 'Fioles en verre vides' },
+                    { id: 'minecraft:iron_nugget', count: 4, name: 'Pépites de fer' },
+                    { id: 'minecraft:string', count: 1, name: 'Fils & fibres de coton' }
                 ]
             }
         ]
@@ -243,10 +243,10 @@ const PREPARATION_PAGES = [
                 name: '§bPoches de Perfusion IV (x2)',
                 desc: '§7Poches étanches pour solutés d\'hydratation et transfusion.',
                 costs: [
-                    { id: 'minecraft:leather', count: 2, name: 'Cuir souple étanche' },
-                    { id: 'minecraft:string', count: 3, name: 'Tubulures flexibles' },
-                    { id: 'minecraft:glass_bottle', count: 2, name: 'Valves en verre' },
-                    { id: 'minecraft:iron_nugget', count: 1, name: 'Connecteur en fer' }
+                    { id: 'minecraft:leather', count: 2, name: 'Cuir traité' },
+                    { id: 'minecraft:string', count: 3, name: 'Fils & fibres de coton' },
+                    { id: 'minecraft:glass_bottle', count: 2, name: 'Fioles en verre vides' },
+                    { id: 'minecraft:iron_nugget', count: 1, name: 'Pépites de fer' }
                 ]
             },
             {
@@ -258,8 +258,8 @@ const PREPARATION_PAGES = [
                 name: '§fMasques Chirurgicaux FFP3 (x3)',
                 desc: '§7Protection respiratoire stérile haute filtration.',
                 costs: [
-                    { id: 'minecraft:paper', count: 4, name: 'Papier filtrant multicouche' },
-                    { id: 'minecraft:string', count: 3, name: 'Élastiques de maintien' }
+                    { id: 'minecraft:paper', count: 4, name: 'Papier stérile' },
+                    { id: 'minecraft:string', count: 3, name: 'Fils & fibres de coton' }
                 ]
             },
             {
@@ -271,11 +271,10 @@ const PREPARATION_PAGES = [
                 name: '§cInstruments Chirurgicaux',
                 desc: '§7Bistouris, pinces hémostatiques et matériel opératoire.',
                 costs: [
-                    { id: 'minecraft:iron_ingot', count: 4, name: 'Lingots de fer' },
+                    { id: 'minecraft:iron_ingot', count: 4, name: 'Lingots de fer médical' },
                     { id: 'minecraft:iron_nugget', count: 3, name: 'Pépites de fer' },
-                    { id: 'minecraft:shears', count: 1, name: 'Ciseaux de découpe' },
-                    { id: 'minecraft:string', count: 2, name: 'Fils de maintien' },
-                    { id: 'minecraft:leather', count: 1, name: 'Étui en cuir' }
+                    { id: 'minecraft:shears', count: 1, name: 'Ciseaux de secours' },
+                    { id: 'minecraft:leather', count: 1, name: 'Cuir traité' }
                 ]
             },
             {
@@ -287,8 +286,8 @@ const PREPARATION_PAGES = [
                 name: '§fBandage Médical Bint (x2)',
                 desc: '§7Rouleau de gaze purifiée stérile haute densité.',
                 costs: [
-                    { id: 'zombie_extreme:cloth', count: 2, name: 'Tissu stérile' },
-                    { id: 'minecraft:string', count: 2, name: 'Fils de ligature' }
+                    { id: 'zombie_extreme:cloth', count: 2, name: 'Tissu & gaze médicale' },
+                    { id: 'minecraft:string', count: 2, name: 'Fils & fibres de coton' }
                 ]
             },
             {
@@ -300,9 +299,9 @@ const PREPARATION_PAGES = [
                 name: '§aBoîte d\'Aspirine (x2)',
                 desc: '§7Comprimés analgésiques préparés à partir d\'extraits de pavot.',
                 costs: [
-                    { id: 'minecraft:poppy', count: 4, name: 'Coquelicots frais' },
-                    { id: 'minecraft:sugar', count: 2, name: 'Sucre liant' },
-                    { id: 'minecraft:paper', count: 1, name: 'Boîtier en papier' }
+                    { id: 'minecraft:poppy', count: 4, name: 'Coquelicots (Pavot)' },
+                    { id: 'minecraft:sugar', count: 2, name: 'Sucre / Dextrose' },
+                    { id: 'minecraft:paper', count: 1, name: 'Papier stérile' }
                 ]
             },
             {
@@ -316,7 +315,7 @@ const PREPARATION_PAGES = [
                 costs: [
                     { id: 'minecraft:dandelion', count: 4, name: 'Pissenlits thérapeutiques' },
                     { id: 'minecraft:charcoal', count: 2, name: 'Charbon actif purifiant' },
-                    { id: 'minecraft:glass_bottle', count: 1, name: 'Fiole en verre' }
+                    { id: 'minecraft:glass_bottle', count: 1, name: 'Fioles en verre vides' }
                 ]
             },
             {
@@ -328,9 +327,9 @@ const PREPARATION_PAGES = [
                 name: '§bPlaquette Antiradin',
                 desc: '§7Comprimés chélateurs pour éliminer les doses d\'irradiation.',
                 costs: [
-                    { id: 'minecraft:charcoal', count: 4, name: 'Charbon microporeux' },
-                    { id: 'minecraft:copper_ingot', count: 1, name: 'Lingot de cuivre' },
-                    { id: 'minecraft:paper', count: 1, name: 'Plaquette en papier' }
+                    { id: 'minecraft:charcoal', count: 4, name: 'Charbon actif purifiant' },
+                    { id: 'minecraft:copper_ingot', count: 1, name: 'Lingots de cuivre pur' },
+                    { id: 'minecraft:paper', count: 1, name: 'Papier stérile' }
                 ]
             }
         ]
@@ -457,25 +456,18 @@ function openPreparationPage(player, pageIndex) {
     if (pageIndex >= PREPARATION_PAGES.length) pageIndex = PREPARATION_PAGES.length - 1;
 
     let pageData = PREPARATION_PAGES[pageIndex];
+    let labTabNames = ['Matériaux & Synthèse', 'Chimie & Verrerie', 'Médicaments & Seringues'];
+    let guiTitle = `§8[§6§lLE HAVRE§8] §6Laboratoire §8(${pageIndex + 1}/${PREPARATION_PAGES.length}) §7• §e${labTabNames[pageIndex] || 'Synthèse'}`;
 
-    player.openChestGUI(Text.of(pageData.title), 3, gui => {
+    player.openChestGUI(Text.of(guiTitle), 5, gui => {
         gui.playerSlots = true;
 
-        // Remplissage du fond
-        for (let i = 0; i < 27; i++) {
-            let x = i % 9;
-            let y = Math.floor(i / 9);
-            gui.slot(x, y, slot => {
-                slot.item = Item.of('minecraft:brown_stained_glass_pane').withName(Text.of(' '));
-            });
-        }
-
         // ==========================================
-        // LIGNE 0 : ACTIONS & NAVIGATION RAPIDE
+        // LIGNE 0 : BARRE SUPÉRIEURE HUD (TITLEBAR)
         // ==========================================
 
-        // (0, 0) : Bouton Table de Soins
-        gui.button(0, 0, Item.of('minecraft:brewing_stand').withName(Text.of('§a§l« Table de Soins')), Text.of('§a§l« Table de Soins'), event => {
+        // (1, 0) : Bouton Table de Soins
+        gui.button(1, 0, Item.of('minecraft:brewing_stand').withName(Text.of('§a§l« Table de Soins')), Text.of('§a§l« Table de Soins'), event => {
             if (global.openMedicinePage) {
                 global.openMedicinePage(event.slot.gui.player, 0);
             } else {
@@ -483,8 +475,8 @@ function openPreparationPage(player, pageIndex) {
             }
         });
 
-        // (1, 0) : Bouton Armoire des Ingrédients
-        gui.button(1, 0, Item.of('minecraft:chest').withName(Text.of('§6§l📦 Armoire des Ingrédients')), Text.of('§6§l📦 Armoire des Ingrédients'), event => {
+        // (2, 0) : Bouton Armoire des Ingrédients
+        gui.button(2, 0, Item.of('minecraft:chest').withName(Text.of('§e§l📦 Armoire des Ingrédients')), Text.of('§e§l📦 Armoire'), event => {
             if (global.openMedicalSuppliesGUI) {
                 global.openMedicalSuppliesGUI(event.slot.gui.player, 0);
             } else {
@@ -492,21 +484,21 @@ function openPreparationPage(player, pageIndex) {
             }
         });
 
-        // (4, 0) : Indicateur de Page
+        // (4, 0) : Indicateur de Page HUD
         gui.slot(4, 0, slot => {
             slot.item = Item.of('minecraft:compass')
-                .withName(Text.of(`§6§lLaboratoire §8(Page ${pageIndex + 1} / ${PREPARATION_PAGES.length})`))
+                .withName(Text.of(`§6§l[LE HAVRE] §eLaboratoire §8(${pageIndex + 1}/${PREPARATION_PAGES.length})`))
                 .withLore([
                     Text.of('§7Transforme les matériaux bruts en composants'),
                     Text.of('§7médicaux utilisés pour les crafts de soins.'),
                     Text.of('§8--------------------------------'),
                     Text.of(`§e${ALL_LAB_CRAFTS.length} fabrications disponibles au total`),
-                    Text.of('§7Cliquez sur les flèches du bas pour changer de page.')
+                    Text.of('§e▶ Sélectionnez une section ci-dessous.')
                 ]);
         });
 
-        // (7, 0) : Bouton Pack Ingrédients de cette page
-        gui.button(7, 0, Item.of('minecraft:bundle').withName(Text.of('§e§l🎁 Obtenir les matériaux de cette page')), Text.of('§e§l🎁 Matériaux'), event => {
+        // (6, 0) : Bouton Pack Ingrédients de cette page
+        gui.button(6, 0, Item.of('minecraft:bundle').withName(Text.of('§e§l🎁 Obtenir les matériaux de cette page')), Text.of('§e§l🎁 Matériaux'), event => {
             let p = event.slot.gui.player;
             let given = {};
             for (let it of pageData.items) {
@@ -522,17 +514,35 @@ function openPreparationPage(player, pageIndex) {
             openPreparationPage(p, pageIndex);
         });
 
-        // (8, 0) : Bouton Fermer
-        gui.button(8, 0, Item.of('minecraft:barrier').withName(Text.of('§c§lFermer')), Text.of('§c§lFermer'), event => {
-            event.slot.gui.player.closeMenu();
-        });
+        // ==========================================
+        // LIGNE 1 : SÉLECTEUR DE SECTIONS (1-3)
+        // ==========================================
+        for (let t = 0; t < PREPARATION_PAGES.length; t++) {
+            let tabX = 3 + t;
+            let isCurrent = (t === pageIndex);
+            let tabPane = isCurrent ? 'minecraft:orange_stained_glass_pane' : 'minecraft:lime_stained_glass_pane';
+            let tabTitle = isCurrent
+                ? `§6§l▶ ${t + 1}. ${labTabNames[t] || 'Page ' + (t + 1)}`
+                : `§a✔ ${t + 1}. ${labTabNames[t] || 'Page ' + (t + 1)}`;
+
+            let tabIcon = Item.of(tabPane)
+                .withName(Text.of(tabTitle))
+                .withLore([
+                    Text.of(isCurrent ? '§6Section actuellement affichée' : '§e▶ Cliquez pour ouvrir cette section')
+                ]);
+
+            let targetPage = t;
+            gui.button(tabX, 1, tabIcon, Text.of(tabTitle), event => {
+                openPreparationPage(event.slot.gui.player, targetPage);
+            });
+        }
 
         // ==========================================
-        // LIGNE 1 : OBJETS FABRICABLES (Slots 10 à 16)
+        // LIGNE 2 : OBJETS FABRICABLES (Slots 19 à 25)
         // ==========================================
         pageData.items.forEach(prep => {
             let x = prep.slot % 9;
-            let y = Math.floor(prep.slot / 9);
+            let y = 2;
 
             let check = labCheckCosts(player, prep.costs);
 
@@ -582,28 +592,25 @@ function openPreparationPage(player, pageIndex) {
         });
 
         // ==========================================
-        // LIGNE 2 : NAVIGATION BAS
+        // LIGNE 4 : DOCK DE NAVIGATION BAS
         // ==========================================
 
-        // (0, 2) : Page Précédente
+        // (2, 4) : Page Précédente
         if (pageIndex > 0) {
-            gui.button(0, 2, Item.of('minecraft:arrow').withName(Text.of(`§e◀ Page ${pageIndex}`)), Text.of('§e◀ Page Précédente'), event => {
+            gui.button(2, 4, Item.of('minecraft:arrow').withName(Text.of(`§e◀ Page ${pageIndex}`)), Text.of('§e◀ Page Précédente'), event => {
                 openPreparationPage(event.slot.gui.player, pageIndex - 1);
-            });
-        } else {
-            gui.slot(0, 2, slot => {
-                slot.item = Item.of('minecraft:black_stained_glass_pane').withName(Text.of('§8(Début)'));
             });
         }
 
-        // (8, 2) : Page Suivante
+        // (4, 4) : Bouton Fermer centré
+        gui.button(4, 4, Item.of('minecraft:barrier').withName(Text.of('§c§l✖ Fermer')), Text.of('§c§lFermer'), event => {
+            event.slot.gui.player.closeMenu();
+        });
+
+        // (6, 4) : Page Suivante
         if (pageIndex < PREPARATION_PAGES.length - 1) {
-            gui.button(8, 2, Item.of('minecraft:arrow').withName(Text.of(`§ePage ${pageIndex + 2} ▶`)), Text.of('§ePage Suivante ▶'), event => {
+            gui.button(6, 4, Item.of('minecraft:arrow').withName(Text.of(`§ePage ${pageIndex + 2} ▶`)), Text.of('§ePage Suivante ▶'), event => {
                 openPreparationPage(event.slot.gui.player, pageIndex + 1);
-            });
-        } else {
-            gui.slot(8, 2, slot => {
-                slot.item = Item.of('minecraft:black_stained_glass_pane').withName(Text.of('§8(Fin)'));
             });
         }
     });

@@ -97,10 +97,10 @@ const MEDICINE_PAGES = [
                 name: '§ePansement Bande Adhésive (x2)',
                 desc: '§7Compresse hypoallergénique micro-aérée à fixation adhésive.',
                 costs: [
-                    { id: 'zombie_extreme:cloth', count: 2, name: 'Tissu stérile' },
-                    { id: 'zombie_extreme:rubber', count: 1, name: 'Bande élastique adhésive' },
-                    { id: 'minecraft:paper', count: 2, name: 'Papier d\'emballage stérile' },
-                    { id: 'zombie_extreme:vodka', count: 1, name: 'Alcool antiseptique désinfectant' }
+                    { id: 'zombie_extreme:cloth', count: 2, name: 'Tissu & gaze médicale' },
+                    { id: 'zombie_extreme:rubber', count: 1, name: 'Caoutchouc & tubulures' },
+                    { id: 'minecraft:paper', count: 2, name: 'Papier stérile' },
+                    { id: 'zombie_extreme:vodka', count: 1, name: 'Alcool antiseptique (Vodka)' }
                 ]
             },
             {
@@ -113,9 +113,9 @@ const MEDICINE_PAGES = [
                 name: '§9Pot de Vaseline Médicale',
                 desc: '§7Pommade émolliente protectrice contre les irritations et frictions.',
                 costs: [
-                    { id: 'minecraft:honeycomb', count: 3, name: 'Rayons de cire purifiée' },
-                    { id: 'zombie_extreme:rubber', count: 2, name: 'Dérivés hydrocarbonés' },
-                    { id: 'minecraft:glass_bottle', count: 2, name: 'Pots en verre étanches' },
+                    { id: 'minecraft:honeycomb', count: 3, name: 'Rayons de cire d\'abeille' },
+                    { id: 'zombie_extreme:rubber', count: 2, name: 'Caoutchouc & tubulures' },
+                    { id: 'minecraft:glass_bottle', count: 2, name: 'Fioles en verre vides' },
                     { id: 'medicalmod:cotton_swab', count: 2, name: 'Écouvillons applicateurs' }
                 ]
             },
@@ -129,10 +129,10 @@ const MEDICINE_PAGES = [
                 name: '§6Baume "Golden Star"',
                 desc: '§7Onguent camphré aux huiles essentielles apaisantes.',
                 costs: [
-                    { id: 'minecraft:honey_bottle', count: 2, name: 'Fioles de miel pur cicatrisant' },
-                    { id: 'minecraft:dandelion', count: 6, name: 'Extraits camphrés de pissenlit' },
-                    { id: 'minecraft:iron_nugget', count: 4, name: 'Pépites d\'acier (boîtier circulaire)' },
-                    { id: 'zombie_extreme:vodka', count: 2, name: 'Alcool d\'extraction pure' }
+                    { id: 'minecraft:honey_bottle', count: 2, name: 'Fioles de miel pur' },
+                    { id: 'minecraft:dandelion', count: 6, name: 'Pissenlits thérapeutiques' },
+                    { id: 'minecraft:iron_nugget', count: 4, name: 'Pépites de fer' },
+                    { id: 'zombie_extreme:vodka', count: 2, name: 'Alcool antiseptique (Vodka)' }
                 ]
             },
             {
@@ -145,10 +145,10 @@ const MEDICINE_PAGES = [
                 name: '§aBoîte d\'Aspirine',
                 desc: '§7Comprimés d\'acide acétylsalicylique contre maux de tête et douleurs.',
                 costs: [
-                    { id: 'minecraft:poppy', count: 4, name: 'Extraits d\'acide salicylique végétal' },
-                    { id: 'minecraft:sugar', count: 4, name: 'Sucre liant pour comprimés' },
-                    { id: 'minecraft:glass_bottle', count: 2, name: 'Flacons en verre stérile' },
-                    { id: 'medicalmod:cotton_swab', count: 2, name: 'Écouvillons de prélèvement stérile' }
+                    { id: 'minecraft:poppy', count: 4, name: 'Coquelicots (Pavot)' },
+                    { id: 'minecraft:sugar', count: 4, name: 'Sucre / Dextrose' },
+                    { id: 'minecraft:glass_bottle', count: 2, name: 'Fioles en verre vides' },
+                    { id: 'medicalmod:cotton_swab', count: 2, name: 'Écouvillons applicateurs' }
                 ]
             },
             {
@@ -161,10 +161,10 @@ const MEDICINE_PAGES = [
                 name: '§fFlacon de Pilules (Tabletki)',
                 desc: '§7Comprimés antalgiques et antipyrétiques à large spectre.',
                 costs: [
-                    { id: 'minecraft:dandelion', count: 5, name: 'Principes actifs végétaux séchés' },
-                    { id: 'minecraft:charcoal', count: 3, name: 'Charbon actif stabilisateur' },
-                    { id: 'zombie_extreme:plastic', count: 2, name: 'Pilulier hermétique en plastique' },
-                    { id: 'minecraft:glass_bottle', count: 2, name: 'Ampoules en verre scellé' }
+                    { id: 'minecraft:dandelion', count: 5, name: 'Pissenlits thérapeutiques' },
+                    { id: 'minecraft:charcoal', count: 3, name: 'Charbon actif purifiant' },
+                    { id: 'zombie_extreme:plastic', count: 2, name: 'Polymère & piluliers' },
+                    { id: 'minecraft:glass_bottle', count: 2, name: 'Fioles en verre vides' }
                 ]
             },
             {
@@ -177,10 +177,10 @@ const MEDICINE_PAGES = [
                 name: '§fRouleau de Bandage (x2)',
                 desc: '§7Gaze de coton stérile pour panser et comprimer les plaies.',
                 costs: [
-                    { id: 'zombie_extreme:cloth', count: 4, name: 'Bandes de gaze en tissu stérile' },
-                    { id: 'minecraft:string', count: 6, name: 'Fils de maintien tissés' },
-                    { id: 'zombie_extreme:vodka', count: 1, name: 'Alcool désinfectant chirurgical' },
-                    { id: 'minecraft:paper', count: 3, name: 'Emballages de protection étanches' }
+                    { id: 'zombie_extreme:cloth', count: 4, name: 'Tissu & gaze médicale' },
+                    { id: 'minecraft:string', count: 6, name: 'Fils & fibres de coton' },
+                    { id: 'zombie_extreme:vodka', count: 1, name: 'Alcool antiseptique (Vodka)' },
+                    { id: 'minecraft:paper', count: 3, name: 'Papier stérile' }
                 ]
             },
             {
@@ -193,10 +193,10 @@ const MEDICINE_PAGES = [
                 name: '§fBandage Médical Bint (x2)',
                 desc: '§7Rouleau de gaze hydrophile pur coton haute densité.',
                 costs: [
-                    { id: 'zombie_extreme:cloth', count: 5, name: 'Tissu haute densité purifié' },
-                    { id: 'minecraft:string', count: 8, name: 'Ligatures chirurgicales' },
-                    { id: 'medicalmod:clean_water', count: 2, name: 'Fioles d\'eau purifiée distillée' },
-                    { id: 'minecraft:paper', count: 4, name: 'Pochettes protectrices scellées' }
+                    { id: 'zombie_extreme:cloth', count: 5, name: 'Tissu & gaze médicale' },
+                    { id: 'minecraft:string', count: 8, name: 'Fils & fibres de coton' },
+                    { id: 'medicalmod:clean_water', count: 2, name: 'Eau distillée injectable' },
+                    { id: 'minecraft:paper', count: 4, name: 'Papier stérile' }
                 ]
             }
         ]
@@ -219,10 +219,10 @@ const MEDICINE_PAGES = [
                 name: '§2Pansement Hémostatique Militaire',
                 desc: '§7Gaze imprégnée d\'agent coagulant minéral et clip de pression.',
                 costs: [
-                    { id: 'apocaly_soin:bandage', count: 2, name: 'Rouleaux de bandage de compression' },
-                    { id: 'minecraft:clay_ball', count: 4, name: 'Argile kaolin coagulante purifiée' },
-                    { id: 'zombie_extreme:rubber', count: 2, name: 'Bandes de garrot élastiques' },
-                    { id: 'minecraft:iron_ingot', count: 1, name: 'Clip métallique de clampage' }
+                    { id: 'apocaly_soin:bandage', count: 2, name: 'Rouleaux de bandage' },
+                    { id: 'minecraft:clay_ball', count: 4, name: 'Argile kaolin coagulante' },
+                    { id: 'zombie_extreme:rubber', count: 2, name: 'Caoutchouc & tubulures' },
+                    { id: 'minecraft:iron_ingot', count: 1, name: 'Lingots de fer médical' }
                 ]
             },
             {
@@ -235,10 +235,10 @@ const MEDICINE_PAGES = [
                 name: '§6Trousse Individuelle AI-2',
                 desc: '§7Boîtier d\'urgence tactique (analgésiques, antibactériens et pansement).',
                 costs: [
-                    { id: 'zmodfood:aspirin', count: 2, name: 'Boîtes d\'aspirine antalgique' },
-                    { id: 'zmodfood:tabletki', count: 2, name: 'Flacons de pilules antibactériennes' },
-                    { id: 'zmodfood:bint', count: 2, name: 'Bandages médicaux stériles' },
-                    { id: 'zombie_extreme:plastic', count: 3, name: 'Boîtier plastique tactique orange' }
+                    { id: 'zmodfood:aspirin', count: 2, name: 'Boîtes d\'Aspirine' },
+                    { id: 'zmodfood:tabletki', count: 2, name: 'Flacons de Tabletki' },
+                    { id: 'zmodfood:bint', count: 2, name: 'Bandages médicaux Bint' },
+                    { id: 'zombie_extreme:plastic', count: 3, name: 'Polymère & piluliers' }
                 ]
             },
             {
@@ -251,11 +251,10 @@ const MEDICINE_PAGES = [
                 name: '§cTrousse de Secours Carfak',
                 desc: '§7Kit individuel de combat (IFAK) : hémostatique, pansement et antalgiques.',
                 costs: [
-                    { id: 'zombie_extreme:cloth', count: 6, name: 'Trousse renforcée en cordura' },
-                    { id: 'apocaly_soin:pansement_hemostatique', count: 2, name: 'Pansements hémostatiques d\'urgence' },
-                    { id: 'apocaly_soin:bandage', count: 2, name: 'Rouleaux de bandages compressifs' },
-                    { id: 'zombie_extreme:vodka', count: 3, name: 'Alcool chirurgical à 90°' },
-                    { id: 'minecraft:shears', count: 1, name: 'Ciseaux d\'intervention tactiques' }
+                    { id: 'zombie_extreme:cloth', count: 4, name: 'Tissu & gaze médicale' },
+                    { id: 'apocaly_soin:pansement_hemostatique', count: 2, name: 'Pansements hémostatiques' },
+                    { id: 'apocaly_soin:bandage', count: 2, name: 'Rouleaux de bandage' },
+                    { id: 'zombie_extreme:vodka', count: 2, name: 'Alcool antiseptique (Vodka)' }
                 ]
             },
             {
@@ -268,10 +267,10 @@ const MEDICINE_PAGES = [
                 name: '§bPlaquette Antiradin',
                 desc: '§7Comprimés chélateurs et absorbants pour éliminer l\'irradiation.',
                 costs: [
-                    { id: 'minecraft:charcoal', count: 8, name: 'Charbon actif microporeux chélateur' },
-                    { id: 'zombie_extreme:filter', count: 1, name: 'Cartouche filtrante décontaminante' },
-                    { id: 'minecraft:copper_ingot', count: 3, name: 'Blindage protecteur en cuivre' },
-                    { id: 'zombie_extreme:plastic', count: 3, name: 'Blister étanche en polymère scellé' }
+                    { id: 'minecraft:charcoal', count: 8, name: 'Charbon actif purifiant' },
+                    { id: 'zombie_extreme:filter', count: 1, name: 'Filtres nanométriques' },
+                    { id: 'minecraft:copper_ingot', count: 3, name: 'Lingots de cuivre pur' },
+                    { id: 'zombie_extreme:plastic', count: 3, name: 'Polymère & piluliers' }
                 ]
             },
             {
@@ -284,10 +283,10 @@ const MEDICINE_PAGES = [
                 name: '§dAntidouleurs Puissants',
                 desc: '§7Analgésiques de palier II pour soulager les douleurs aiguës et traumatismes.',
                 costs: [
-                    { id: 'zmodfood:aspirin', count: 4, name: 'Boîtes d\'aspirine concentrée' },
-                    { id: 'minecraft:poppy', count: 6, name: 'Extraits bruts d\'alcaloïdes opiacés' },
-                    { id: 'zombie_extreme:vodka', count: 3, name: 'Éthanol distillé pour solvant pur' },
-                    { id: 'minecraft:glass_bottle', count: 3, name: 'Fioles en verre borosilicaté' }
+                    { id: 'zmodfood:aspirin', count: 4, name: 'Boîtes d\'Aspirine' },
+                    { id: 'minecraft:poppy', count: 6, name: 'Coquelicots (Pavot)' },
+                    { id: 'zombie_extreme:vodka', count: 3, name: 'Alcool antiseptique (Vodka)' },
+                    { id: 'minecraft:glass_bottle', count: 3, name: 'Fioles en verre vides' }
                 ]
             }
         ]
@@ -310,11 +309,10 @@ const MEDICINE_PAGES = [
                 name: '§cKit Chirurgical CMS',
                 desc: '§7Trousse opératoire de terrain : incision, débridement et suture.',
                 costs: [
-                    { id: 'medicalmod:surgery_tools', count: 1, name: 'Instruments chirurgicaux de base' },
-                    { id: 'zombie_extreme:steel_plate', count: 2, name: 'Plaques d\'acier trempé chirurgical' },
-                    { id: 'minecraft:shears', count: 2, name: 'Ciseaux fins de dissection' },
-                    { id: 'minecraft:string', count: 8, name: 'Fils de suture monofilament stérile' },
-                    { id: 'apocaly_soin:bandage', count: 3, name: 'Champs opératoires et compresses' }
+                    { id: 'medicalmod:surgery_tools', count: 1, name: 'Trousse chirurgicale' },
+                    { id: 'zombie_extreme:steel_plate', count: 2, name: 'Plaques d\'acier chirurgical' },
+                    { id: 'minecraft:string', count: 6, name: 'Fils & fibres de coton' },
+                    { id: 'apocaly_soin:bandage', count: 3, name: 'Rouleaux de bandage' }
                 ]
             },
             {
@@ -327,11 +325,10 @@ const MEDICINE_PAGES = [
                 name: '§4Kit Chirurgical Tactique (L.R.)',
                 desc: '§7Chirurgie lourde de campagne : agrafeuse cutanée, clamps et hémostase profonde.',
                 costs: [
-                    { id: 'apocaly_soin:cms', count: 1, name: 'Kit chirurgical CMS opératoire' },
-                    { id: 'zombie_extreme:ignotsteel', count: 3, name: 'Lingots d\'acier chirurgical forgé' },
-                    { id: 'apocaly_soin:pansement_hemostatique', count: 2, name: 'Plaquettes hémostatiques artérielles' },
-                    { id: 'zombie_extreme:whiskey', count: 2, name: 'Alcool fort antiseptique chirurgical' },
-                    { id: 'medicalmod:mask', count: 3, name: 'Masques chirurgicaux stériles FFP3' }
+                    { id: 'apocaly_soin:cms', count: 1, name: 'Kits chirurgicaux CMS' },
+                    { id: 'zombie_extreme:ignotsteel', count: 2, name: 'Lingots d\'acier trempé' },
+                    { id: 'apocaly_soin:pansement_hemostatique', count: 2, name: 'Pansements hémostatiques' },
+                    { id: 'zombie_extreme:whiskey', count: 2, name: 'Whiskey chirurgical' }
                 ]
             },
             {
@@ -344,11 +341,10 @@ const MEDICINE_PAGES = [
                 name: '§4Poche de Sang (x2)',
                 desc: '§7Poche de transfusion de sang total avec solution anticoagulante.',
                 costs: [
-                    { id: 'medicalmod:iv_bag', count: 2, name: 'Poches de perfusion stériles scellées' },
-                    { id: 'medicalmod:syringe', count: 2, name: 'Seringues de prélèvement avec trocart' },
-                    { id: 'minecraft:beef', count: 4, name: 'Source de globules et albumine brute' },
-                    { id: 'minecraft:sugar', count: 6, name: 'Dextrose stabilisateur et conservateur' },
-                    { id: 'zombie_extreme:rubber', count: 3, name: 'Tubulures flexibles étanches' }
+                    { id: 'medicalmod:iv_bag', count: 2, name: 'Poches de perfusion IV' },
+                    { id: 'medicalmod:syringe', count: 2, name: 'Seringues hypodermiques' },
+                    { id: 'minecraft:beef', count: 4, name: 'Bœuf cru (Albumine)' },
+                    { id: 'minecraft:sugar', count: 4, name: 'Sucre / Dextrose' }
                 ]
             }
         ]
@@ -371,11 +367,10 @@ const MEDICINE_PAGES = [
                 name: '§8Kit Tactique Surv12',
                 desc: '§7Valise de réfection anatomique complète : broches osseuses et micro-chirurgie.',
                 costs: [
-                    { id: 'apocaly_soin:cms', count: 2, name: 'Kits chirurgicaux CMS complets' },
-                    { id: 'zombie_extreme:steel_plate', count: 4, name: 'Plaques d\'acier trempé médical' },
-                    { id: 'minecraft:iron_ingot', count: 6, name: 'Fixateurs orthopédiques externes' },
-                    { id: 'minecraft:copper_ingot', count: 4, name: 'Instruments antimicrobiens en cuivre' },
-                    { id: 'zombie_extreme:vodka', count: 4, name: 'Alcool chirurgical pur désinfectant' }
+                    { id: 'apocaly_soin:cms', count: 2, name: 'Kits chirurgicaux CMS' },
+                    { id: 'zombie_extreme:steel_plate', count: 3, name: 'Plaques d\'acier chirurgical' },
+                    { id: 'minecraft:iron_ingot', count: 4, name: 'Lingots de fer médical' },
+                    { id: 'zombie_extreme:vodka', count: 3, name: 'Alcool antiseptique (Vodka)' }
                 ]
             },
             {
@@ -388,11 +383,10 @@ const MEDICINE_PAGES = [
                 name: '§a§lStimulant Régénérant Expérimental',
                 desc: '§7Injecteur vert : Catalyseur régénérateur de tissus vivants à haute intensité cellulaire.',
                 costs: [
-                    { id: 'medicalmod:syringe', count: 2, name: 'Seringues d\'injection hypodermiques' },
-                    { id: 'medicalmod:clean_water', count: 3, name: 'Fioles d\'eau purifiée distillée' },
-                    { id: 'minecraft:honey_bottle', count: 4, name: 'Soluté biologique cicatrisant ultra-pur' },
-                    { id: 'zombie_extreme:acid_bottle', count: 1, name: 'Flacon d\'acide de synthèse réactif' },
-                    { id: 'minecraft:sugar', count: 8, name: 'Glucose hypertonique concentré' }
+                    { id: 'medicalmod:syringe', count: 2, name: 'Seringues hypodermiques' },
+                    { id: 'medicalmod:clean_water', count: 3, name: 'Eau distillée injectable' },
+                    { id: 'minecraft:honey_bottle', count: 4, name: 'Fioles de miel pur' },
+                    { id: 'zombie_extreme:acid_bottle', count: 1, name: 'Acide de synthèse réactif' }
                 ]
             }
         ]
@@ -415,11 +409,10 @@ const MEDICINE_PAGES = [
                 name: '§bSulfate de Morphine Pur',
                 desc: '§7Injecteur cyan : Opioïde analgésique ultra-puissant pour les cas les plus critiques.',
                 costs: [
-                    { id: 'medicalmod:syringe', count: 2, name: 'Seringues stériles à injection directe' },
-                    { id: 'minecraft:poppy', count: 12, name: 'Concentré pur d\'alcaloïdes opiacés' },
-                    { id: 'zombie_extreme:acid_bottle', count: 1, name: 'Acide de purification biochimique' },
-                    { id: 'zombie_extreme:vodka', count: 4, name: 'Solvant d\'élution alcoolique pure' },
-                    { id: 'medicalmod:clean_water', count: 3, name: 'Eau distillée apyrogène injectable' }
+                    { id: 'medicalmod:syringe', count: 2, name: 'Seringues hypodermiques' },
+                    { id: 'minecraft:poppy', count: 10, name: 'Coquelicots (Pavot)' },
+                    { id: 'zombie_extreme:acid_bottle', count: 1, name: 'Acide de synthèse réactif' },
+                    { id: 'zombie_extreme:vodka', count: 3, name: 'Alcool antiseptique (Vodka)' }
                 ]
             },
             {
@@ -432,11 +425,10 @@ const MEDICINE_PAGES = [
                 name: '§cAuto-Injecteur d\'Adrénaline',
                 desc: '§7Injecteur rouge : Épinéphrine concentrée d\'urgence vitale et réanimation critique.',
                 costs: [
-                    { id: 'medicalmod:syringe', count: 2, name: 'Auto-injecteurs à piston sous pression' },
-                    { id: 'zombie_extreme:acid_bottle', count: 1, name: 'Composé synthétiseur d\'épinéphrine' },
-                    { id: 'minecraft:iron_ingot', count: 3, name: 'Aiguilles en acier chirurgical renforcé' },
-                    { id: 'minecraft:copper_ingot', count: 3, name: 'Composants et ressorts en cuivre' },
-                    { id: 'medicalmod:clean_water', count: 3, name: 'Soluté isotonique d\'injection' }
+                    { id: 'medicalmod:syringe', count: 2, name: 'Seringues hypodermiques' },
+                    { id: 'zombie_extreme:acid_bottle', count: 1, name: 'Acide de synthèse réactif' },
+                    { id: 'minecraft:iron_ingot', count: 2, name: 'Lingots de fer médical' },
+                    { id: 'medicalmod:clean_water', count: 3, name: 'Eau distillée injectable' }
                 ]
             },
             {
@@ -450,10 +442,9 @@ const MEDICINE_PAGES = [
                 desc: '§7Injecteur doré : Solution synthétique de régénération accélérée des tissus et organes.',
                 costs: [
                     { id: 'apocaly_soin:stimulant_regenerant_experimental', count: 1, name: 'Stimulant Régénérant Expérimental (Vert)' },
-                    { id: 'medicalmod:clean_water', count: 4, name: 'Eau stérile apyrogène purifiée' },
-                    { id: 'zombie_extreme:filter', count: 2, name: 'Filtres de stérilisation nanométrique' },
-                    { id: 'minecraft:honey_bottle', count: 4, name: 'Facteurs de croissance cellulaire purs' },
-                    { id: 'zombie_extreme:vodka', count: 4, name: 'Agent alcoolique de précipitation' }
+                    { id: 'medicalmod:clean_water', count: 3, name: 'Eau distillée injectable' },
+                    { id: 'zombie_extreme:filter', count: 2, name: 'Filtres nanométriques' },
+                    { id: 'minecraft:honey_bottle', count: 4, name: 'Fioles de miel pur' }
                 ]
             },
             {
@@ -467,10 +458,9 @@ const MEDICINE_PAGES = [
                 desc: '§7Injecteur argenté : Protocole de réfection cellulaire rapide contre traumatismes mortels.',
                 costs: [
                     { id: 'apocaly_soin:serum_retablissant', count: 1, name: 'Sérum Rétablissant Avancé (Rose)' },
-                    { id: 'zombie_extreme:acid_bottle', count: 2, name: 'Solutions chimiques de stabilisation' },
-                    { id: 'zombie_extreme:steel_plate', count: 2, name: 'Boîtier de confinement en acier' },
-                    { id: 'medicalmod:syringe', count: 2, name: 'Seringues à trocart renforcé' },
-                    { id: 'zombie_extreme:batteries', count: 1, name: 'Micro-cellule thermique de cryoconservation' }
+                    { id: 'zombie_extreme:acid_bottle', count: 2, name: 'Acide de synthèse réactif' },
+                    { id: 'medicalmod:syringe', count: 2, name: 'Seringues hypodermiques' },
+                    { id: 'zombie_extreme:batteries', count: 1, name: 'Micro-batteries thermiques' }
                 ]
             },
             {
@@ -484,10 +474,9 @@ const MEDICINE_PAGES = [
                 desc: '§7Injecteur violet : Neuro-stimulant lourd décuplant force, résistance et réflexes.',
                 costs: [
                     { id: 'apocaly_soin:adrenaline', count: 1, name: 'Auto-Injecteur d\'Adrénaline (Rouge)' },
-                    { id: 'zombie_extreme:acid_bottle', count: 1, name: 'Neuro-stimulateur d\'amphétamine synthétique' },
-                    { id: 'zmodfood:aspirin', count: 6, name: 'Inhibiteurs concentrés de douleur et fatigue' },
-                    { id: 'zombie_extreme:vodka', count: 3, name: 'Alcool d\'élution et catalyse' },
-                    { id: 'minecraft:sugar', count: 8, name: 'Glucides purs de suractivation musculaire' }
+                    { id: 'zombie_extreme:acid_bottle', count: 1, name: 'Acide de synthèse réactif' },
+                    { id: 'zmodfood:aspirin', count: 4, name: 'Boîtes d\'Aspirine' },
+                    { id: 'minecraft:sugar', count: 6, name: 'Sucre / Dextrose' }
                 ]
             },
             {
@@ -501,10 +490,9 @@ const MEDICINE_PAGES = [
                 desc: '§7Injecteur rose : Composé biochimique restaurant les fonctions vitales et stabilisant les organes.',
                 costs: [
                     { id: 'apocaly_soin:morphine', count: 1, name: 'Sulfate de Morphine Pur (Cyan)' },
-                    { id: 'medicalmod:clean_water', count: 4, name: 'Eau déminéralisée distillée stérile' },
-                    { id: 'minecraft:charcoal', count: 8, name: 'Charbon actif de purification cellulaire' },
-                    { id: 'medicalmod:iv_bag', count: 2, name: 'Poches de soluté d\'hydratation' },
-                    { id: 'zombie_extreme:rubber', count: 3, name: 'Bouchons d\'étanchéité en élastomère' }
+                    { id: 'medicalmod:clean_water', count: 3, name: 'Eau distillée injectable' },
+                    { id: 'minecraft:charcoal', count: 6, name: 'Charbon actif purifiant' },
+                    { id: 'medicalmod:iv_bag', count: 2, name: 'Poches de perfusion IV' }
                 ]
             }
         ]
@@ -888,26 +876,126 @@ function openMedicinePage(player, pageIndex) {
     let pageTierInfo = MEDICAL_TIERS[pageData.tier];
     let playerTier = getPlayerTier(player);
     let playerTierInfo = MEDICAL_TIERS[playerTier];
+    let guiTitle = `§8[§6§lLE HAVRE§8] §eTable Médicale §8(${pageIndex + 1}/${MEDICINE_PAGES.length}) §7• ${pageTierInfo.color}${pageTierInfo.title}`;
 
-    player.openChestGUI(Text.of(pageData.title), 3, gui => {
+    player.openChestGUI(Text.of(guiTitle), 5, gui => {
         // Active les 36 slots du joueur en bas
         gui.playerSlots = true;
 
-        // Remplissage du fond (lignes 0, 1, 2)
-        for (let i = 0; i < 27; i++) {
-            let x = i % 9;
-            let y = Math.floor(i / 9);
-            gui.slot(x, y, slot => {
-                slot.item = Item.of('minecraft:gray_stained_glass_pane').withName(' ');
+        // ==========================================
+        // LIGNE 0 : BARRE SUPÉRIEURE HUD (TITLEBAR)
+        // ==========================================
+
+        // (1, 0) : Accès rapide Laboratoire
+        gui.button(1, 0, Item.of('minecraft:smithing_table').withName(Text.of('§6§l⚙ Laboratoire')), Text.of('§6§l⚙ Laboratoire'), event => {
+            if (global.openPreparationPage) {
+                global.openPreparationPage(event.slot.gui.player, 0);
+            } else {
+                event.slot.gui.player.tell(Text.of('§c[Labo] Laboratoire indisponible.'));
+            }
+        });
+
+        // (2, 0) : Accès rapide Armoire Médicale
+        gui.button(2, 0, Item.of('minecraft:chest').withName(Text.of('§e§l📦 Armoire des Composants')), Text.of('§e§l📦 Armoire'), event => {
+            openMedicalSuppliesGUI(event.slot.gui.player, 0);
+        });
+
+        // (4, 0) : Console Centrale / Indicateur de Page
+        gui.slot(4, 0, slot => {
+            slot.item = Item.of('minecraft:compass')
+                .withName(Text.of(`§6§l[LE HAVRE] §ePage ${pageIndex + 1} / ${MEDICINE_PAGES.length} §8• ${pageTierInfo.color}${pageTierInfo.title}`))
+                .withLore([
+                    Text.of(`§7Classification : §f${pageTierInfo.subtitle}`),
+                    Text.of(`§7Compétence requise : §f${pageTierInfo.maitrise}`),
+                    Text.of(`§7Complexité : §f${pageTierInfo.complexite} §8| §7Risque : §f${pageTierInfo.risque}`),
+                    Text.of('§8--------------------------------'),
+                    Text.of(`§7Votre statut : ${playerTierInfo.badge} §f${playerTierInfo.title}`),
+                    Text.of('§e▶ Sélectionnez un palier ci-dessous.')
+                ]);
+        });
+
+        // (6, 0) : Dossier médical personnel du joueur
+        gui.slot(6, 0, slot => {
+            let unlList = getUnlockedCraftsList(player);
+            let lckList = getLockedCraftsList(player);
+            let playerIsMedic = isMedic(player);
+
+            let dossierLore = [
+                Text.of(`§7Praticien : §e${player.username}`),
+                Text.of(`§7Statut : ${playerIsMedic ? '§a✚ Médecin Officiel' : '§7Civil'}`),
+                Text.of(`§7Niveau Général : ${playerTierInfo.badge} §f${playerTierInfo.title}`),
+                Text.of(`§7Qualification : §f${playerTierInfo.subtitle}`),
+                Text.of(`§7Maîtrise : §f${playerTierInfo.maitrise}`),
+                Text.of('§8--------------------------------')
+            ];
+
+            if (unlList.length > 0) {
+                dossierLore.push(Text.of(`§a★ Déblocages spécifiques (${unlList.length}) : §7${unlList.join(', ')}`));
+            } else {
+                dossierLore.push(Text.of('§7Déblocages spécifiques : §8Aucun'));
+            }
+
+            if (lckList.length > 0) {
+                dossierLore.push(Text.of(`§c🔒 Verrouillages stricts (${lckList.length}) : §7${lckList.join(', ')}`));
+            }
+
+            // Affichage des séquelles / conséquences actives
+            try {
+                if (global.getPlayerConsequencesList) {
+                    let consList = global.getPlayerConsequencesList(player);
+                    if (consList.length > 0) {
+                        dossierLore.push(Text.of('§8--------------------------------'));
+                        dossierLore.push(Text.of(`§c⚠️ Séquelles actives (${consList.length}) :`));
+                        for (let c of consList) {
+                            dossierLore.push(Text.of(`  §c✖ ${c.name} §8(${c.durationText})`));
+                        }
+                    } else {
+                        dossierLore.push(Text.of('§a✔ Santé : §fAucune séquelle active'));
+                    }
+                }
+            } catch (e) {}
+
+            slot.item = Item.of('minecraft:book')
+                .withName(Text.of(`§b§lDossier Médical : §f${player.username}`))
+                .withLore(dossierLore);
+        });
+
+        // ==========================================
+        // LIGNE 1 : SÉLECTEUR DE PALIERS (TIERS 1-5)
+        // ==========================================
+        for (let t = 0; t < MEDICINE_PAGES.length; t++) {
+            let tabX = 2 + t;
+            let tInfo = MEDICAL_TIERS[MEDICINE_PAGES[t].tier];
+            let isCurrent = (t === pageIndex);
+            let isTierUnlocked = playerTier >= MEDICINE_PAGES[t].tier;
+
+            let tabPane = isCurrent
+                ? 'minecraft:orange_stained_glass_pane'
+                : (isTierUnlocked ? 'minecraft:lime_stained_glass_pane' : 'minecraft:gray_stained_glass_pane');
+
+            let tabTitle = isCurrent
+                ? `§6§l▶ Tier ${t + 1} : ${tInfo.title}`
+                : (isTierUnlocked ? `§a✔ Tier ${t + 1} : ${tInfo.title}` : `§8🔒 Tier ${t + 1} : ${tInfo.title}`);
+
+            let tabIcon = Item.of(tabPane)
+                .withName(Text.of(tabTitle))
+                .withLore([
+                    Text.of(`§7${tInfo.subtitle}`),
+                    Text.of(isCurrent ? '§6Page actuellement affichée' : '§e▶ Cliquez pour ouvrir ce palier')
+                ]);
+
+            let targetPage = t;
+            gui.button(tabX, 1, tabIcon, Text.of(tabTitle), event => {
+                openMedicinePage(event.slot.gui.player, targetPage);
             });
         }
 
         // ==========================================
-        // OBJETS MÉDICAUX FABRICABLES (Ligne 1)
+        // LIGNE 2 : OBJETS MÉDICAUX FABRICABLES
         // ==========================================
         pageData.items.forEach(med => {
             let x = med.slot % 9;
-            let y = Math.floor(med.slot / 9);
+            let y = 2;
 
             let unlocked = isCraftUnlocked(player, med);
             let special = isCraftIndividuallyUnlocked(player, med.id);
@@ -998,98 +1086,25 @@ function openMedicinePage(player, pageIndex) {
         });
 
         // ==========================================
-        // BARRE DE NAVIGATION (Ligne 2 : slots 18 à 26)
+        // LIGNE 4 : DOCK DE NAVIGATION BAS
         // ==========================================
 
-        // Bouton Page Précédente (Slot 18 -> (0, 2))
+        // Bouton Page Précédente (2, 4)
         if (pageIndex > 0) {
-            gui.button(0, 2, Item.of('minecraft:arrow').withName(Text.of(`§e◀ Page Précédente (Tier ${pageIndex})`)), Text.of('§e◀ Page Précédente'), event => {
+            gui.button(2, 4, Item.of('minecraft:arrow').withName(Text.of(`§e◀ Page Précédente (Tier ${pageIndex})`)), Text.of('§e◀ Page Précédente'), event => {
                 openMedicinePage(event.slot.gui.player, pageIndex - 1);
-            });
-        } else {
-            gui.slot(0, 2, slot => {
-                slot.item = Item.of('minecraft:black_stained_glass_pane').withName(Text.of('§8(Début)'));
             });
         }
 
-        // Dossier médical personnel du joueur (Slot 20 -> (2, 2))
-        gui.slot(2, 2, slot => {
-            let unlList = getUnlockedCraftsList(player);
-            let lckList = getLockedCraftsList(player);
-            let playerIsMedic = isMedic(player);
-
-            let dossierLore = [
-                Text.of(`§7Praticien : §e${player.username}`),
-                Text.of(`§7Statut : ${playerIsMedic ? '§a✚ Médecin Officiel' : '§7Civil'}`),
-                Text.of(`§7Niveau Général : ${playerTierInfo.badge} §f${playerTierInfo.title}`),
-                Text.of(`§7Qualification : §f${playerTierInfo.subtitle}`),
-                Text.of(`§7Maîtrise : §f${playerTierInfo.maitrise}`),
-                Text.of('§8--------------------------------')
-            ];
-
-            if (unlList.length > 0) {
-                dossierLore.push(Text.of(`§a★ Déblocages spécifiques (${unlList.length}) : §7${unlList.join(', ')}`));
-            } else {
-                dossierLore.push(Text.of('§7Déblocages spécifiques : §8Aucun'));
-            }
-
-            if (lckList.length > 0) {
-                dossierLore.push(Text.of(`§c🔒 Verrouillages stricts (${lckList.length}) : §7${lckList.join(', ')}`));
-            }
-
-            // Affichage des séquelles / conséquences actives
-            try {
-                if (global.getPlayerConsequencesList) {
-                    let consList = global.getPlayerConsequencesList(player);
-                    if (consList.length > 0) {
-                        dossierLore.push(Text.of('§8--------------------------------'));
-                        dossierLore.push(Text.of(`§c⚠️ Séquelles actives (${consList.length}) :`));
-                        for (let c of consList) {
-                            dossierLore.push(Text.of(`  §c✖ ${c.name} §8(${c.durationText})`));
-                        }
-                    } else {
-                        dossierLore.push(Text.of('§a✔ Santé : §fAucune séquelle active'));
-                    }
-                }
-            } catch (e) {}
-
-            slot.item = Item.of('minecraft:book')
-                .withName(Text.of(`§b§lDossier Médical : §f${player.username}`))
-                .withLore(dossierLore);
-        });
-
-        // Bouton Fermer (Slot 21 -> (3, 2))
-        gui.button(3, 2, Item.of('minecraft:barrier').withName(Text.of('§c§lFermer')), Text.of('§c§lFermer'), event => {
+        // Bouton Fermer centré (4, 4)
+        gui.button(4, 4, Item.of('minecraft:barrier').withName(Text.of('§c§l✖ Fermer')), Text.of('§c§lFermer'), event => {
             event.slot.gui.player.closeMenu();
         });
 
-        // Indicateur de Page au centre (Slot 22 -> (4, 2))
-        gui.slot(4, 2, slot => {
-            slot.item = Item.of('minecraft:compass')
-                .withName(Text.of(`§6§lPage ${pageIndex + 1} / ${MEDICINE_PAGES.length} §8- §e${pageTierInfo.title}`))
-                .withLore([
-                    Text.of(`§7Classification : §f${pageTierInfo.subtitle}`),
-                    Text.of(`§7Compétence requise : §f${pageTierInfo.maitrise}`),
-                    Text.of(`§7Complexité : §f${pageTierInfo.complexite} §8| §7Risque : §f${pageTierInfo.risque}`),
-                    Text.of('§8--------------------------------'),
-                    Text.of(`§7Votre statut actuel : ${playerTierInfo.badge} §f${playerTierInfo.title}`),
-                    Text.of('§7Cliquez sur les flèches pour changer de palier.')
-                ]);
-        });
-
-        // Bouton Armoire / Fournitures Médicales (Slot 23 -> (5, 2))
-        gui.button(5, 2, Item.of('minecraft:chest').withName(Text.of('§6§l📦 Armoire des Composants')), Text.of('§6§l📦 Armoire des Composants'), event => {
-            openMedicalSuppliesGUI(event.slot.gui.player);
-        });
-
-        // Bouton Page Suivante (Slot 26 -> (8, 2))
+        // Bouton Page Suivante (6, 4)
         if (pageIndex < MEDICINE_PAGES.length - 1) {
-            gui.button(8, 2, Item.of('minecraft:arrow').withName(Text.of(`§ePage Suivante (Tier ${pageIndex + 2}) ▶`)), Text.of('§ePage Suivante ▶'), event => {
+            gui.button(6, 4, Item.of('minecraft:arrow').withName(Text.of(`§ePage Suivante (Tier ${pageIndex + 2}) ▶`)), Text.of('§ePage Suivante ▶'), event => {
                 openMedicinePage(event.slot.gui.player, pageIndex + 1);
-            });
-        } else {
-            gui.slot(8, 2, slot => {
-                slot.item = Item.of('minecraft:black_stained_glass_pane').withName(Text.of('§8(Fin)'));
             });
         }
     });
@@ -1170,18 +1185,10 @@ function openMedicalSuppliesGUI(player, pageIndex) {
     if (pageIndex >= SUPPLIES_PAGES.length) pageIndex = SUPPLIES_PAGES.length - 1;
 
     let pageData = SUPPLIES_PAGES[pageIndex];
+    let guiTitle = `§8[§6§lLE HAVRE§8] §6Armoire §8(${pageIndex + 1}/${SUPPLIES_PAGES.length}) §7• §e${pageIndex === 0 ? 'Ressources Brutes' : 'Composants Médicaux'}`;
 
-    player.openChestGUI(Text.of(pageData.title), 6, gui => {
+    player.openChestGUI(Text.of(guiTitle), 6, gui => {
         gui.playerSlots = true;
-
-        // Remplir fond
-        for (let i = 0; i < 54; i++) {
-            let col = i % 9;
-            let row = Math.floor(i / 9);
-            gui.slot(col, row, slot => {
-                slot.item = Item.of('minecraft:gray_stained_glass_pane').withName(Text.of(' '));
-            });
-        }
 
         // Remplir avec les fournitures
         for (let supp of pageData.items) {
@@ -1246,13 +1253,26 @@ function openMedicalSuppliesGUI(player, pageIndex) {
             event.slot.gui.player.closeMenu();
         });
 
-        // Ligne 5 : Flèches de changement de page
+        // Ligne 5 : Flèches & Onglets de changement de page
         // (0, 5) : Page Précédente
         if (pageIndex > 0) {
             gui.button(0, 5, Item.of('minecraft:arrow').withName(Text.of('§e◀ Page 1 : Matières Premières')), Text.of('§e◀ Page 1'), event => {
                 openMedicalSuppliesGUI(event.slot.gui.player, pageIndex - 1);
             });
         }
+
+        // Onglets rapides (3, 5) et (5, 5)
+        gui.button(3, 5, Item.of(pageIndex === 0 ? 'minecraft:orange_stained_glass_pane' : 'minecraft:lime_stained_glass_pane').withName(Text.of(pageIndex === 0 ? '§6§l▶ Page 1 : Matières Premières' : '§a✔ Page 1 : Matières Premières')), Text.of('§ePage 1'), event => {
+            openMedicalSuppliesGUI(event.slot.gui.player, 0);
+        });
+        gui.button(5, 5, Item.of(pageIndex === 1 ? 'minecraft:orange_stained_glass_pane' : 'minecraft:lime_stained_glass_pane').withName(Text.of(pageIndex === 1 ? '§6§l▶ Page 2 : Composants Médicaux' : '§a✔ Page 2 : Composants Médicaux')), Text.of('§ePage 2'), event => {
+            openMedicalSuppliesGUI(event.slot.gui.player, 1);
+        });
+
+        // (4, 5) : Fermer
+        gui.button(4, 5, Item.of('minecraft:barrier').withName(Text.of('§c§l✖ Fermer')), Text.of('§c§lFermer'), event => {
+            event.slot.gui.player.closeMenu();
+        });
 
         // (8, 5) : Page Suivante
         if (pageIndex < SUPPLIES_PAGES.length - 1) {
