@@ -20,7 +20,8 @@ function getSha1(filePath) {
 async function downloadFileWithRetry(url, targetPath, retries = 2) {
   for (let attempt = 0; attempt <= retries; attempt++) {
     try {
-      const res = await fetch(url);
+      const sep = url.includes('?') ? '&' : '?';
+      const res = await fetch(`${url}${sep}cb=${Date.now()}`, { cache: 'no-store' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const buffer = await res.arrayBuffer();
       fs.writeFileSync(targetPath, Buffer.from(buffer));
@@ -48,7 +49,8 @@ export async function synchronizeGameFiles(gameDir, manifestSource, onProgress) 
 
   if (manifestSource.startsWith('http://') || manifestSource.startsWith('https://')) {
     try {
-      const response = await fetch(manifestSource);
+      const sep = manifestSource.includes('?') ? '&' : '?';
+      const response = await fetch(`${manifestSource}${sep}cb=${Date.now()}`, { cache: 'no-store' });
       if (response.ok) {
         manifest = await response.json();
       } else {
