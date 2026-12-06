@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-06T22:11:14.265Z",
+  "generatedAt": "2026-12-06T22:16:26.530Z",
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
@@ -1057,8 +1057,8 @@
     },
     {
       "path": "kubejs/server_scripts/medicine_table.js",
-      "size": 94460,
-      "sha1": "6855eced098cd0e6a7a27345993aa49f0b97afb9",
+      "size": 93264,
+      "sha1": "44ddfa3fa3815cf3161fe8cb0e4be57b4d430eb6",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/medicine_table.js"
     },
     {
@@ -1069,8 +1069,8 @@
     },
     {
       "path": "kubejs/server_scripts/preparation_table.js",
-      "size": 33345,
-      "sha1": "110bb98c8a15b5b78109400f1e5036e3e9ef3506",
+      "size": 32878,
+      "sha1": "252bebb12dbd9f61777a49ee7ad83e61bf404f27",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/preparation_table.js"
     },
     {
@@ -1111,8 +1111,8 @@
     },
     {
       "path": "kubejs/startup_scripts/le_havre_hud.js",
-      "size": 36214,
-      "sha1": "776a1ec37fc8671f8cedf33e7d7ae23bb8b4fa4e",
+      "size": 37596,
+      "sha1": "be1eec33a5efd5a6742bfb72abacd8657af537cc",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/le_havre_hud.js"
     },
     {

@@ -886,20 +886,6 @@ function openMedicinePage(player, pageIndex) {
         // LIGNE 0 : BARRE SUPÉRIEURE HUD (TITLEBAR)
         // ==========================================
 
-        // (1, 0) : Accès rapide Laboratoire
-        gui.button(1, 0, Item.of('minecraft:smithing_table').withName(Text.of('§6§l⚙ Laboratoire')), Text.of('§6§l⚙ Laboratoire'), event => {
-            if (global.openPreparationPage) {
-                global.openPreparationPage(event.slot.gui.player, 0);
-            } else {
-                event.slot.gui.player.tell(Text.of('§c[Labo] Laboratoire indisponible.'));
-            }
-        });
-
-        // (2, 0) : Accès rapide Armoire Médicale
-        gui.button(2, 0, Item.of('minecraft:chest').withName(Text.of('§e§l📦 Armoire des Composants')), Text.of('§e§l📦 Armoire'), event => {
-            openMedicalSuppliesGUI(event.slot.gui.player, 0);
-        });
-
         // (4, 0) : Console Centrale / Indicateur de Page
         gui.slot(4, 0, slot => {
             slot.item = Item.of('minecraft:compass')
@@ -1217,15 +1203,6 @@ function openMedicalSuppliesGUI(player, pageIndex) {
         // (0, 0) : Bouton Table de Soins
         gui.button(0, 0, Item.of('minecraft:brewing_stand').withName(Text.of('§a§l« Table de Soins')), Text.of('§a§l« Table de Soins'), event => {
             openMedicinePage(event.slot.gui.player, 0);
-        });
-
-        // (1, 0) : Bouton Laboratoire
-        gui.button(1, 0, Item.of('minecraft:smithing_table').withName(Text.of('§6§l🔧 Ouvrir le Laboratoire')), Text.of('§6§l🔧 Ouvrir le Laboratoire'), event => {
-            if (global.openPreparationPage) {
-                global.openPreparationPage(event.slot.gui.player, 0);
-            } else {
-                event.slot.gui.player.tell(Text.of('§c[Labo] Laboratoire indisponible.'));
-            }
         });
 
         // (4, 0) : Indicateur de Page

@@ -11,6 +11,31 @@ if (Platform.isClientEnvironment()) {
         const Component = Java.loadClass('net.minecraft.network.chat.Component');
         const Style = Java.loadClass('net.minecraft.network.chat.Style');
         const RenderSystem = Java.loadClass('com.mojang.blaze3d.systems.RenderSystem');
+        const GuiGraphicsClass = Java.loadClass('net.minecraft.client.gui.GuiGraphics');
+        const FontClass = Java.loadClass('net.minecraft.client.gui.Font');
+        const FormattedTextClass = Java.loadClass('net.minecraft.network.chat.FormattedText');
+        const JInteger = Java.loadClass('java.lang.Integer');
+        const JBoolean = Java.loadClass('java.lang.Boolean');
+
+        function resolveMethod(cls, names, paramTypes) {
+            for (let i = 0; i < names.length; i++) {
+                try {
+                    return cls.__javaObject__.getMethod(names[i], paramTypes);
+                } catch (e) {}
+            }
+            return null;
+        }
+
+        const DRAW_STRING_METHOD = resolveMethod(
+            GuiGraphicsClass,
+            ['m_280614_', 'drawString'],
+            [FontClass.__javaObject__, Component.__javaObject__, JInteger.TYPE, JInteger.TYPE, JInteger.TYPE, JBoolean.TYPE]
+        );
+        const FONT_WIDTH_METHOD = resolveMethod(
+            FontClass,
+            ['m_92852_', 'width'],
+            [FormattedTextClass.__javaObject__]
+        );
 
         const TEX_PANEL_MAIN     = new ResourceLocation('lehavre', 'textures/gui/panel_main.png');
         const TEX_PANEL_CARD     = new ResourceLocation('lehavre', 'textures/gui/panel_card.png');
@@ -130,11 +155,17 @@ if (Platform.isClientEnvironment()) {
         }
 
         function drawComponentString(g, font, comp, x, y, color, shadow) {
-            if (typeof g.m_280614_ === 'function') {
-                g.m_280614_(font, comp, x | 0, y | 0, color | 0, !!shadow);
-            } else {
-                g['drawString(net.minecraft.client.gui.Font,net.minecraft.network.chat.Component,int,int,int,boolean)'](font, comp, x | 0, y | 0, color | 0, !!shadow);
+            if (DRAW_STRING_METHOD) {
+                DRAW_STRING_METHOD.invoke(g, [font, comp, JInteger.valueOf(x | 0), JInteger.valueOf(y | 0), JInteger.valueOf(color | 0), JBoolean.valueOf(!!shadow)]);
             }
+        }
+
+        function fontWidth(font, comp) {
+            if (!comp) return 0;
+            if (FONT_WIDTH_METHOD) {
+                return Number(FONT_WIDTH_METHOD.invoke(font, [comp]));
+            }
+            return String(comp.getString()).length * 6;
         }
 
         function drawScaledText(g, font, text, x, y, scale, color, shadow, fontLoc) {
@@ -152,7 +183,7 @@ if (Platform.isClientEnvironment()) {
         function drawBadge(g, font, label, x, y, bgCol, bdCol, txtCol, scale, customH) {
             let sc = scale || 0.72;
             let comp = makeText(label, FONT_MONO);
-            let tw = Math.ceil(font.width(comp) * sc);
+            let tw = Math.ceil(fontWidth(font, comp) * sc);
             let bw = tw + 10;
             let bh = customH || 11;
             let tex = (bdCol === C_EMERALD_BD) ? TEX_BADGE_EMERALD : TEX_BADGE_AMBER;
@@ -162,7 +193,7 @@ if (Platform.isClientEnvironment()) {
         }
 
         function getBadgeWidth(font, label, scale) {
-            return Math.ceil(font.width(makeText(label, FONT_MONO)) * (scale || 0.72)) + 10;
+            return Math.ceil(fontWidth(font, makeText(label, FONT_MONO)) * (scale || 0.72)) + 10;
         }
 
         function stripColors(str) {
@@ -582,6 +613,7 @@ if (Platform.isClientEnvironment()) {
                 let screen = event.getContainerScreen();
                 let profile = getTableProfile(screen);
                 if (!profile) return;
+                try { screen.slotColor = 0; } catch (e) {}
 
                 let g = event.getGuiGraphics();
                 let mc = Minecraft.getInstance();
@@ -656,6 +688,7 @@ if (Platform.isClientEnvironment()) {
                 let screen = event.getContainerScreen();
                 let profile = getTableProfile(screen);
                 if (!profile) return;
+                try { screen.slotColor = 0; } catch (e) {}
 
                 let g = event.getGuiGraphics();
                 let mc = Minecraft.getInstance();
@@ -666,7 +699,7 @@ if (Platform.isClientEnvironment()) {
                 // NB : Dans ContainerScreenEvent.Render.Foreground, la matrice est déjà translatée à (leftPos, topPos).
                 // 1. Recouvrir proprement le titre vanilla (y compris les titres longs comme "• Soins")
                 let headerH = (profile.mode === 'worktable_framed') ? 12 : 14;
-                let vanillaTitleW = screen.getTitle() ? (font.width(screen.getTitle()) + 14) : (gw - 4);
+                let vanillaTitleW = screen.getTitle() ? (fontWidth(font, screen.getTitle()) + 14) : (gw - 4);
                 let coverW = Math.max(gw - 4, vanillaTitleW);
                 fillRect(g, 2, 1, coverW, headerH + 2, C_OUTER_BG);
                 blitTex(g, TEX_HEADER_BAR, 2, 1, gw - 4, headerH + 2, 512, 64);

@@ -475,15 +475,6 @@ function openPreparationPage(player, pageIndex) {
             }
         });
 
-        // (2, 0) : Bouton Armoire des Ingrédients
-        gui.button(2, 0, Item.of('minecraft:chest').withName(Text.of('§e§l📦 Armoire des Ingrédients')), Text.of('§e§l📦 Armoire'), event => {
-            if (global.openMedicalSuppliesGUI) {
-                global.openMedicalSuppliesGUI(event.slot.gui.player, 0);
-            } else {
-                event.slot.gui.player.tell(Text.of('§c[Armoire] Armoire non disponible.'));
-            }
-        });
-
         // (4, 0) : Indicateur de Page HUD
         gui.slot(4, 0, slot => {
             slot.item = Item.of('minecraft:compass')
