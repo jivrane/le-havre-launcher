@@ -129,13 +129,21 @@ if (Platform.isClientEnvironment()) {
             }
         }
 
+        function drawComponentString(g, font, comp, x, y, color, shadow) {
+            if (typeof g.m_280614_ === 'function') {
+                g.m_280614_(font, comp, x | 0, y | 0, color | 0, !!shadow);
+            } else {
+                g['drawString(net.minecraft.client.gui.Font,net.minecraft.network.chat.Component,int,int,int,boolean)'](font, comp, x | 0, y | 0, color | 0, !!shadow);
+            }
+        }
+
         function drawScaledText(g, font, text, x, y, scale, color, shadow, fontLoc) {
             let pose = g.pose();
             pose.pushPose();
             try {
                 pose.translate(x, y, 0);
                 pose.scale(scale, scale, 1.0);
-                g.drawString(font, makeText(text, fontLoc), 0, 0, color | 0, !!shadow);
+                drawComponentString(g, font, makeText(text, fontLoc), 0, 0, color | 0, !!shadow);
             } finally {
                 pose.popPose();
             }
@@ -455,7 +463,8 @@ if (Platform.isClientEnvironment()) {
             let slots = menu.slots;
             let invBorderY = gh - 84;
 
-            // Remplace le fond gris vanilla (generic_54.png) par la carte métal Le Havre
+            // Remplace le fond gris vanilla (generic_54.png) par la carte métal Le Havre (100% opaque)
+            fillRect(g, gx, gy, gw, gh, argb(255, 14, 18, 25));
             drawCard(g, gx, gy, gw, gh, true);
 
             // Zone carte supérieure des crafts / commandes
@@ -517,6 +526,7 @@ if (Platform.isClientEnvironment()) {
             let slots = menu.slots;
             let invBorderY = gh - 84;
 
+            fillRect(g, gx, gy, gw, gh, argb(255, 14, 18, 25));
             drawCard(g, gx, gy, gw, gh, true);
 
             // Carte zone craft
@@ -654,8 +664,11 @@ if (Platform.isClientEnvironment()) {
                 let gh = screen.getYSize();
 
                 // NB : Dans ContainerScreenEvent.Render.Foreground, la matrice est déjà translatée à (leftPos, topPos).
-                // 1. Recouvrir proprement le titre vanilla (titleLabelX=8, titleLabelY=6)
+                // 1. Recouvrir proprement le titre vanilla (y compris les titres longs comme "• Soins")
                 let headerH = (profile.mode === 'worktable_framed') ? 12 : 14;
+                let vanillaTitleW = screen.getTitle() ? (font.width(screen.getTitle()) + 14) : (gw - 4);
+                let coverW = Math.max(gw - 4, vanillaTitleW);
+                fillRect(g, 2, 1, coverW, headerH + 2, C_OUTER_BG);
                 blitTex(g, TEX_HEADER_BAR, 2, 1, gw - 4, headerH + 2, 512, 64);
                 fillRect(g, 5, 4, 2, headerH - 4, C_AMBER);
 
@@ -665,6 +678,7 @@ if (Platform.isClientEnvironment()) {
 
                 // 2. Recouvrir proprement le label "Inventaire" (inventoryLabelY = gh - 94)
                 let invBarY = gh - 95;
+                fillRect(g, 4, invBarY - 1, gw - 8, 12, C_OUTER_BG);
                 blitTex(g, TEX_HEADER_BAR, 4, invBarY - 1, gw - 8, 12, 512, 64);
                 fillRect(g, 8, invBarY + 3, 3, 4, C_AMBER);
                 drawScaledText(g, font, 'INVENTAIRE DU SURVIVANT', 14, invBarY + 2, 0.64, C_TEXT_MUTED, false, FONT_MONO);
