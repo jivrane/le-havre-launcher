@@ -40,6 +40,12 @@ if (Platform.isClientEnvironment()) {
         const C_TEXT_MUTED    = argb(255, 156, 163, 175); // #9ca3af
         const C_TEXT_DIM      = argb(255, 107, 114, 128); // #6b7280
         const C_TINT_WORK     = argb(115, 8, 11, 15);     // Voile sombre pour tables vanilla à animations
+        const C_RADAR_GRID    = argb(14, 245, 158, 11);   // Grille radar subtile du launcher
+        const C_SCANLINE      = argb(22, 0, 0, 0);        // Lignes CRT subtiles
+        const C_METAL_SPEC    = argb(18, 255, 255, 255);  // Biseau haut métallique (.panel-metal)
+
+        let loggedBgError = false;
+        let loggedFgError = false;
 
         function fillRect(g, x, y, w, h, color) {
             if (w <= 0 || h <= 0) return;
@@ -54,9 +60,39 @@ if (Platform.isClientEnvironment()) {
             fillRect(g, x + w - 1, y, 1, h, color);
         }
 
+        function drawChamferBorder(g, x, y, w, h, color) {
+            if (w <= 3 || h <= 3) return;
+            fillRect(g, x + 1, y, w - 2, 1, color);
+            fillRect(g, x + 1, y + h - 1, w - 2, 1, color);
+            fillRect(g, x, y + 1, 1, h - 2, color);
+            fillRect(g, x + w - 1, y + 1, 1, h - 2, color);
+        }
+
+        function drawTechPattern(g, x, y, w, h) {
+            // Grille radar 16px + scanlines 4px inspirées de index.css
+            for (let gx = x + 12; gx < x + w - 2; gx += 16) {
+                fillRect(g, gx, y + 1, 1, h - 2, C_RADAR_GRID);
+            }
+            for (let gy = y + 12; gy < y + h - 2; gy += 16) {
+                fillRect(g, x + 1, gy, w - 2, 1, C_RADAR_GRID);
+            }
+            for (let sy = y + 2; sy < y + h - 2; sy += 4) {
+                fillRect(g, x + 1, sy, w - 2, 1, C_SCANLINE);
+            }
+        }
+
+        function drawHazardBar(g, x, y, w) {
+            for (let hx = x; hx < x + w - 2; hx += 8) {
+                let seg = Math.min(4, (x + w) - hx);
+                fillRect(g, hx, y, seg, 2, C_AMBER);
+            }
+        }
+
         function drawCard(g, x, y, w, h, amberTopGlow) {
             g.fillGradient(x | 0, y | 0, (x + w) | 0, (y + h) | 0, C_PANEL_TOP, C_PANEL_BOT);
-            drawBorder(g, x, y, w, h, C_BORDER);
+            drawTechPattern(g, x, y, w, h);
+            drawChamferBorder(g, x, y, w, h, C_BORDER);
+            fillRect(g, x + 2, y + 1, w - 4, 1, C_METAL_SPEC);
             if (amberTopGlow) {
                 let glowW = Math.max(10, (w * 0.65) | 0);
                 let glowX = (x + ((w - glowW) / 2)) | 0;
@@ -527,17 +563,20 @@ if (Platform.isClientEnvironment()) {
                 let outerH = (hasTopBar ? (gh + 27) : (gh + 12)) + ((gy + gh + 16 <= sh) ? 10 : 0);
 
                 fillRect(g, outerX, outerY, outerW, outerH, C_OUTER_BG);
-                drawBorder(g, outerX, outerY, outerW, outerH, C_BORDER);
+                drawTechPattern(g, outerX, outerY, outerW, outerH);
+                drawChamferBorder(g, outerX, outerY, outerW, outerH, C_BORDER);
 
                 // Barre supérieure style "LE HAVRE B.A.S.E. v1.0.0"
                 if (hasTopBar) {
                     fillRect(g, outerX + 1, outerY + 1, outerW - 2, 14, C_HEADER_BAR);
                     fillRect(g, outerX + 1, outerY + 15, outerW - 2, 1, C_BORDER_SUB);
-                    fillRect(g, outerX + 5, outerY + 5, 5, 5, C_AMBER);
-                    drawScaledText(g, font, 'LE HAVRE', outerX + 13, outerY + 4, 0.78, C_AMBER, false);
-                    drawScaledText(g, font, 'B.A.S.E. v1.0.0', outerX + 54, outerY + 5, 0.65, C_TEXT_MUTED, false);
+                    drawHazardBar(g, outerX + 2, outerY + 1, 24);
+                    let pulse = (Math.sin(Date.now() / 420) > 0) ? C_AMBER : C_AMBER_LIGHT;
+                    fillRect(g, outerX + 5, outerY + 6, 4, 4, pulse);
+                    drawScaledText(g, font, 'LE HAVRE', outerX + 13, outerY + 5, 0.78, C_AMBER, false);
+                    drawScaledText(g, font, 'B.A.S.E. v1.0.0', outerX + 54, outerY + 6, 0.65, C_TEXT_MUTED, false);
                     let statusW = getBadgeWidth(font, profile.status, 0.60);
-                    drawBadge(g, font, profile.status, outerX + outerW - statusW - 4, outerY + 3, C_EMERALD_BG, C_EMERALD_BD, C_EMERALD_TXT, 0.60, 9);
+                    drawBadge(g, font, profile.status, outerX + outerW - statusW - 4, outerY + 4, C_EMERALD_BG, C_EMERALD_BD, C_EMERALD_TXT, 0.60, 9);
                 }
 
                 // 2. Ailes latérales tactiques (si l'écran est assez large)
@@ -562,11 +601,15 @@ if (Platform.isClientEnvironment()) {
                 if (gy + gh + 16 <= sh) {
                     let footY = gy + gh + 2;
                     drawScaledText(g, font, 'CONSOLE OPÉRATIONNELLE // ' + profile.sub, gx, footY + 1, 0.64, C_TEXT_DIM, false);
-                    fillRect(g, gx + gw - 28, footY + 2, 3, 3, C_EMERALD);
+                    let ledCol = (Math.sin(Date.now() / 500) > 0) ? C_EMERALD : C_EMERALD_TXT;
+                    fillRect(g, gx + gw - 28, footY + 2, 3, 3, ledCol);
                     drawScaledText(g, font, 'SYNC', gx + gw - 22, footY + 1, 0.64, C_EMERALD, false);
                 }
             } catch (err) {
-                // Fail-safe silencieux pour ne jamais bloquer le rendu écran
+                if (!loggedBgError) {
+                    loggedBgError = true;
+                    console.error('[Le Havre HUD] Erreur rendu Background: ' + err);
+                }
             }
         });
 
@@ -602,7 +645,12 @@ if (Platform.isClientEnvironment()) {
                 drawBorder(g, 5, invBarY, gw - 10, 10, C_BORDER_SUB);
                 fillRect(g, 8, invBarY + 3, 3, 4, C_AMBER);
                 drawScaledText(g, font, 'INVENTAIRE DU SURVIVANT', 14, invBarY + 2, 0.66, C_TEXT_MUTED, false);
-            } catch (err) {}
+            } catch (err) {
+                if (!loggedFgError) {
+                    loggedFgError = true;
+                    console.error('[Le Havre HUD] Erreur rendu Foreground: ' + err);
+                }
+            }
         });
 
         console.log('[Le Havre HUD] Interface tactique chargee pour toutes les tables !');
