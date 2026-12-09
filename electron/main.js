@@ -5,10 +5,11 @@ import { app, BrowserWindow, ipcMain, shell } from 'electron';
 import path from 'path';
 import fs from 'fs';
 import { fileURLToPath } from 'url';
-import net from 'net';
 import { Auth } from 'msmc';
 import { synchronizeGameFiles } from './syncManager.js';
 import { launchMinecraft } from './gameLauncher.js';
+import { pingMinecraftServer } from './serverPing.js';
+import { DEFAULT_SERVER, resolveServerAddress } from './serverConfig.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -31,8 +32,8 @@ const defaultSettings = {
   javaPath: '',
   jvmArgs: '-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200',
   autoConnect: false,
-  serverIp: '',
-  serverPort: 25565,
+  serverIp: '', // vide = adresse par défaut (electron/serverConfig.js)
+  serverPort: DEFAULT_SERVER.port,
   gitManifestUrl: 'https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/manifest.json'
 };
 
@@ -188,41 +189,15 @@ ipcMain.handle('auth-microsoft-login', async () => {
   }
 });
 
-// IPC : Ping du serveur Minecraft
-ipcMain.handle('server-ping', async (_event, { host, port }) => {
-  return new Promise((resolve) => {
-    const socket = new net.Socket();
-    const timeout = 3000;
-    let resolved = false;
-
-    socket.setTimeout(timeout);
-
-    const startTime = Date.now();
-
-    socket.connect(port || 25565, host || '127.0.0.1', () => {
-      const ping = Date.now() - startTime;
-      resolved = true;
-      socket.destroy();
-      resolve({ online: true, ping, players: { online: 0, max: 50 }, motd: 'Serveur Le Havre - Post-Apocalypse' });
-    });
-
-    socket.on('error', () => {
-      if (!resolved) {
-        resolved = true;
-        socket.destroy();
-        resolve({ online: false, ping: -1, error: 'Serveur hors-ligne' });
-      }
-    });
-
-    socket.on('timeout', () => {
-      if (!resolved) {
-        resolved = true;
-        socket.destroy();
-        resolve({ online: false, ping: -1, error: 'Délai d\'attente dépassé' });
-      }
-    });
-  });
+// IPC : Ping du serveur Minecraft (vrai Server List Ping : joueurs, MOTD, version)
+// Sans adresse fournie, on utilise celle des paramètres, puis l'adresse par défaut du launcher.
+ipcMain.handle('server-ping', async (_event, { host, port } = {}) => {
+  const address = resolveServerAddress(host ? { serverIp: host, serverPort: port } : loadSettings());
+  const result = await pingMinecraftServer(address.host, address.port);
+  return { ...result, host: address.host, port: address.port };
 });
+
+ipcMain.handle('server-get-default', () => ({ ...DEFAULT_SERVER }));
 
 // IPC : Lancement du jeu et Synchronisation des fichiers
 ipcMain.handle('game-launch', async (_event, options) => {
@@ -278,8 +253,8 @@ ipcMain.handle('game-launch', async (_event, options) => {
         ram: options.ram || settings.ram || 6,
         jvmArgs: settings.jvmArgs,
         mclcAuth: storedUser.mclcAuth,
-        serverIp: settings.serverIp,
-        serverPort: settings.serverPort,
+        serverIp: resolveServerAddress(settings).host,
+        serverPort: resolveServerAddress(settings).port,
         autoConnect: settings.autoConnect,
         javaPath: settings.javaPath
       },
