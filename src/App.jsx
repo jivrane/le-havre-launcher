@@ -14,7 +14,7 @@ export default function App() {
   const [authLoading, setAuthLoading] = useState(false);
   const [settings, setSettings] = useState(null);
   const [showSettings, setShowSettings] = useState(false);
-  const [serverStatus, setServerStatus] = useState({ online: true, ping: 24, players: { online: 8, max: 50 } });
+  const [serverStatus, setServerStatus] = useState({ online: false, loading: true, ping: -1 });
   const [isLaunching, setIsLaunching] = useState(false);
   const [syncProgress, setSyncProgress] = useState(null);
   const [gameRunning, setGameRunning] = useState(false);
@@ -54,7 +54,8 @@ export default function App() {
         });
       } else {
         // Mode développement navigateur (mock)
-        setSettings({ ram: 6, serverIp: '127.0.0.1', serverPort: 25565 });
+        setSettings({ ram: 6, serverIp: '', serverPort: 25565 });
+        setServerStatus({ online: false, ping: -1, loading: false, error: 'Mode navigateur' });
       }
     }
 
@@ -63,11 +64,13 @@ export default function App() {
 
   const refreshServer = async (currentSettings = settings) => {
     if (!window.electronAPI) return;
+    setServerStatus((prev) => ({ ...prev, loading: true }));
+    // Adresse vide = le process principal utilise l'adresse par défaut du launcher
     const res = await window.electronAPI.checkServerStatus(
-      currentSettings?.serverIp || '127.0.0.1',
+      currentSettings?.serverIp || '',
       currentSettings?.serverPort || 25565
     );
-    if (res) setServerStatus(res);
+    setServerStatus(res ? { ...res, loading: false } : { online: false, ping: -1, loading: false });
   };
 
   const handleLogin = async () => {

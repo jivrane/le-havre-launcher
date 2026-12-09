@@ -1,8 +1,13 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { X, Settings, Folder, Save, Sliders, Server, GitBranch } from 'lucide-react';
 
 export default function SettingsModal({ settings, onSave, onClose, onOpenFolder }) {
   const [formData, setFormData] = useState(settings || {});
+  const [defaultServer, setDefaultServer] = useState(null);
+
+  useEffect(() => {
+    window.electronAPI?.getDefaultServer?.().then(setDefaultServer).catch(() => {});
+  }, []);
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -77,8 +82,9 @@ export default function SettingsModal({ settings, onSave, onClose, onOpenFolder 
               </label>
               <input 
                 type="text" 
-                value={formData.serverIp || '127.0.0.1'} 
-                onChange={(e) => setFormData({ ...formData, serverIp: e.target.value })}
+                value={formData.serverIp || ''} 
+                onChange={(e) => setFormData({ ...formData, serverIp: e.target.value.trim() })}
+                placeholder={defaultServer ? `Par défaut : ${defaultServer.host}` : 'Adresse par défaut'}
                 className="w-full bg-black/60 border border-gray-800 focus:border-amber-500 rounded p-2 text-gray-200 outline-none"
               />
             </div>
