@@ -17,6 +17,9 @@
     "directories": {
       "output": "dist-electron"
     },
+    "asarUnpack": [
+      "node_modules/win-ca/lib/**"
+    ],
     "files": [
       "dist/**/*",
       "electron/**/*",
