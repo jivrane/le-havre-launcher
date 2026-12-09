@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-06T22:16:26.530Z",
+  "generatedAt": "2026-12-09T20:42:53.283Z",
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
@@ -931,33 +931,51 @@
     },
     {
       "path": "kubejs/assets/kubejs/blockstates/medicine_table.json",
-      "size": 85,
-      "sha1": "0540448f0510c1624a71929e823e34b44c786f82",
+      "size": 307,
+      "sha1": "269ad2a1769df4ddb481298b42369f62ffe8c6ec",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/blockstates/medicine_table.json"
     },
     {
+      "path": "kubejs/assets/kubejs/blockstates/medicine_table_right.json",
+      "size": 331,
+      "sha1": "c73da4a8bcb81a8ffe94f320b6a7cd9cf8366e47",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/blockstates/medicine_table_right.json"
+    },
+    {
       "path": "kubejs/assets/kubejs/lang/en_us.json",
-      "size": 58,
-      "sha1": "1a51fbafdd9f36a2738d349c65bdc72efda7ce17",
+      "size": 119,
+      "sha1": "917faf65b25f0ae3ddbdc0261e42a0dfca1726f8",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/lang/en_us.json"
     },
     {
       "path": "kubejs/assets/kubejs/lang/fr_fr.json",
-      "size": 58,
-      "sha1": "1a51fbafdd9f36a2738d349c65bdc72efda7ce17",
+      "size": 119,
+      "sha1": "917faf65b25f0ae3ddbdc0261e42a0dfca1726f8",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/lang/fr_fr.json"
     },
     {
       "path": "kubejs/assets/kubejs/models/block/medicine_table.json",
-      "size": 417,
-      "sha1": "395c05081893e0f259b5bdbd35e1756d045fa861",
+      "size": 44015,
+      "sha1": "b10129b57ba01d4b11373896fbb8f1b579d1d958",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/models/block/medicine_table.json"
     },
     {
+      "path": "kubejs/assets/kubejs/models/block/medicine_table_right.json",
+      "size": 77164,
+      "sha1": "37831500a11df2bab7ec7d6467d3914474d80827",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/models/block/medicine_table_right.json"
+    },
+    {
       "path": "kubejs/assets/kubejs/models/item/medicine_table.json",
-      "size": 46,
-      "sha1": "9752e25ed0928c92caf295476afec9541fbddd82",
+      "size": 119988,
+      "sha1": "c1d374be3ae9f860938321ee6d1a60b4b94ae435",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/models/item/medicine_table.json"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/block/medicine_table.png",
+      "size": 115622,
+      "sha1": "6a995babf20dc2b558f06f76cfecda6cb9ee275c",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/textures/block/medicine_table.png"
     },
     {
       "path": "kubejs/assets/lehavre/font/consolab.ttf",
@@ -1057,8 +1075,8 @@
     },
     {
       "path": "kubejs/server_scripts/medicine_table.js",
-      "size": 93264,
-      "sha1": "44ddfa3fa3815cf3161fe8cb0e4be57b4d430eb6",
+      "size": 93136,
+      "sha1": "6926a99e32a71676ef4bb8ddd7fb11e06c9d6144",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/medicine_table.js"
     },
     {
@@ -1117,8 +1135,8 @@
     },
     {
       "path": "kubejs/startup_scripts/medicine_table.js",
-      "size": 288,
-      "sha1": "79a027c05cdc39d7e6dbbe3f005b835432f761fb",
+      "size": 1025,
+      "sha1": "0d50e31977cdf56ec5e3494b2d2797403c07f6fc",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/medicine_table.js"
     },
     {

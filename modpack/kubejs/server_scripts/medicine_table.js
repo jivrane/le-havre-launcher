@@ -900,51 +900,6 @@ function openMedicinePage(player, pageIndex) {
                 ]);
         });
 
-        // (6, 0) : Dossier médical personnel du joueur
-        gui.slot(6, 0, slot => {
-            let unlList = getUnlockedCraftsList(player);
-            let lckList = getLockedCraftsList(player);
-            let playerIsMedic = isMedic(player);
-
-            let dossierLore = [
-                Text.of(`§7Praticien : §e${player.username}`),
-                Text.of(`§7Statut : ${playerIsMedic ? '§a✚ Médecin Officiel' : '§7Civil'}`),
-                Text.of(`§7Niveau Général : ${playerTierInfo.badge} §f${playerTierInfo.title}`),
-                Text.of(`§7Qualification : §f${playerTierInfo.subtitle}`),
-                Text.of(`§7Maîtrise : §f${playerTierInfo.maitrise}`),
-                Text.of('§8--------------------------------')
-            ];
-
-            if (unlList.length > 0) {
-                dossierLore.push(Text.of(`§a★ Déblocages spécifiques (${unlList.length}) : §7${unlList.join(', ')}`));
-            } else {
-                dossierLore.push(Text.of('§7Déblocages spécifiques : §8Aucun'));
-            }
-
-            if (lckList.length > 0) {
-                dossierLore.push(Text.of(`§c🔒 Verrouillages stricts (${lckList.length}) : §7${lckList.join(', ')}`));
-            }
-
-            // Affichage des séquelles / conséquences actives
-            try {
-                if (global.getPlayerConsequencesList) {
-                    let consList = global.getPlayerConsequencesList(player);
-                    if (consList.length > 0) {
-                        dossierLore.push(Text.of('§8--------------------------------'));
-                        dossierLore.push(Text.of(`§c⚠️ Séquelles actives (${consList.length}) :`));
-                        for (let c of consList) {
-                            dossierLore.push(Text.of(`  §c✖ ${c.name} §8(${c.durationText})`));
-                        }
-                    } else {
-                        dossierLore.push(Text.of('§a✔ Santé : §fAucune séquelle active'));
-                    }
-                }
-            } catch (e) {}
-
-            slot.item = Item.of('minecraft:book')
-                .withName(Text.of(`§b§lDossier Médical : §f${player.username}`))
-                .withLore(dossierLore);
-        });
 
         // ==========================================
         // LIGNE 1 : SÉLECTEUR DE PALIERS (TIERS 1-5)
@@ -1941,11 +1896,57 @@ ServerEvents.commandRegistry(event => {
 // 8. INTERACTIONS EN JEU (BLOCS & ITEMS)
 // ========================================================
 
-// Clic droit sur le bloc Table de Médecine
-BlockEvents.rightClicked('kubejs:medicine_table', event => {
-    if (event.hand.name() !== 'MAIN_HAND') return;
-    openMedicinePage(event.player, 0);
-    event.success();
+// --- TABLE SUR 2 BLOCS ---
+// kubejs:medicine_table (moitié gauche, bloc posé) + kubejs:medicine_table_right (moitié droite, automatique).
+// Décalage [x, z] vers la moitié droite selon l'orientation (droite du joueur qui fait face au bureau).
+const MED_TABLE = 'kubejs:medicine_table';
+const MED_TABLE_RIGHT = 'kubejs:medicine_table_right';
+const MED_TABLE_RIGHT_OFFSET = { north: [-1, 0], east: [0, -1], south: [1, 0], west: [0, 1] };
+
+// Renvoie l'autre moitié du bureau (fromMain = true : depuis la moitié gauche)
+function medTableOtherHalf(block, fromMain) {
+    const off = MED_TABLE_RIGHT_OFFSET[String(block.properties.get('facing'))];
+    if (!off) return null;
+    const s = fromMain ? 1 : -1;
+    return block.offset(off[0] * s, 0, off[1] * s);
+}
+
+// Pose : place la moitié droite, ou annule s'il n'y a pas la place
+BlockEvents.placed(MED_TABLE, event => {
+    const other = medTableOtherHalf(event.block, true);
+    if (!other) return;
+    const st = other.blockState;
+    if (!(st.isAir() || st.canBeReplaced())) {
+        if (event.entity && event.entity.isPlayer()) {
+            event.entity.setStatusMessage(Text.of('§c[Médecine] Pas assez de place : la table fait 2 blocs de large (la 2e moitié va à droite).'));
+        }
+        event.cancel();
+        return;
+    }
+    other.set(MED_TABLE_RIGHT, { facing: String(event.block.properties.get('facing')) });
+});
+
+// Casse de la moitié gauche : retire la moitié droite (la gauche donne l'objet normalement)
+BlockEvents.broken(MED_TABLE, event => {
+    const other = medTableOtherHalf(event.block, true);
+    if (other && String(other.id) === MED_TABLE_RIGHT) other.set('minecraft:air');
+});
+
+// Casse de la moitié droite : casse la gauche (qui donne l'objet, sauf en créatif)
+BlockEvents.broken(MED_TABLE_RIGHT, event => {
+    const main = medTableOtherHalf(event.block, false);
+    if (!main || String(main.id) !== MED_TABLE) return;
+    if (event.entity && event.entity.isCreative()) main.set('minecraft:air');
+    else main.level.destroyBlock(main.pos, true);
+});
+
+// Clic droit sur l'une ou l'autre moitié de la Table de Médecine
+[MED_TABLE, MED_TABLE_RIGHT].forEach(id => {
+    BlockEvents.rightClicked(id, event => {
+        if (event.hand.name() !== 'MAIN_HAND') return;
+        openMedicinePage(event.player, 0);
+        event.success();
+    });
 });
 
 // Clic droit avec accroupissement sur l'alambic

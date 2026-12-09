@@ -7,15 +7,16 @@ $ErrorActionPreference = "Stop"
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 $ProjectDir = Split-Path -Parent $ScriptDir
 
-Write-Host "==========================================" -ForegroundColor Amber
+Write-Host "==========================================" -ForegroundColor DarkYellow
 Write-Host "   LE HAVRE // SYNCHRONISATION GITHUB     " -ForegroundColor Yellow
-Write-Host "==========================================" -ForegroundColor Amber
+Write-Host "==========================================" -ForegroundColor DarkYellow
 
 Set-Location $ProjectDir
 
 # 1. Générer le nouveau manifest.json
 Write-Host "[1/3] Génération du manifeste des mods..." -ForegroundColor Cyan
 & "C:\Program Files\nodejs\node.exe" "$ScriptDir\generate-manifest.js"
+if ($LASTEXITCODE -ne 0) { throw "generate-manifest.js a echoue (code $LASTEXITCODE) : rien n'a ete commite." }
 
 # 2. Vérifier les changements Git
 Write-Host "`n[2/3] Préparation des fichiers Git..." -ForegroundColor Cyan
