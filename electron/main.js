@@ -1,6 +1,5 @@
-// Fix TLS interception (NextDNS, proxies d'entreprise, etc.) pour que MCLC puisse contacter Mojang
-process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
-
+// Doit rester le premier import : ajoute les certificats racines Windows avant toute connexion
+import './systemCerts.js';
 import { app, BrowserWindow, ipcMain, shell } from 'electron';
 import path from 'path';
 import fs from 'fs';
