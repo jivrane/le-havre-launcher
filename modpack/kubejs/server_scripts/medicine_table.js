@@ -900,6 +900,51 @@ function openMedicinePage(player, pageIndex) {
                 ]);
         });
 
+        // (6, 0) : Dossier médical personnel du joueur
+        gui.slot(6, 0, slot => {
+            let unlList = getUnlockedCraftsList(player);
+            let lckList = getLockedCraftsList(player);
+            let playerIsMedic = isMedic(player);
+
+            let dossierLore = [
+                Text.of(`§7Praticien : §e${player.username}`),
+                Text.of(`§7Statut : ${playerIsMedic ? '§a✚ Médecin Officiel' : '§7Civil'}`),
+                Text.of(`§7Niveau Général : ${playerTierInfo.badge} §f${playerTierInfo.title}`),
+                Text.of(`§7Qualification : §f${playerTierInfo.subtitle}`),
+                Text.of(`§7Maîtrise : §f${playerTierInfo.maitrise}`),
+                Text.of('§8--------------------------------')
+            ];
+
+            if (unlList.length > 0) {
+                dossierLore.push(Text.of(`§a★ Déblocages spécifiques (${unlList.length}) : §7${unlList.join(', ')}`));
+            } else {
+                dossierLore.push(Text.of('§7Déblocages spécifiques : §8Aucun'));
+            }
+
+            if (lckList.length > 0) {
+                dossierLore.push(Text.of(`§c🔒 Verrouillages stricts (${lckList.length}) : §7${lckList.join(', ')}`));
+            }
+
+            // Affichage des séquelles / conséquences actives
+            try {
+                if (global.getPlayerConsequencesList) {
+                    let consList = global.getPlayerConsequencesList(player);
+                    if (consList.length > 0) {
+                        dossierLore.push(Text.of('§8--------------------------------'));
+                        dossierLore.push(Text.of(`§c⚠️ Séquelles actives (${consList.length}) :`));
+                        for (let c of consList) {
+                            dossierLore.push(Text.of(`  §c✖ ${c.name} §8(${c.durationText})`));
+                        }
+                    } else {
+                        dossierLore.push(Text.of('§a✔ Santé : §fAucune séquelle active'));
+                    }
+                }
+            } catch (e) {}
+
+            slot.item = Item.of('minecraft:book')
+                .withName(Text.of(`§b§lDossier Médical : §f${player.username}`))
+                .withLore(dossierLore);
+        });
 
         // ==========================================
         // LIGNE 1 : SÉLECTEUR DE PALIERS (TIERS 1-5)

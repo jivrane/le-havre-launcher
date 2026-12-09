@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-09T20:42:53.283Z",
+  "generatedAt": "2026-12-09T21:00:42.169Z",
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
@@ -1075,8 +1075,8 @@
     },
     {
       "path": "kubejs/server_scripts/medicine_table.js",
-      "size": 93136,
-      "sha1": "6926a99e32a71676ef4bb8ddd7fb11e06c9d6144",
+      "size": 95389,
+      "sha1": "37adfe8420de01a2f6df53842defc9e207325a90",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/medicine_table.js"
     },
     {
