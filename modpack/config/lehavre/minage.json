@@ -1,49 +1,64 @@
 {
   "enabled": true,
-  "cooldownTicks": 15,
-  "hitsToMine": 3,
+  "cooldownTicks": 20,
+  "hitsToMine": 5,
   "respawnCheckSeconds": 5,
   "respawnChance": 0.005,
   "durabilityChance": 0.5,
   "durabilityDamage": 1,
   "fortuneBonus": 0.33,
+  "font": "lehavre:hud",
   "ores": [
     {
       "label": "§6Or du Nether",
       "blocks": ["minecraft:nether_gold_ore"],
       "tags": [],
+      "hits": 5,
       "xp": 1,
       "drops": [
-        { "id": "minecraft:gold_nugget", "chance": 1.0, "min": 1, "max": 3 }
+        { "id": "minecraft:gold_nugget", "chance": 1.0, "min": 2, "max": 5, "name": "Pépites d'Or du Nether", "color": "#F5C542", "desc": "§7Grains d'or arrachés à la roche infernale." }
       ]
     },
     {
       "label": "§eOr",
       "blocks": ["minecraft:gold_ore", "minecraft:deepslate_gold_ore"],
       "tags": ["minecraft:gold_ores", "forge:ores/gold"],
-      "xp": 2,
+      "hits": 5,
+      "xp": 3,
       "drops": [
-        { "id": "minecraft:raw_gold", "chance": 0.6, "min": 1, "max": 1 },
-        { "id": "minecraft:gold_nugget", "chance": 0.5, "min": 1, "max": 3 }
+        { "id": "minecraft:raw_gold", "chance": 1.0, "min": 2, "max": 3, "name": "Minerai d'Or Brut", "color": "#FFD84A", "desc": "§7Bloc de roche aurifère, à fondre pour en tirer des lingots." },
+        { "id": "minecraft:gold_nugget", "chance": 0.5, "min": 1, "max": 3, "name": "Pépites d'Or", "color": "#F5C542", "desc": "§7Petits éclats d'or récupérés dans la gangue." }
       ]
     },
     {
       "label": "§7Fer",
       "blocks": ["minecraft:iron_ore", "minecraft:deepslate_iron_ore"],
       "tags": ["minecraft:iron_ores", "forge:ores/iron"],
-      "xp": 1,
+      "hits": 5,
+      "xp": 2,
       "drops": [
-        { "id": "minecraft:raw_iron", "chance": 0.75, "min": 1, "max": 1 },
-        { "id": "minecraft:iron_nugget", "chance": 0.5, "min": 1, "max": 3 }
+        { "id": "minecraft:raw_iron", "chance": 1.0, "min": 2, "max": 4, "name": "Minerai de Fer Brut", "color": "#D9C2AE", "desc": "§7Roche ferreuse lourde, à fondre pour en tirer des lingots." },
+        { "id": "minecraft:iron_nugget", "chance": 0.5, "min": 1, "max": 4, "name": "Éclats de Fer", "color": "#C8C8C8", "desc": "§7Fragments de fer détachés au coup de pioche." }
       ]
     },
     {
       "label": "§cCuivre",
       "blocks": ["minecraft:copper_ore", "minecraft:deepslate_copper_ore"],
       "tags": ["minecraft:copper_ores", "forge:ores/copper"],
+      "hits": 5,
       "xp": 1,
       "drops": [
-        { "id": "minecraft:raw_copper", "chance": 1.0, "min": 1, "max": 2 }
+        { "id": "minecraft:raw_copper", "chance": 1.0, "min": 2, "max": 4, "name": "Minerai de Cuivre Brut", "color": "#E07A4F", "desc": "§7Roche cuivrée aux reflets orangés, à fondre en lingots." }
+      ]
+    },
+    {
+      "label": "§8Charbon",
+      "blocks": ["minecraft:coal_ore", "minecraft:deepslate_coal_ore"],
+      "tags": ["minecraft:coal_ores", "forge:ores/coal"],
+      "hits": 5,
+      "xp": 1,
+      "drops": [
+        { "id": "minecraft:coal", "chance": 1.0, "min": 2, "max": 5, "name": "Charbon de Mine", "color": "#9A9A9A", "desc": "§7Combustible noir et friable, extrait des veines profondes." }
       ]
     }
   ]
