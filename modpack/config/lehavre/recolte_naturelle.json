@@ -50,9 +50,9 @@
     ]
   },
   {
-    "label": "§7Ferraille & Minerai",
+    "label": "§7Ferraille",
     "cooldownSec": 40,
-    "blocks": ["minecraft:iron_bars", "minecraft:rail", "minecraft:powered_rail", "minecraft:detector_rail", "minecraft:activator_rail", "minecraft:chain", "minecraft:iron_ore", "minecraft:deepslate_iron_ore", "minecraft:copper_ore", "minecraft:deepslate_copper_ore"],
+    "blocks": ["minecraft:iron_bars", "minecraft:rail", "minecraft:powered_rail", "minecraft:detector_rail", "minecraft:activator_rail", "minecraft:chain"],
     "tags": [],
     "drops": [
       { "id": "minecraft:iron_nugget", "chance": 0.60, "min": 2, "max": 4 },

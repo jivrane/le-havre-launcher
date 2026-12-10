@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-10T20:08:48.459Z",
+  "generatedAt": "2026-12-10T20:34:55.400Z",
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
@@ -732,6 +732,12 @@
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/laboratoire.json"
     },
     {
+      "path": "config/lehavre/minage.json",
+      "size": 1454,
+      "sha1": "86ac86ef0f924fb8e64680083d2c47e752a7e794",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/minage.json"
+    },
+    {
       "path": "config/lehavre/overdose.json",
       "size": 4755,
       "sha1": "9e1e777bc6e52321fa63d183defbf610f1e43bda",
@@ -739,8 +745,8 @@
     },
     {
       "path": "config/lehavre/recolte_naturelle.json",
-      "size": 2847,
-      "sha1": "0226981e55b54090acfe57c1afebfccaddea075f",
+      "size": 2725,
+      "sha1": "b1a8d37710bb6d6fd0a02c5d8037d2499a173e33",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/recolte_naturelle.json"
     },
     {
@@ -1459,8 +1465,8 @@
     },
     {
       "path": "mods/lehavre-1.0.0.jar",
-      "size": 394885,
-      "sha1": "292a2c25d8f2cc24d7d4439e3a58adcf335ee66d",
+      "size": 406438,
+      "sha1": "0dcb9e7f491dc56c81ba555638be5628f15347f0",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {
