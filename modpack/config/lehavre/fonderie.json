@@ -1,0 +1,96 @@
+{
+  "font": "lehavre:hud",
+  "fuels": {
+    "minecraft:coal": 8,
+    "minecraft:charcoal": 8,
+    "minecraft:coal_block": 80,
+    "minecraft:blaze_rod": 12,
+    "minecraft:lava_bucket": 100
+  },
+  "recipes": [
+    {
+      "id": "or_rose", "name": "Or Rose",
+      "inputs": [ { "id": "minecraft:gold_ingot", "count": 2 }, { "id": "minecraft:copper_ingot", "count": 1 } ],
+      "outputs": [ { "id": "minecraft:gold_ingot", "count": 3, "name": "Lingot d'Or Rose", "color": "#F2A7A0", "desc": "§7Alliage d'or et de cuivre, prisé pour les bijoux et la monnaie RP." } ],
+      "fuel": 6, "seconds": 20
+    },
+    {
+      "id": "bronze", "name": "Fil de Bronze",
+      "inputs": [ { "id": "minecraft:copper_ingot", "count": 3 }, { "id": "zombie_extreme:tin_plate", "count": 1 } ],
+      "outputs": [ { "id": "zombie_extreme:bronze_wire", "count": 4, "name": "Fil de Bronze", "color": "#CD8B4A", "desc": "§7Fil d'alliage cuivre-étain, souple et résistant." } ],
+      "fuel": 6, "seconds": 18
+    },
+    {
+      "id": "acier", "name": "Acier (fer + charbon)",
+      "inputs": [ { "id": "minecraft:iron_ingot", "count": 3 }, { "id": "minecraft:coal", "count": 2 } ],
+      "outputs": [ { "id": "zombie_extreme:ignotsteel", "count": 2, "name": "Lingot d'Acier", "color": "#9AA6B4", "desc": "§7Fer affiné au carbone : dur, solide, indispensable.", "bonusChance": 0.25, "bonusCount": 1 } ],
+      "fuel": 12, "seconds": 25
+    },
+    {
+      "id": "acier_brut", "name": "Acier brut",
+      "inputs": [ { "id": "zombie_extreme:raw_steel", "count": 2 } ],
+      "outputs": [ { "id": "zombie_extreme:ignotsteel", "count": 2, "name": "Lingot d'Acier", "color": "#9AA6B4", "desc": "§7Fer affiné au carbone : dur, solide, indispensable.", "bonusChance": 0.3, "bonusCount": 1 } ],
+      "fuel": 8, "seconds": 16
+    },
+    {
+      "id": "plomb", "name": "Plomb",
+      "inputs": [ { "id": "zombie_extreme:raw_lead", "count": 2 } ],
+      "outputs": [ { "id": "zombie_extreme:ignotlead", "count": 2, "name": "Lingot de Plomb", "color": "#7C8494", "desc": "§7Métal lourd et malléable : munitions, lests, blindages.", "bonusChance": 0.3, "bonusCount": 1 } ],
+      "fuel": 6, "seconds": 14
+    },
+    {
+      "id": "plaque_acier", "name": "Plaque d'Acier",
+      "inputs": [ { "id": "zombie_extreme:ignotsteel", "count": 3 } ],
+      "outputs": [ { "id": "zombie_extreme:steel_plate", "count": 1, "name": "Plaque d'Acier", "color": "#B4BEC8", "desc": "§7Tôle d'acier laminée, pour blindages et renforts." } ],
+      "fuel": 8, "seconds": 20
+    },
+    {
+      "id": "barre_acier", "name": "Barre d'Acier",
+      "inputs": [ { "id": "zombie_extreme:ignotsteel", "count": 1 } ],
+      "outputs": [ { "id": "zombie_extreme:steel_bar", "count": 2, "name": "Barre d'Acier", "color": "#B4BEC8", "desc": "§7Barre coulée en lingotière, base des outils et armes." } ],
+      "fuel": 4, "seconds": 12
+    },
+    {
+      "id": "plaque_plomb", "name": "Plaque de Plomb",
+      "inputs": [ { "id": "zombie_extreme:ignotlead", "count": 2 } ],
+      "outputs": [ { "id": "zombie_extreme:lead_plate", "count": 1, "name": "Plaque de Plomb", "color": "#8C94A4", "desc": "§7Plaque de plomb : protection contre les radiations." } ],
+      "fuel": 6, "seconds": 15
+    },
+    {
+      "id": "tuyau", "name": "Tuyau de Fer",
+      "inputs": [ { "id": "minecraft:iron_ingot", "count": 2 } ],
+      "outputs": [ { "id": "zombie_extreme:pipe", "count": 1, "name": "Tuyau de Fer", "color": "#C8C8C8", "desc": "§7Tube coulé pour la plomberie et les bricolages." } ],
+      "fuel": 4, "seconds": 12
+    },
+    {
+      "id": "fer", "name": "Lingots de Fer",
+      "inputs": [ { "id": "minecraft:raw_iron", "count": 4 } ],
+      "outputs": [ { "id": "minecraft:iron_ingot", "count": 5, "bonusChance": 0.25, "bonusCount": 1 } ],
+      "fuel": 6, "seconds": 15
+    },
+    {
+      "id": "cuivre", "name": "Lingots de Cuivre",
+      "inputs": [ { "id": "minecraft:raw_copper", "count": 4 } ],
+      "outputs": [ { "id": "minecraft:copper_ingot", "count": 5, "bonusChance": 0.25, "bonusCount": 1 } ],
+      "fuel": 6, "seconds": 15
+    },
+    {
+      "id": "or", "name": "Lingots d'Or",
+      "inputs": [ { "id": "minecraft:raw_gold", "count": 4 } ],
+      "outputs": [ { "id": "minecraft:gold_ingot", "count": 5, "bonusChance": 0.25, "bonusCount": 1 } ],
+      "fuel": 6, "seconds": 15
+    },
+    {
+      "id": "pepites_fer", "name": "Refonte des éclats de fer",
+      "inputs": [ { "id": "minecraft:iron_nugget", "count": 9 } ],
+      "outputs": [ { "id": "minecraft:iron_ingot", "count": 1 } ],
+      "fuel": 2, "seconds": 8
+    },
+    {
+      "id": "pepites_or", "name": "Refonte des pépites d'or",
+      "inputs": [ { "id": "minecraft:gold_nugget", "count": 9 } ],
+      "outputs": [ { "id": "minecraft:gold_ingot", "count": 1 } ],
+      "fuel": 2, "seconds": 8
+    }
+  ]
+}

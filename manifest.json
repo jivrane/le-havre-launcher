@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-10T21:03:45.998Z",
+  "generatedAt": "2026-12-10T21:42:09.836Z",
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
@@ -724,6 +724,12 @@
       "size": 8780,
       "sha1": "4ab52a875898c0adef187a27c9a82dfc1de5ab25",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/armoire.json"
+    },
+    {
+      "path": "config/lehavre/fonderie.json",
+      "size": 4846,
+      "sha1": "cd2c3e7ffc237659786f1b08857b1b2f8eb9d4f6",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/fonderie.json"
     },
     {
       "path": "config/lehavre/laboratoire.json",
@@ -1465,8 +1471,8 @@
     },
     {
       "path": "mods/lehavre-1.0.0.jar",
-      "size": 407536,
-      "sha1": "b9a98eee011dda0522a73a97d0dfd4e6e226d9bc",
+      "size": 609906,
+      "sha1": "f93c522fbde101ba100130021b38ab58e7128c00",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {
