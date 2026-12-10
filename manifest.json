@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-09T21:00:42.169Z",
+  "generatedAt": "2026-12-10T19:40:47.794Z",
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
@@ -930,54 +930,6 @@
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/customnpcs/pack.mcmeta"
     },
     {
-      "path": "kubejs/assets/kubejs/blockstates/medicine_table.json",
-      "size": 307,
-      "sha1": "269ad2a1769df4ddb481298b42369f62ffe8c6ec",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/blockstates/medicine_table.json"
-    },
-    {
-      "path": "kubejs/assets/kubejs/blockstates/medicine_table_right.json",
-      "size": 331,
-      "sha1": "c73da4a8bcb81a8ffe94f320b6a7cd9cf8366e47",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/blockstates/medicine_table_right.json"
-    },
-    {
-      "path": "kubejs/assets/kubejs/lang/en_us.json",
-      "size": 119,
-      "sha1": "917faf65b25f0ae3ddbdc0261e42a0dfca1726f8",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/lang/en_us.json"
-    },
-    {
-      "path": "kubejs/assets/kubejs/lang/fr_fr.json",
-      "size": 119,
-      "sha1": "917faf65b25f0ae3ddbdc0261e42a0dfca1726f8",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/lang/fr_fr.json"
-    },
-    {
-      "path": "kubejs/assets/kubejs/models/block/medicine_table.json",
-      "size": 44015,
-      "sha1": "b10129b57ba01d4b11373896fbb8f1b579d1d958",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/models/block/medicine_table.json"
-    },
-    {
-      "path": "kubejs/assets/kubejs/models/block/medicine_table_right.json",
-      "size": 77164,
-      "sha1": "37831500a11df2bab7ec7d6467d3914474d80827",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/models/block/medicine_table_right.json"
-    },
-    {
-      "path": "kubejs/assets/kubejs/models/item/medicine_table.json",
-      "size": 119988,
-      "sha1": "c1d374be3ae9f860938321ee6d1a60b4b94ae435",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/models/item/medicine_table.json"
-    },
-    {
-      "path": "kubejs/assets/kubejs/textures/block/medicine_table.png",
-      "size": 115622,
-      "sha1": "6a995babf20dc2b558f06f76cfecda6cb9ee275c",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/kubejs/textures/block/medicine_table.png"
-    },
-    {
       "path": "kubejs/assets/lehavre/font/consolab.ttf",
       "size": 391756,
       "sha1": "3339b90308996c977a9751be34a07db2da099e78",
@@ -1069,26 +1021,26 @@
     },
     {
       "path": "kubejs/server_scripts/consequence_system.js",
-      "size": 38800,
-      "sha1": "2cb0aa1ec0b7a8fb4fe430011ab312b8fd021e92",
+      "size": 224,
+      "sha1": "c4a9ba904cef80b5d598905fec8cea9a9a542558",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/consequence_system.js"
     },
     {
       "path": "kubejs/server_scripts/medicine_table.js",
-      "size": 95389,
-      "sha1": "37adfe8420de01a2f6df53842defc9e207325a90",
+      "size": 224,
+      "sha1": "c4a9ba904cef80b5d598905fec8cea9a9a542558",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/medicine_table.js"
     },
     {
       "path": "kubejs/server_scripts/overdose_system.js",
-      "size": 31108,
-      "sha1": "7693c05051ad78bca1d0e3041a2703276af9f821",
+      "size": 224,
+      "sha1": "c4a9ba904cef80b5d598905fec8cea9a9a542558",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/overdose_system.js"
     },
     {
       "path": "kubejs/server_scripts/preparation_table.js",
-      "size": 32878,
-      "sha1": "252bebb12dbd9f61777a49ee7ad83e61bf404f27",
+      "size": 224,
+      "sha1": "c4a9ba904cef80b5d598905fec8cea9a9a542558",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/preparation_table.js"
     },
     {
@@ -1105,8 +1057,8 @@
     },
     {
       "path": "kubejs/server_scripts/recolte_medicale.js",
-      "size": 17015,
-      "sha1": "9c93c9c089b4685c11737bb9943d799138c79e07",
+      "size": 224,
+      "sha1": "c4a9ba904cef80b5d598905fec8cea9a9a542558",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/recolte_medicale.js"
     },
     {
@@ -1135,14 +1087,14 @@
     },
     {
       "path": "kubejs/startup_scripts/medicine_table.js",
-      "size": 1025,
-      "sha1": "0d50e31977cdf56ec5e3494b2d2797403c07f6fc",
+      "size": 224,
+      "sha1": "c4a9ba904cef80b5d598905fec8cea9a9a542558",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/medicine_table.js"
     },
     {
       "path": "kubejs/startup_scripts/overdose_events.js",
-      "size": 459,
-      "sha1": "e16dd1b6428b9bcf954168f720e7668628ad18f5",
+      "size": 224,
+      "sha1": "c4a9ba904cef80b5d598905fec8cea9a9a542558",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/overdose_events.js"
     },
     {
@@ -1450,6 +1402,12 @@
       "size": 55258,
       "sha1": "7d83a56572d333ea352706872f565b8b8537085c",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/LegendaryTooltips-1.20.1-forge-1.4.5.jar"
+    },
+    {
+      "path": "mods/lehavre-1.0.0.jar",
+      "size": 244106,
+      "sha1": "4c8e8bccd3ea96260908b3d894defbb8acb8d4eb",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {
       "path": "mods/libIPN-forge-1.20-4.0.2.jar",

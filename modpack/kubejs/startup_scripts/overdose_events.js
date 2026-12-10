@@ -1,10 +1,2 @@
-// ========================================================
-// PONT FORGE EVENTS -> OVERDOSE SYSTEM (startup_scripts)
-// ForgeEvents n'est disponible que dans startup_scripts sous KubeJS 1.20.1
-// ========================================================
-
-ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingEntityUseItemEvent$Finish', event => {
-    if (global.onOverdoseUseItemFinish) {
-        global.onOverdoseUseItemFinish(event);
-    }
-});
+// Système médical déplacé dans le mod Forge « Le Havre » (mods/lehavre-*.jar).
+// Ce fichier est volontairement vide : il remplace l'ancien script KubeJS chez les joueurs (le launcher ne supprime pas les fichiers).

@@ -1,8 +1,0 @@
-{
-  "variants": {
-    "facing=north": { "model": "kubejs:block/medicine_table" },
-    "facing=east":  { "model": "kubejs:block/medicine_table", "y": 90 },
-    "facing=south": { "model": "kubejs:block/medicine_table", "y": 180 },
-    "facing=west":  { "model": "kubejs:block/medicine_table", "y": 270 }
-  }
-}
