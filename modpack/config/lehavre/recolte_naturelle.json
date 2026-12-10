@@ -1,0 +1,65 @@
+[
+  {
+    "label": "§aPlantes & Herbes",
+    "cooldownSec": 30,
+    "blocks": ["minecraft:grass", "minecraft:tall_grass", "minecraft:fern", "minecraft:large_fern", "minecraft:poppy", "minecraft:dandelion"],
+    "tags": [],
+    "drops": [
+      { "id": "minecraft:string", "chance": 0.45, "min": 1, "max": 2 },
+      { "id": "minecraft:wheat", "chance": 0.30, "min": 1, "max": 2 },
+      { "id": "minecraft:sugar", "chance": 0.25, "min": 1, "max": 2 },
+      { "id": "minecraft:poppy", "chance": 0.25, "min": 1, "max": 1 },
+      { "id": "minecraft:dandelion", "chance": 0.25, "min": 1, "max": 1 }
+    ]
+  },
+  {
+    "label": "§2Arbre & Écorce",
+    "cooldownSec": 30,
+    "blocks": [],
+    "tags": ["minecraft:leaves", "minecraft:logs"],
+    "drops": [
+      { "id": "minecraft:stick", "chance": 0.45, "min": 1, "max": 2 },
+      { "id": "minecraft:paper", "chance": 0.30, "min": 1, "max": 2 },
+      { "id": "minecraft:charcoal", "chance": 0.30, "min": 1, "max": 2 },
+      { "id": "minecraft:honeycomb", "chance": 0.12, "min": 1, "max": 1 },
+      { "id": "minecraft:honey_bottle", "chance": 0.08, "min": 1, "max": 1 }
+    ]
+  },
+  {
+    "label": "§6Ruche",
+    "cooldownSec": 45,
+    "blocks": ["minecraft:beehive", "minecraft:bee_nest"],
+    "tags": [],
+    "drops": [
+      { "id": "minecraft:honeycomb", "chance": 0.70, "min": 1, "max": 2 },
+      { "id": "minecraft:honey_bottle", "chance": 0.55, "min": 1, "max": 2 }
+    ]
+  },
+  {
+    "label": "§eSable & Minéraux",
+    "cooldownSec": 30,
+    "blocks": ["minecraft:sand", "minecraft:red_sand", "minecraft:gravel", "minecraft:clay"],
+    "tags": [],
+    "drops": [
+      { "id": "minecraft:sand", "chance": 0.50, "min": 1, "max": 3 },
+      { "id": "minecraft:clay_ball", "chance": 0.40, "min": 1, "max": 2 },
+      { "id": "minecraft:iron_nugget", "chance": 0.25, "min": 1, "max": 3 },
+      { "id": "minecraft:copper_ingot", "chance": 0.15, "min": 1, "max": 1 },
+      { "id": "minecraft:gunpowder", "chance": 0.15, "min": 1, "max": 1 },
+      { "id": "minecraft:glass_bottle", "chance": 0.10, "min": 1, "max": 1 }
+    ]
+  },
+  {
+    "label": "§7Ferraille & Minerai",
+    "cooldownSec": 40,
+    "blocks": ["minecraft:iron_bars", "minecraft:rail", "minecraft:powered_rail", "minecraft:detector_rail", "minecraft:activator_rail", "minecraft:chain", "minecraft:iron_ore", "minecraft:deepslate_iron_ore", "minecraft:copper_ore", "minecraft:deepslate_copper_ore"],
+    "tags": [],
+    "drops": [
+      { "id": "minecraft:iron_nugget", "chance": 0.60, "min": 2, "max": 4 },
+      { "id": "minecraft:iron_ingot", "chance": 0.30, "min": 1, "max": 2 },
+      { "id": "minecraft:copper_ingot", "chance": 0.30, "min": 1, "max": 2 },
+      { "id": "minecraft:shears", "chance": 0.08, "min": 1, "max": 1 },
+      { "id": "minecraft:gunpowder", "chance": 0.10, "min": 1, "max": 1 }
+    ]
+  }
+]

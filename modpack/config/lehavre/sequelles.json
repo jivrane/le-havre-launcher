@@ -1,0 +1,186 @@
+[
+  {
+    "id": "fracture",
+    "name": "Fracture Osseuse",
+    "desc": "Fracture importante d'un membre réduisant drastiquement la mobilité.",
+    "color": "§c",
+    "effects": [
+      {
+        "id": "minecraft:slowness",
+        "amp": 2
+      },
+      {
+        "id": "minecraft:mining_fatigue",
+        "amp": 0
+      }
+    ]
+  },
+  {
+    "id": "hemorragie",
+    "name": "Hémorragie Active",
+    "desc": "Plaie ouverte avec écoulement sanguin continu et affaiblissement vital.",
+    "color": "§4",
+    "effects": [
+      {
+        "id": "minecraft:weakness",
+        "amp": 1
+      },
+      {
+        "id": "minecraft:slowness",
+        "amp": 0
+      }
+    ]
+  },
+  {
+    "id": "infection",
+    "name": "Infection Bactérienne",
+    "desc": "Contamination microbienne provoquant fièvre, sueurs et fatigue.",
+    "color": "§5",
+    "effects": [
+      {
+        "id": "minecraft:hunger",
+        "amp": 1
+      },
+      {
+        "id": "minecraft:weakness",
+        "amp": 0
+      }
+    ]
+  },
+  {
+    "id": "inconscient",
+    "name": "Perte de Connaissance",
+    "desc": "État comateux ou évanouissement suite à un traumatisme sévère.",
+    "color": "§8",
+    "effects": [
+      {
+        "id": "minecraft:blindness",
+        "amp": 0
+      },
+      {
+        "id": "minecraft:slowness",
+        "amp": 4
+      },
+      {
+        "id": "minecraft:weakness",
+        "amp": 3
+      }
+    ]
+  },
+  {
+    "id": "traumatisme",
+    "name": "Commotion Cérébrale",
+    "desc": "Choc violent à la boîte crânienne entraînant vertiges et désorientation.",
+    "color": "§6",
+    "effects": [
+      {
+        "id": "minecraft:nausea",
+        "amp": 0
+      },
+      {
+        "id": "minecraft:slowness",
+        "amp": 0
+      }
+    ]
+  },
+  {
+    "id": "brulure",
+    "name": "Brûlures Sévères",
+    "desc": "Destruction des tissus cutanés provoquant une douleur insoutenable.",
+    "color": "§e",
+    "effects": [
+      {
+        "id": "minecraft:weakness",
+        "amp": 0
+      },
+      {
+        "id": "minecraft:mining_fatigue",
+        "amp": 1
+      }
+    ]
+  },
+  {
+    "id": "irradie",
+    "name": "Irradiation Aiguë",
+    "desc": "Exposition à une dose critique de radiations ionisantes.",
+    "color": "§2",
+    "effects": [
+      {
+        "id": "minecraft:nausea",
+        "amp": 0
+      },
+      {
+        "id": "minecraft:hunger",
+        "amp": 1
+      },
+      {
+        "id": "minecraft:weakness",
+        "amp": 1
+      }
+    ]
+  },
+  {
+    "id": "epuisement",
+    "name": "Épuisement Physique",
+    "desc": "Asthénie majeure et incapacité physique à soutenir un effort prolongé.",
+    "color": "§7",
+    "effects": [
+      {
+        "id": "minecraft:slowness",
+        "amp": 1
+      },
+      {
+        "id": "minecraft:mining_fatigue",
+        "amp": 1
+      }
+    ]
+  },
+  {
+    "id": "amputation",
+    "name": "Membre Invalide / Amputé",
+    "desc": "Perte d'intégrité physique motrice définitive ou lourde séquelle.",
+    "color": "§4",
+    "effects": [
+      {
+        "id": "minecraft:slowness",
+        "amp": 1
+      },
+      {
+        "id": "minecraft:weakness",
+        "amp": 1
+      }
+    ]
+  },
+  {
+    "id": "poison",
+    "name": "Intoxication Toxique",
+    "desc": "Absorption d'une substance chimique ou biologique dangereuse.",
+    "color": "§2",
+    "effects": [
+      {
+        "id": "minecraft:poison",
+        "amp": 0
+      },
+      {
+        "id": "minecraft:hunger",
+        "amp": 0
+      }
+    ]
+  },
+  {
+    "id": "douleur",
+    "name": "Douleur Aiguë",
+    "desc": "Souffrance physique vive entravant les mouvements et la concentration.",
+    "color": "§d",
+    "effects": [
+      {
+        "id": "minecraft:weakness",
+        "amp": 0
+      },
+      {
+        "id": "minecraft:slowness",
+        "amp": 0
+      }
+    ]
+  }
+]

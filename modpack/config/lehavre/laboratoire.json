@@ -1,0 +1,568 @@
+[
+  {
+    "title": "§6§lLaboratoire §8(1/3) - §eMatériaux & Synthèse",
+    "items": [
+      {
+        "id": "prep_cloth",
+        "slot": 10,
+        "item": "zombie_extreme:cloth",
+        "nbt": null,
+        "count": 4,
+        "name": "§fTissu Médical Stérile (x4)",
+        "desc": "§7Toile de gaze absorbante pour pansements et compresses.",
+        "costs": [
+          {
+            "id": "minecraft:string",
+            "count": 4,
+            "name": "Fils & fibres de coton"
+          },
+          {
+            "id": "minecraft:paper",
+            "count": 2,
+            "name": "Papier stérile"
+          }
+        ]
+      },
+      {
+        "id": "prep_rubber",
+        "slot": 11,
+        "item": "zombie_extreme:rubber",
+        "nbt": null,
+        "count": 2,
+        "name": "§8Caoutchouc Élastomère (x2)",
+        "desc": "§7Latex vulcanisé souple et étanche pour garrots et tubulures.",
+        "costs": [
+          {
+            "id": "minecraft:honeycomb",
+            "count": 3,
+            "name": "Rayons de cire d'abeille"
+          },
+          {
+            "id": "minecraft:charcoal",
+            "count": 2,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "minecraft:clay_ball",
+            "count": 1,
+            "name": "Argile kaolin coagulante"
+          }
+        ]
+      },
+      {
+        "id": "prep_plastic",
+        "slot": 12,
+        "item": "zombie_extreme:plastic",
+        "nbt": null,
+        "count": 2,
+        "name": "§6Polymère Plastique (x2)",
+        "desc": "§7Plastique renforcé pour piluliers et boîtiers étanches.",
+        "costs": [
+          {
+            "id": "minecraft:charcoal",
+            "count": 4,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "minecraft:clay_ball",
+            "count": 2,
+            "name": "Argile kaolin coagulante"
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 1,
+            "name": "Fioles en verre vides"
+          }
+        ]
+      },
+      {
+        "id": "prep_steel_plate",
+        "slot": 13,
+        "item": "zombie_extreme:steel_plate",
+        "nbt": null,
+        "count": 2,
+        "name": "§7Plaques d'Acier Chirurgical (x2)",
+        "desc": "§7Acier trempé inoxydable pour boîtiers et matériel opératoire.",
+        "costs": [
+          {
+            "id": "minecraft:iron_ingot",
+            "count": 4,
+            "name": "Lingots de fer médical"
+          },
+          {
+            "id": "minecraft:charcoal",
+            "count": 4,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "minecraft:copper_ingot",
+            "count": 1,
+            "name": "Lingots de cuivre pur"
+          }
+        ]
+      },
+      {
+        "id": "prep_ignotsteel",
+        "slot": 14,
+        "item": "zombie_extreme:ignotsteel",
+        "nbt": null,
+        "count": 2,
+        "name": "§7Lingots d'Acier Trempé (x2)",
+        "desc": "§7Métal forgé ultra-résistant pour instruments lourds.",
+        "costs": [
+          {
+            "id": "minecraft:iron_ingot",
+            "count": 3,
+            "name": "Lingots de fer médical"
+          },
+          {
+            "id": "minecraft:copper_ingot",
+            "count": 2,
+            "name": "Lingots de cuivre pur"
+          },
+          {
+            "id": "minecraft:charcoal",
+            "count": 6,
+            "name": "Charbon actif purifiant"
+          }
+        ]
+      },
+      {
+        "id": "prep_filter",
+        "slot": 15,
+        "item": "zombie_extreme:filter",
+        "nbt": null,
+        "count": 1,
+        "name": "§3Cartouche Filtrante Décontaminante",
+        "desc": "§7Filtre multicouche de stérilisation et élimination bactérienne.",
+        "costs": [
+          {
+            "id": "minecraft:charcoal",
+            "count": 8,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "minecraft:paper",
+            "count": 4,
+            "name": "Papier stérile"
+          },
+          {
+            "id": "minecraft:string",
+            "count": 2,
+            "name": "Fils & fibres de coton"
+          },
+          {
+            "id": "minecraft:clay_ball",
+            "count": 1,
+            "name": "Argile kaolin coagulante"
+          }
+        ]
+      },
+      {
+        "id": "prep_batteries",
+        "slot": 16,
+        "item": "zombie_extreme:batteries",
+        "nbt": null,
+        "count": 1,
+        "name": "§eMicro-Batterie Thermique",
+        "desc": "§7Cellule énergétique pour conservation sous vide et cryogénie.",
+        "costs": [
+          {
+            "id": "minecraft:copper_ingot",
+            "count": 4,
+            "name": "Lingots de cuivre pur"
+          },
+          {
+            "id": "minecraft:iron_nugget",
+            "count": 4,
+            "name": "Pépites de fer"
+          },
+          {
+            "id": "minecraft:charcoal",
+            "count": 3,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "minecraft:clay_ball",
+            "count": 1,
+            "name": "Argile kaolin coagulante"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "§6§lLaboratoire §8(2/3) - §bChimie & Verrerie",
+    "items": [
+      {
+        "id": "prep_glass_bottle",
+        "slot": 10,
+        "item": "minecraft:glass_bottle",
+        "nbt": null,
+        "count": 4,
+        "name": "§bFioles en Verre Soufflé (x4)",
+        "desc": "§7Flacons borosilicatés pour solutés et alcools.",
+        "costs": [
+          {
+            "id": "minecraft:sand",
+            "count": 4,
+            "name": "Sable de silice"
+          },
+          {
+            "id": "minecraft:charcoal",
+            "count": 2,
+            "name": "Charbon actif purifiant"
+          }
+        ]
+      },
+      {
+        "id": "prep_vodka",
+        "slot": 11,
+        "item": "zombie_extreme:vodka",
+        "nbt": null,
+        "count": 2,
+        "name": "§fAlcool Distillé 70° (x2)",
+        "desc": "§7Éthanol pur pour désinfection et solvant d'extraction.",
+        "costs": [
+          {
+            "id": "minecraft:wheat",
+            "count": 4,
+            "name": "Blé céréalier"
+          },
+          {
+            "id": "minecraft:sugar",
+            "count": 3,
+            "name": "Sucre / Dextrose"
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 2,
+            "name": "Fioles en verre vides"
+          }
+        ]
+      },
+      {
+        "id": "prep_whiskey",
+        "slot": 12,
+        "item": "zombie_extreme:whiskey",
+        "nbt": null,
+        "count": 2,
+        "name": "§6Whiskey Chirurgical Fort (x2)",
+        "desc": "§7Désinfectant lourd de campagne pour instruments opératoires.",
+        "costs": [
+          {
+            "id": "minecraft:wheat",
+            "count": 6,
+            "name": "Blé céréalier"
+          },
+          {
+            "id": "minecraft:charcoal",
+            "count": 3,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 2,
+            "name": "Fioles en verre vides"
+          },
+          {
+            "id": "minecraft:sugar",
+            "count": 1,
+            "name": "Sucre / Dextrose"
+          }
+        ]
+      },
+      {
+        "id": "prep_acid",
+        "slot": 13,
+        "item": "zombie_extreme:acid_bottle",
+        "nbt": null,
+        "count": 1,
+        "name": "§aFlacon d'Acide de Synthèse",
+        "desc": "§7Composé chimique concentré pour catalyse d'alcaloïdes.",
+        "costs": [
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 3,
+            "name": "Fioles en verre vides"
+          },
+          {
+            "id": "minecraft:charcoal",
+            "count": 4,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "minecraft:iron_nugget",
+            "count": 2,
+            "name": "Pépites de fer"
+          },
+          {
+            "id": "minecraft:gunpowder",
+            "count": 1,
+            "name": "Poudre réactive"
+          }
+        ]
+      },
+      {
+        "id": "prep_clean_water",
+        "slot": 14,
+        "item": "medicalmod:clean_water",
+        "nbt": null,
+        "count": 2,
+        "name": "§9Eau Distillée Stérile (x2)",
+        "desc": "§7Eau apyrogène déminéralisée pour solutés injectables.",
+        "costs": [
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 2,
+            "name": "Fioles en verre vides"
+          },
+          {
+            "id": "minecraft:charcoal",
+            "count": 3,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "minecraft:paper",
+            "count": 1,
+            "name": "Papier stérile"
+          }
+        ]
+      },
+      {
+        "id": "prep_cotton_swab",
+        "slot": 15,
+        "item": "medicalmod:cotton_swab",
+        "nbt": null,
+        "count": 4,
+        "name": "§fÉcouvillons Applicateurs (x4)",
+        "desc": "§7Tampons de coton stérile pour prélèvements et antiseptiques.",
+        "costs": [
+          {
+            "id": "minecraft:string",
+            "count": 3,
+            "name": "Fils & fibres de coton"
+          },
+          {
+            "id": "minecraft:stick",
+            "count": 2,
+            "name": "Tiges en bois poli"
+          }
+        ]
+      },
+      {
+        "id": "prep_syringe",
+        "slot": 16,
+        "item": "medicalmod:syringe",
+        "nbt": null,
+        "count": 2,
+        "name": "§bSeringues Hypodermiques (x2)",
+        "desc": "§7Seringues stériles à aiguille creuse en acier et piston.",
+        "costs": [
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 2,
+            "name": "Fioles en verre vides"
+          },
+          {
+            "id": "minecraft:iron_nugget",
+            "count": 4,
+            "name": "Pépites de fer"
+          },
+          {
+            "id": "minecraft:string",
+            "count": 1,
+            "name": "Fils & fibres de coton"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "§6§lLaboratoire §8(3/3) - §dDispositifs & Pharmacie",
+    "items": [
+      {
+        "id": "prep_iv_bag",
+        "slot": 10,
+        "item": "medicalmod:iv_bag",
+        "nbt": null,
+        "count": 2,
+        "name": "§bPoches de Perfusion IV (x2)",
+        "desc": "§7Poches étanches pour solutés d'hydratation et transfusion.",
+        "costs": [
+          {
+            "id": "minecraft:leather",
+            "count": 2,
+            "name": "Cuir traité"
+          },
+          {
+            "id": "minecraft:string",
+            "count": 3,
+            "name": "Fils & fibres de coton"
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 2,
+            "name": "Fioles en verre vides"
+          },
+          {
+            "id": "minecraft:iron_nugget",
+            "count": 1,
+            "name": "Pépites de fer"
+          }
+        ]
+      },
+      {
+        "id": "prep_mask",
+        "slot": 11,
+        "item": "medicalmod:mask",
+        "nbt": null,
+        "count": 3,
+        "name": "§fMasques Chirurgicaux FFP3 (x3)",
+        "desc": "§7Protection respiratoire stérile haute filtration.",
+        "costs": [
+          {
+            "id": "minecraft:paper",
+            "count": 4,
+            "name": "Papier stérile"
+          },
+          {
+            "id": "minecraft:string",
+            "count": 3,
+            "name": "Fils & fibres de coton"
+          }
+        ]
+      },
+      {
+        "id": "prep_surgery_tools",
+        "slot": 12,
+        "item": "medicalmod:surgery_tools",
+        "nbt": null,
+        "count": 1,
+        "name": "§cInstruments Chirurgicaux",
+        "desc": "§7Bistouris, pinces hémostatiques et matériel opératoire.",
+        "costs": [
+          {
+            "id": "minecraft:iron_ingot",
+            "count": 4,
+            "name": "Lingots de fer médical"
+          },
+          {
+            "id": "minecraft:iron_nugget",
+            "count": 3,
+            "name": "Pépites de fer"
+          },
+          {
+            "id": "minecraft:shears",
+            "count": 1,
+            "name": "Ciseaux de secours"
+          },
+          {
+            "id": "minecraft:leather",
+            "count": 1,
+            "name": "Cuir traité"
+          }
+        ]
+      },
+      {
+        "id": "prep_bint",
+        "slot": 13,
+        "item": "zmodfood:bint",
+        "nbt": null,
+        "count": 2,
+        "name": "§fBandage Médical Bint (x2)",
+        "desc": "§7Rouleau de gaze purifiée stérile haute densité.",
+        "costs": [
+          {
+            "id": "zombie_extreme:cloth",
+            "count": 2,
+            "name": "Tissu & gaze médicale"
+          },
+          {
+            "id": "minecraft:string",
+            "count": 2,
+            "name": "Fils & fibres de coton"
+          }
+        ]
+      },
+      {
+        "id": "prep_aspirin",
+        "slot": 14,
+        "item": "zmodfood:aspirin",
+        "nbt": null,
+        "count": 2,
+        "name": "§aBoîte d'Aspirine (x2)",
+        "desc": "§7Comprimés analgésiques préparés à partir d'extraits de pavot.",
+        "costs": [
+          {
+            "id": "minecraft:poppy",
+            "count": 4,
+            "name": "Coquelicots (Pavot)"
+          },
+          {
+            "id": "minecraft:sugar",
+            "count": 2,
+            "name": "Sucre / Dextrose"
+          },
+          {
+            "id": "minecraft:paper",
+            "count": 1,
+            "name": "Papier stérile"
+          }
+        ]
+      },
+      {
+        "id": "prep_tabletki",
+        "slot": 15,
+        "item": "zmodfood:tabletki",
+        "nbt": null,
+        "count": 2,
+        "name": "§fFlacon de Tabletki (x2)",
+        "desc": "§7Pilules antibactériennes et antipyrétiques à large spectre.",
+        "costs": [
+          {
+            "id": "minecraft:dandelion",
+            "count": 4,
+            "name": "Pissenlits thérapeutiques"
+          },
+          {
+            "id": "minecraft:charcoal",
+            "count": 2,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 1,
+            "name": "Fioles en verre vides"
+          }
+        ]
+      },
+      {
+        "id": "prep_antiradin",
+        "slot": 16,
+        "item": "zmodfood:antiradin",
+        "nbt": null,
+        "count": 1,
+        "name": "§bPlaquette Antiradin",
+        "desc": "§7Comprimés chélateurs pour éliminer les doses d'irradiation.",
+        "costs": [
+          {
+            "id": "minecraft:charcoal",
+            "count": 4,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "minecraft:copper_ingot",
+            "count": 1,
+            "name": "Lingots de cuivre pur"
+          },
+          {
+            "id": "minecraft:paper",
+            "count": 1,
+            "name": "Papier stérile"
+          }
+        ]
+      }
+    ]
+  }
+]

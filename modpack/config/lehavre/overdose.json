@@ -1,0 +1,204 @@
+{
+  "apocaly_soin": {
+    "apocaly_soin:pansement": {
+      "amount": 2,
+      "label": "Pansement Adhésif"
+    },
+    "apocaly_soin:bandage": {
+      "amount": 3,
+      "label": "Bandage"
+    },
+    "apocaly_soin:baume_golden_star": {
+      "amount": 4,
+      "label": "Baume Golden Star"
+    },
+    "apocaly_soin:baume_apaisant": {
+      "amount": 4,
+      "label": "Baume Apaisant"
+    },
+    "apocaly_soin:pansement_hemostatique": {
+      "amount": 5,
+      "label": "Pansement Hémostatique"
+    },
+    "apocaly_soin:cms": {
+      "amount": 15,
+      "label": "Kit Chirurgical CMS"
+    },
+    "apocaly_soin:antidouleurs": {
+      "amount": 18,
+      "label": "Antidouleurs Puissants"
+    },
+    "apocaly_soin:adrenaline": {
+      "amount": 30,
+      "label": "Adrénaline"
+    },
+    "apocaly_soin:stimulant_regenerant": {
+      "amount": 30,
+      "label": "Stimulant Régénérant"
+    },
+    "apocaly_soin:morphine": {
+      "amount": 35,
+      "label": "Morphine"
+    },
+    "apocaly_soin:stimulant_de_combat": {
+      "amount": 35,
+      "label": "Stimulant de Combat"
+    },
+    "apocaly_soin:serum_retablissant": {
+      "amount": 35,
+      "label": "Sérum Rétablissant"
+    },
+    "apocaly_soin:stimulant_regenerant_experimental": {
+      "amount": 40,
+      "label": "Stimulant Régénérant Expérimental"
+    },
+    "apocaly_soin:serum_retablissant_experimental": {
+      "amount": 45,
+      "label": "Sérum Rétablissant Expérimental"
+    }
+  },
+  "lrtactical": {
+    "lrtactical:vaseline": {
+      "amount": 3,
+      "label": "Vaseline Médicale"
+    },
+    "lrtactical:blood_pack": {
+      "amount": 12,
+      "label": "Poche de Sang"
+    },
+    "lrtactical:ai2": {
+      "amount": 15,
+      "label": "Trousse AI-2"
+    },
+    "lrtactical:carfak": {
+      "amount": 15,
+      "label": "Trousse Carfak"
+    },
+    "lrtactical:cms": {
+      "amount": 15,
+      "label": "Kit CMS Tactique"
+    },
+    "lrtactical:surv12": {
+      "amount": 20,
+      "label": "Kit Tactique Surv12"
+    }
+  },
+  "standard": {
+    "zmodfood:bint": {
+      "amount": 3,
+      "label": "Bandage Bint"
+    },
+    "zmodfood:aspirin": {
+      "amount": 10,
+      "label": "Aspirine"
+    },
+    "zmodfood:tabletki": {
+      "amount": 10,
+      "label": "Pilules Tabletki"
+    },
+    "zmodfood:antiradin": {
+      "amount": 12,
+      "label": "Antiradin"
+    },
+    "zmodfood:firstaidkit_ai_2": {
+      "amount": 15,
+      "label": "Trousse AI-2"
+    },
+    "marbledsfirstaid:bandaid": {
+      "amount": 2,
+      "label": "Pansement Band-Aid"
+    },
+    "marbledsfirstaid:bandaid_box": {
+      "amount": 2,
+      "label": "Boîte Band-Aid"
+    },
+    "marbledsfirstaid:cloth": {
+      "amount": 2,
+      "label": "Tissu Médical"
+    },
+    "marbledsfirstaid:splint": {
+      "amount": 2,
+      "label": "Attelle"
+    },
+    "marbledsfirstaid:bandages": {
+      "amount": 4,
+      "label": "Bandages"
+    },
+    "marbledsfirstaid:eye_drops": {
+      "amount": 4,
+      "label": "Gouttes Oculaires"
+    },
+    "marbledsfirstaid:vitamin_pills": {
+      "amount": 8,
+      "label": "Vitamines"
+    },
+    "marbledsfirstaid:pain_pills": {
+      "amount": 10,
+      "label": "Antidouleurs (Pilules)"
+    },
+    "marbledsfirstaid:curative_pills": {
+      "amount": 10,
+      "label": "Pilules Curatives"
+    },
+    "marbledsfirstaid:antibiotic_pills": {
+      "amount": 10,
+      "label": "Antibiotiques"
+    },
+    "marbledsfirstaid:medicine_bottle": {
+      "amount": 14,
+      "label": "Flacon Médical"
+    },
+    "marbledsfirstaid:pill_bottle": {
+      "amount": 14,
+      "label": "Pilulier"
+    },
+    "marbledsfirstaid:tonic": {
+      "amount": 15,
+      "label": "Tonique"
+    },
+    "marbledsfirstaid:elixir": {
+      "amount": 15,
+      "label": "Élixir Médical"
+    },
+    "marbledsfirstaid:panacea_pills": {
+      "amount": 15,
+      "label": "Pilules Panacée"
+    },
+    "marbledsfirstaid:first_aid_kit": {
+      "amount": 18,
+      "label": "Trousse de Premiers Secours"
+    },
+    "marbledsfirstaid:medkit": {
+      "amount": 18,
+      "label": "Medkit"
+    },
+    "marbledsfirstaid:medical_bag": {
+      "amount": 20,
+      "label": "Sac Médical"
+    },
+    "marbledsfirstaid:syringe": {
+      "amount": 25,
+      "label": "Seringue Médicale"
+    },
+    "marbledsfirstaid:stimpack": {
+      "amount": 25,
+      "label": "Stimpack"
+    },
+    "marbledsfirstaid:adrenaline": {
+      "amount": 30,
+      "label": "Adrénaline"
+    },
+    "marbledsfirstaid:adrenaline_syringe": {
+      "amount": 30,
+      "label": "Seringue d'Adrénaline"
+    },
+    "marbledsfirstaid:morphine": {
+      "amount": 35,
+      "label": "Morphine"
+    },
+    "marbledsfirstaid:morphine_syringe": {
+      "amount": 35,
+      "label": "Seringue de Morphine"
+    }
+  }
+}

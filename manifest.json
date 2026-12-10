@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-10T19:40:47.794Z",
+  "generatedAt": "2026-12-10T20:01:33.265Z",
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
@@ -720,6 +720,60 @@
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/foodexpansion-common.toml"
     },
     {
+      "path": "config/lehavre/armoire.json",
+      "size": 8780,
+      "sha1": "4ab52a875898c0adef187a27c9a82dfc1de5ab25",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/armoire.json"
+    },
+    {
+      "path": "config/lehavre/laboratoire.json",
+      "size": 15248,
+      "sha1": "3fd5d19fc6b665ee6f3e5fb1b250439c9142694d",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/laboratoire.json"
+    },
+    {
+      "path": "config/lehavre/overdose.json",
+      "size": 4755,
+      "sha1": "9e1e777bc6e52321fa63d183defbf610f1e43bda",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/overdose.json"
+    },
+    {
+      "path": "config/lehavre/recolte_naturelle.json",
+      "size": 2847,
+      "sha1": "0226981e55b54090acfe57c1afebfccaddea075f",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/recolte_naturelle.json"
+    },
+    {
+      "path": "config/lehavre/recolte_zones.json",
+      "size": 3571,
+      "sha1": "71b8c6e2f99e3d32676a775a62a144e790ae2c34",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/recolte_zones.json"
+    },
+    {
+      "path": "config/lehavre/sequelles.json",
+      "size": 3816,
+      "sha1": "64034d6863efce785b0f04ef30b182c776978d1d",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/sequelles.json"
+    },
+    {
+      "path": "config/lehavre/soins_requis.json",
+      "size": 2688,
+      "sha1": "6c6b2c6ee0f632228cb2d4f68c054a57cedfd68d",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/soins_requis.json"
+    },
+    {
+      "path": "config/lehavre/table_medecine.json",
+      "size": 22041,
+      "sha1": "60e04f7800605e8185242b5cf69d5d69117dd1b4",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/table_medecine.json"
+    },
+    {
+      "path": "config/lehavre/tiers.json",
+      "size": 2233,
+      "sha1": "0f4b9aa0be0adfe5a50730f86df40edd141547df",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/tiers.json"
+    },
+    {
       "path": "config/lrarmor-common.toml",
       "size": 128,
       "sha1": "b6bdb2c9a839a9f1e47a1929b7649cfbc46b1f98",
@@ -1405,8 +1459,8 @@
     },
     {
       "path": "mods/lehavre-1.0.0.jar",
-      "size": 244106,
-      "sha1": "4c8e8bccd3ea96260908b3d894defbb8acb8d4eb",
+      "size": 393975,
+      "sha1": "2941a2b9e4ef4b63b5ed4e611ab8b475dbc34c09",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {

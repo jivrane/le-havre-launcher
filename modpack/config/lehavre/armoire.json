@@ -1,0 +1,299 @@
+[
+  {
+    "title": "§6§lArmoire §8(1/2) - §eRessources Brutes & Végétales",
+    "items": [
+      {
+        "slot": 10,
+        "id": "minecraft:sand",
+        "count": 16,
+        "name": "§eSable de Silice",
+        "desc": "§7Matière première pour soufflage de verre et fioles."
+      },
+      {
+        "slot": 11,
+        "id": "minecraft:wheat",
+        "count": 16,
+        "name": "§6Blé Céréalier",
+        "desc": "§7Céréales pour fermentation alcoolique et moût."
+      },
+      {
+        "slot": 12,
+        "id": "minecraft:sugar",
+        "count": 16,
+        "name": "§fSucre / Dextrose",
+        "desc": "§7Excipient comprimé et stabilisant de perfusions."
+      },
+      {
+        "slot": 13,
+        "id": "minecraft:leather",
+        "count": 8,
+        "name": "§6Cuir Traité",
+        "desc": "§7Membranes souples étanches et étuis protecteurs."
+      },
+      {
+        "slot": 14,
+        "id": "minecraft:stick",
+        "count": 16,
+        "name": "§fTiges en Bois Poli",
+        "desc": "§7Supports rigides pour écouvillons et applicateurs."
+      },
+      {
+        "slot": 15,
+        "id": "minecraft:string",
+        "count": 32,
+        "name": "§fFils & Fibres de Coton",
+        "desc": "§7Fils de suture chirurgicale et maillage de gaze."
+      },
+      {
+        "slot": 16,
+        "id": "minecraft:paper",
+        "count": 32,
+        "name": "§fPapier Stérile",
+        "desc": "§7Cellulose de filtration et emballages étanches."
+      },
+      {
+        "slot": 19,
+        "id": "minecraft:charcoal",
+        "count": 32,
+        "name": "§8Charbon Actif Purifiant",
+        "desc": "§7Agent microporeux chélateur et décontaminant."
+      },
+      {
+        "slot": 20,
+        "id": "minecraft:clay_ball",
+        "count": 16,
+        "name": "§eArgile Kaolin Coagulante",
+        "desc": "§7Agent minéral hémostatique pour plaies graves."
+      },
+      {
+        "slot": 21,
+        "id": "minecraft:glass_bottle",
+        "count": 16,
+        "name": "§bFioles en Verre Vides",
+        "desc": "§7Flacons et ampoules borosilicatés pour solutés."
+      },
+      {
+        "slot": 22,
+        "id": "minecraft:honeycomb",
+        "count": 8,
+        "name": "§eRayons de Cire d'Abeille",
+        "desc": "§7Base occlusive pour baumes et émulsions."
+      },
+      {
+        "slot": 23,
+        "id": "minecraft:honey_bottle",
+        "count": 8,
+        "name": "§6Fioles de Miel Pur",
+        "desc": "§7Soluté cicatrisant hypertonique naturel."
+      },
+      {
+        "slot": 24,
+        "id": "minecraft:poppy",
+        "count": 16,
+        "name": "§cCoquelicots (Pavot)",
+        "desc": "§7Fleurs pour extraction d'alcaloïdes et antalgiques."
+      },
+      {
+        "slot": 25,
+        "id": "minecraft:dandelion",
+        "count": 16,
+        "name": "§ePissenlits Thérapeutiques",
+        "desc": "§7Plantes sédatives et principes actifs végétaux."
+      },
+      {
+        "slot": 28,
+        "id": "minecraft:beef",
+        "count": 8,
+        "name": "§cBœuf Cru (Albumine)",
+        "desc": "§7Source de protéines sériques et culots globulaires."
+      },
+      {
+        "slot": 29,
+        "id": "minecraft:iron_ingot",
+        "count": 16,
+        "name": "§fLingots de Fer Médical",
+        "desc": "§7Attelles, agrafes, clamps et fixateurs osseux."
+      },
+      {
+        "slot": 30,
+        "id": "minecraft:iron_nugget",
+        "count": 32,
+        "name": "§7Pépites de Fer (Aiguilles)",
+        "desc": "§7Aiguilles hypodermiques et clips artériels."
+      },
+      {
+        "slot": 31,
+        "id": "minecraft:copper_ingot",
+        "count": 16,
+        "name": "§6Lingots de Cuivre Pur",
+        "desc": "§7Métal antimicrobien et blindage anti-radiations."
+      },
+      {
+        "slot": 32,
+        "id": "minecraft:gunpowder",
+        "count": 8,
+        "name": "§8Poudre Réactive",
+        "desc": "§7Réactif nitraté pour synthèses chimiques acides."
+      },
+      {
+        "slot": 33,
+        "id": "minecraft:shears",
+        "count": 1,
+        "name": "§7Ciseaux de Secours",
+        "desc": "§7Dissection rapide et découpe de pansements."
+      }
+    ]
+  },
+  {
+    "title": "§c§lArmoire §8(2/2) - §bComposants Médicaux & Matériel",
+    "items": [
+      {
+        "slot": 10,
+        "id": "zombie_extreme:cloth",
+        "count": 16,
+        "name": "§fTissu & Gaze Médicale",
+        "desc": "§7Toile de gaze stérile haute densité pour pansements."
+      },
+      {
+        "slot": 11,
+        "id": "zombie_extreme:rubber",
+        "count": 8,
+        "name": "§8Caoutchouc & Tubulures",
+        "desc": "§7Élastomère pour garrots compressifs et tubulures."
+      },
+      {
+        "slot": 12,
+        "id": "zombie_extreme:plastic",
+        "count": 8,
+        "name": "§6Polymère & Piluliers",
+        "desc": "§7Boîtiers étanches antichocs pour kits d'urgence."
+      },
+      {
+        "slot": 13,
+        "id": "zombie_extreme:steel_plate",
+        "count": 4,
+        "name": "§8Plaques d'Acier Chirurgical",
+        "desc": "§7Acier inoxydable trempé pour boîtiers opératoires."
+      },
+      {
+        "slot": 14,
+        "id": "zombie_extreme:ignotsteel",
+        "count": 4,
+        "name": "§7Lingots d'Acier Trempé",
+        "desc": "§7Métal forgé lourd pour agrafeuses et chirurgie."
+      },
+      {
+        "slot": 15,
+        "id": "zombie_extreme:filter",
+        "count": 2,
+        "name": "§3Filtres Nanométriques",
+        "desc": "§7Cartouches de stérilisation et filtration fine."
+      },
+      {
+        "slot": 16,
+        "id": "zombie_extreme:batteries",
+        "count": 2,
+        "name": "§eMicro-Batteries Thermiques",
+        "desc": "§7Cellules d'énergie pour conservation et cryogénie."
+      },
+      {
+        "slot": 19,
+        "id": "zombie_extreme:vodka",
+        "count": 8,
+        "name": "§fAlcool Antiseptique (Vodka)",
+        "desc": "§7Éthanol 70°-90° pour désinfection et distillation."
+      },
+      {
+        "slot": 20,
+        "id": "zombie_extreme:whiskey",
+        "count": 4,
+        "name": "§6Whiskey Chirurgical",
+        "desc": "§7Désinfectant puissant pour instruments opératoires."
+      },
+      {
+        "slot": 21,
+        "id": "zombie_extreme:acid_bottle",
+        "count": 3,
+        "name": "§aAcide de Synthèse Réactif",
+        "desc": "§7Catalyseur biochimique pour synthèses de stimulants."
+      },
+      {
+        "slot": 22,
+        "id": "medicalmod:syringe",
+        "count": 4,
+        "name": "§bSeringues Hypodermiques",
+        "desc": "§7Seringues stériles à aiguille creuse et piston."
+      },
+      {
+        "slot": 23,
+        "id": "medicalmod:clean_water",
+        "count": 4,
+        "name": "§9Eau Distillée Injectable",
+        "desc": "§7Eau apyrogène stérile pour préparations médicales."
+      },
+      {
+        "slot": 24,
+        "id": "medicalmod:cotton_swab",
+        "count": 8,
+        "name": "§fÉcouvillons Applicateurs",
+        "desc": "§7Tampons de coton pour prélèvements et antiseptiques."
+      },
+      {
+        "slot": 25,
+        "id": "medicalmod:iv_bag",
+        "count": 4,
+        "name": "§bPoches de Perfusion IV",
+        "desc": "§7Conteneurs étanches pour solutés et sang total."
+      },
+      {
+        "slot": 28,
+        "id": "medicalmod:mask",
+        "count": 4,
+        "name": "§fMasques Chirurgicaux FFP3",
+        "desc": "§7Protection respiratoire à haute filtration."
+      },
+      {
+        "slot": 29,
+        "id": "medicalmod:surgery_tools",
+        "count": 1,
+        "name": "§cTrousse Chirurgicale",
+        "desc": "§7Instruments de dissection, bistouris et pinces."
+      },
+      {
+        "slot": 30,
+        "id": "zmodfood:aspirin",
+        "count": 8,
+        "name": "§aBoîtes d'Aspirine",
+        "desc": "§7Comprimés analgésiques et antipyrétiques."
+      },
+      {
+        "slot": 31,
+        "id": "zmodfood:tabletki",
+        "count": 8,
+        "name": "§fFlacons de Tabletki",
+        "desc": "§7Pilules antibactériennes à large spectre."
+      },
+      {
+        "slot": 32,
+        "id": "zmodfood:bint",
+        "count": 8,
+        "name": "§fBandages Médicaux Bint",
+        "desc": "§7Rouleaux de gaze hydrophile purifiée."
+      },
+      {
+        "slot": 33,
+        "id": "zmodfood:antiradin",
+        "count": 4,
+        "name": "§bPlaquettes Antiradin",
+        "desc": "§7Comprimés chélateurs de radiation."
+      },
+      {
+        "slot": 34,
+        "id": "apocaly_soin:bandage",
+        "count": 4,
+        "name": "§fRouleaux de Bandage",
+        "desc": "§7Bandages compressifs pour soins d'urgence."
+      }
+    ]
+  }
+]

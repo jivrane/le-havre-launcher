@@ -1,0 +1,108 @@
+{
+  "douleur": {
+    "minTier": 1,
+    "tierName": "Tier 1 (Débutant)",
+    "items": [
+      "zmodfood:aspirin",
+      "apocaly_soin:baume_golden_star",
+      "apocaly_soin:antidouleurs"
+    ],
+    "itemDesc": "Boîte d'Aspirine ou Baume Golden Star"
+  },
+  "epuisement": {
+    "minTier": 1,
+    "tierName": "Tier 1 (Débutant)",
+    "items": [
+      "zmodfood:tabletki",
+      "minecraft:honey_bottle",
+      "minecraft:apple"
+    ],
+    "itemDesc": "Flacon de Tabletki ou Fiole de Miel"
+  },
+  "poison": {
+    "minTier": 1,
+    "tierName": "Tier 1 (Débutant)",
+    "items": [
+      "minecraft:milk_bucket",
+      "zmodfood:antiradin",
+      "minecraft:honey_bottle"
+    ],
+    "itemDesc": "Seau de lait ou Antiradin"
+  },
+  "hemorragie": {
+    "minTier": 2,
+    "tierName": "Tier 2 (Intermédiaire)",
+    "items": [
+      "apocaly_soin:pansement_hemostatique",
+      "lrtactical:consumable",
+      "apocaly_soin:bandage"
+    ],
+    "itemDesc": "Pansement Hémostatique ou Trousse Carfak"
+  },
+  "infection": {
+    "minTier": 2,
+    "tierName": "Tier 2 (Intermédiaire)",
+    "items": [
+      "lrtactical:consumable",
+      "zmodfood:aspirin",
+      "zmodfood:tabletki"
+    ],
+    "itemDesc": "Trousse AI-2 ou Tabletki"
+  },
+  "traumatisme": {
+    "minTier": 2,
+    "tierName": "Tier 2 (Intermédiaire)",
+    "items": [
+      "apocaly_soin:antidouleurs",
+      "zmodfood:aspirin",
+      "apocaly_soin:baume_golden_star"
+    ],
+    "itemDesc": "Antidouleurs Puissants ou Aspirine"
+  },
+  "brulure": {
+    "minTier": 2,
+    "tierName": "Tier 2 (Intermédiaire)",
+    "items": [
+      "lrtactical:consumable",
+      "apocaly_soin:baume_golden_star",
+      "apocaly_soin:pansement"
+    ],
+    "itemDesc": "Pot de Vaseline ou Baume Golden Star"
+  },
+  "inconscient": {
+    "minTier": 5,
+    "tierName": "Tier 5 (Sommet Médical)",
+    "items": [
+      "apocaly_soin:adrenaline",
+      "lrtactical:consumable"
+    ],
+    "itemDesc": "Auto-Injecteur d'Adrénaline (réanimation)"
+  },
+  "fracture": {
+    "minTier": 3,
+    "tierName": "Tier 3 (Expert - Chirurgie)",
+    "items": [
+      "apocaly_soin:cms",
+      "lrtactical:consumable"
+    ],
+    "itemDesc": "Kit Chirurgical CMS ou Kit Surv12"
+  },
+  "irradie": {
+    "minTier": 3,
+    "tierName": "Tier 3 (Expert - Chirurgie)",
+    "items": [
+      "zmodfood:antiradin",
+      "lrtactical:consumable"
+    ],
+    "itemDesc": "Plaquette Antiradin ou Poche de Sang"
+  },
+  "amputation": {
+    "minTier": 4,
+    "tierName": "Tier 4 (Exceptionnel)",
+    "items": [
+      "lrtactical:consumable",
+      "apocaly_soin:stimulant_regenerant_experimental"
+    ],
+    "itemDesc": "Valise Surv12 ou Stimulant Régénérant Expérimental (Vert)"
+  }
+}

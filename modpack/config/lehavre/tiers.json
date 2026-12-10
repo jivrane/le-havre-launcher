@@ -1,0 +1,68 @@
+[
+  {
+    "id": 0,
+    "title": "Non Initié",
+    "subtitle": "Civil / Aucune qualification médicale",
+    "color": "§7",
+    "badge": "§8[Non Formé]",
+    "desc": "Aucune formation médicale. Incapable de pratiquer des soins médicaux.",
+    "maitrise": "Aucune connaissance médicale.",
+    "complexite": "Néant",
+    "risque": "Néant"
+  },
+  {
+    "id": 1,
+    "title": "Soins Élémentaires",
+    "subtitle": "Médecine Débutante",
+    "color": "§a",
+    "badge": "§a[Tier 1 - Débutant]",
+    "desc": "Traite les blessures légères et assure les besoins médicaux fondamentaux.",
+    "maitrise": "Connaissances médicales fondamentales.",
+    "complexite": "Faible",
+    "risque": "Faible"
+  },
+  {
+    "id": 2,
+    "title": "Soins Avancés",
+    "subtitle": "Médecine Intermédiaire",
+    "color": "§b",
+    "badge": "§b[Tier 2 - Intermédiaire]",
+    "desc": "Blessures profondes, sutures, fractures simples, infections et stabilisation critique.",
+    "maitrise": "Techniques médicales classiques maîtrisées.",
+    "complexite": "Modérée",
+    "risque": "Modéré"
+  },
+  {
+    "id": 3,
+    "title": "Chirurgie Spécialisée",
+    "subtitle": "Médecine Experte",
+    "color": "§e",
+    "badge": "§e[Tier 3 - Expert]",
+    "desc": "Chirurgie des tissus et organes, lésions internes, traumatismes graves et réfection.",
+    "maitrise": "Expertise chirurgicale confirmée.",
+    "complexite": "Élevée",
+    "risque": "Important"
+  },
+  {
+    "id": 4,
+    "title": "Chirurgie Expérimentée",
+    "subtitle": "Médecine Exceptionnelle",
+    "color": "§6",
+    "badge": "§6[Tier 4 - Exceptionnel]",
+    "desc": "Chirurgie multi-organes, implants cybernétiques et reconstruction anatomique majeure.",
+    "maitrise": "Expertise médicale exceptionnelle.",
+    "complexite": "Extrême",
+    "risque": "Très élevé"
+  },
+  {
+    "id": 5,
+    "title": "Médecine Expérimentale",
+    "subtitle": "Sommet Médical",
+    "color": "§d",
+    "badge": "§d§l[Tier 5 - Sommet Médical]",
+    "desc": "Chirurgie du système nerveux central, régénération cellulaire et greffes inédites.",
+    "maitrise": "Perfection médicale et scientifique.",
+    "complexite": "Ultime",
+    "risque": "Extrême"
+  }
+]

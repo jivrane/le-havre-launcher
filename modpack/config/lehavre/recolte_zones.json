@@ -1,0 +1,200 @@
+{
+  "herboristerie": {
+    "label": "§aHerboristerie & Champs",
+    "cooldownSec": 45,
+    "rolls": 2,
+    "loot": [
+      {
+        "id": "minecraft:poppy",
+        "min": 1,
+        "max": 3,
+        "weight": 20
+      },
+      {
+        "id": "minecraft:dandelion",
+        "min": 1,
+        "max": 3,
+        "weight": 20
+      },
+      {
+        "id": "minecraft:wheat",
+        "min": 1,
+        "max": 3,
+        "weight": 18
+      },
+      {
+        "id": "minecraft:sugar",
+        "min": 1,
+        "max": 3,
+        "weight": 18
+      },
+      {
+        "id": "minecraft:string",
+        "min": 1,
+        "max": 3,
+        "weight": 15
+      },
+      {
+        "id": "minecraft:stick",
+        "min": 1,
+        "max": 3,
+        "weight": 12
+      },
+      {
+        "id": "minecraft:paper",
+        "min": 1,
+        "max": 2,
+        "weight": 12
+      }
+    ]
+  },
+  "ruche": {
+    "label": "§6Rucher Médical",
+    "cooldownSec": 60,
+    "rolls": 2,
+    "loot": [
+      {
+        "id": "minecraft:honeycomb",
+        "min": 1,
+        "max": 3,
+        "weight": 40
+      },
+      {
+        "id": "minecraft:honey_bottle",
+        "min": 1,
+        "max": 2,
+        "weight": 40
+      },
+      {
+        "id": "minecraft:sugar",
+        "min": 1,
+        "max": 2,
+        "weight": 20
+      }
+    ]
+  },
+  "carriere": {
+    "label": "§eCarrière & Minéraux",
+    "cooldownSec": 45,
+    "rolls": 2,
+    "loot": [
+      {
+        "id": "minecraft:sand",
+        "min": 2,
+        "max": 4,
+        "weight": 25
+      },
+      {
+        "id": "minecraft:clay_ball",
+        "min": 2,
+        "max": 4,
+        "weight": 25
+      },
+      {
+        "id": "minecraft:charcoal",
+        "min": 2,
+        "max": 4,
+        "weight": 25
+      },
+      {
+        "id": "minecraft:gunpowder",
+        "min": 1,
+        "max": 2,
+        "weight": 15
+      }
+    ]
+  },
+  "ferraille": {
+    "label": "§7Ferraille & Métaux",
+    "cooldownSec": 60,
+    "rolls": 2,
+    "loot": [
+      {
+        "id": "minecraft:iron_ingot",
+        "min": 1,
+        "max": 2,
+        "weight": 25
+      },
+      {
+        "id": "minecraft:iron_nugget",
+        "min": 2,
+        "max": 5,
+        "weight": 30
+      },
+      {
+        "id": "minecraft:copper_ingot",
+        "min": 1,
+        "max": 2,
+        "weight": 25
+      },
+      {
+        "id": "minecraft:shears",
+        "min": 1,
+        "max": 1,
+        "weight": 10
+      },
+      {
+        "id": "minecraft:gunpowder",
+        "min": 1,
+        "max": 2,
+        "weight": 10
+      }
+    ]
+  },
+  "infirmerie": {
+    "label": "§bStock d'Infirmerie",
+    "cooldownSec": 75,
+    "rolls": 2,
+    "loot": [
+      {
+        "id": "minecraft:glass_bottle",
+        "min": 1,
+        "max": 3,
+        "weight": 30
+      },
+      {
+        "id": "minecraft:paper",
+        "min": 2,
+        "max": 4,
+        "weight": 25
+      },
+      {
+        "id": "minecraft:string",
+        "min": 2,
+        "max": 4,
+        "weight": 25
+      },
+      {
+        "id": "minecraft:shears",
+        "min": 1,
+        "max": 1,
+        "weight": 10
+      },
+      {
+        "id": "minecraft:stick",
+        "min": 1,
+        "max": 3,
+        "weight": 10
+      }
+    ]
+  },
+  "elevage": {
+    "label": "§cRéserve Animale (Albumine & Cuir)",
+    "cooldownSec": 60,
+    "rolls": 2,
+    "loot": [
+      {
+        "id": "minecraft:beef",
+        "min": 1,
+        "max": 3,
+        "weight": 50
+      },
+      {
+        "id": "minecraft:leather",
+        "min": 1,
+        "max": 3,
+        "weight": 50
+      }
+    ]
+  }
+}

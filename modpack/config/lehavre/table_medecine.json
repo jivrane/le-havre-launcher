@@ -1,0 +1,768 @@
+[
+  {
+    "tier": 1,
+    "title": "§c§lTable Médicale §8(1/5) - §aSoins Élémentaires",
+    "items": [
+      {
+        "id": "pansement",
+        "slot": 10,
+        "tier": 1,
+        "item": "apocaly_soin:pansement",
+        "nbt": "{number_of_uses:1d,item_durability:1d,stack_size:8d}",
+        "count": 2,
+        "name": "§ePansement Bande Adhésive (x2)",
+        "desc": "§7Compresse hypoallergénique micro-aérée à fixation adhésive.",
+        "costs": [
+          {
+            "id": "zombie_extreme:cloth",
+            "count": 2,
+            "name": "Tissu & gaze médicale"
+          },
+          {
+            "id": "zombie_extreme:rubber",
+            "count": 1,
+            "name": "Caoutchouc & tubulures"
+          },
+          {
+            "id": "minecraft:paper",
+            "count": 2,
+            "name": "Papier stérile"
+          },
+          {
+            "id": "zombie_extreme:vodka",
+            "count": 1,
+            "name": "Alcool antiseptique (Vodka)"
+          }
+        ]
+      },
+      {
+        "id": "vaseline",
+        "slot": 11,
+        "tier": 1,
+        "item": "lrtactical:consumable",
+        "nbt": "{ConsumableId:\"lrtactical:vaseline\",Damage:0}",
+        "count": 1,
+        "name": "§9Pot de Vaseline Médicale",
+        "desc": "§7Pommade émolliente protectrice contre les irritations et frictions.",
+        "costs": [
+          {
+            "id": "minecraft:honeycomb",
+            "count": 3,
+            "name": "Rayons de cire d'abeille"
+          },
+          {
+            "id": "zombie_extreme:rubber",
+            "count": 2,
+            "name": "Caoutchouc & tubulures"
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 2,
+            "name": "Fioles en verre vides"
+          },
+          {
+            "id": "medicalmod:cotton_swab",
+            "count": 2,
+            "name": "Écouvillons applicateurs"
+          }
+        ]
+      },
+      {
+        "id": "golden_star",
+        "slot": 12,
+        "tier": 1,
+        "item": "apocaly_soin:baume_golden_star",
+        "nbt": "{number_of_uses:6d,item_durability:4d,stack_size:1d}",
+        "count": 1,
+        "name": "§6Baume \"Golden Star\"",
+        "desc": "§7Onguent camphré aux huiles essentielles apaisantes.",
+        "costs": [
+          {
+            "id": "minecraft:honey_bottle",
+            "count": 2,
+            "name": "Fioles de miel pur"
+          },
+          {
+            "id": "minecraft:dandelion",
+            "count": 6,
+            "name": "Pissenlits thérapeutiques"
+          },
+          {
+            "id": "minecraft:iron_nugget",
+            "count": 4,
+            "name": "Pépites de fer"
+          },
+          {
+            "id": "zombie_extreme:vodka",
+            "count": 2,
+            "name": "Alcool antiseptique (Vodka)"
+          }
+        ]
+      },
+      {
+        "id": "aspirine",
+        "slot": 13,
+        "tier": 1,
+        "item": "zmodfood:aspirin",
+        "nbt": null,
+        "count": 1,
+        "name": "§aBoîte d'Aspirine",
+        "desc": "§7Comprimés d'acide acétylsalicylique contre maux de tête et douleurs.",
+        "costs": [
+          {
+            "id": "minecraft:poppy",
+            "count": 4,
+            "name": "Coquelicots (Pavot)"
+          },
+          {
+            "id": "minecraft:sugar",
+            "count": 4,
+            "name": "Sucre / Dextrose"
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 2,
+            "name": "Fioles en verre vides"
+          },
+          {
+            "id": "medicalmod:cotton_swab",
+            "count": 2,
+            "name": "Écouvillons applicateurs"
+          }
+        ]
+      },
+      {
+        "id": "tabletki",
+        "slot": 14,
+        "tier": 1,
+        "item": "zmodfood:tabletki",
+        "nbt": null,
+        "count": 1,
+        "name": "§fFlacon de Pilules (Tabletki)",
+        "desc": "§7Comprimés antalgiques et antipyrétiques à large spectre.",
+        "costs": [
+          {
+            "id": "minecraft:dandelion",
+            "count": 5,
+            "name": "Pissenlits thérapeutiques"
+          },
+          {
+            "id": "minecraft:charcoal",
+            "count": 3,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "zombie_extreme:plastic",
+            "count": 2,
+            "name": "Polymère & piluliers"
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 2,
+            "name": "Fioles en verre vides"
+          }
+        ]
+      },
+      {
+        "id": "bandage",
+        "slot": 15,
+        "tier": 1,
+        "item": "apocaly_soin:bandage",
+        "nbt": "{number_of_uses:1d,item_durability:1d,stack_size:4d}",
+        "count": 2,
+        "name": "§fRouleau de Bandage (x2)",
+        "desc": "§7Gaze de coton stérile pour panser et comprimer les plaies.",
+        "costs": [
+          {
+            "id": "zombie_extreme:cloth",
+            "count": 4,
+            "name": "Tissu & gaze médicale"
+          },
+          {
+            "id": "minecraft:string",
+            "count": 6,
+            "name": "Fils & fibres de coton"
+          },
+          {
+            "id": "zombie_extreme:vodka",
+            "count": 1,
+            "name": "Alcool antiseptique (Vodka)"
+          },
+          {
+            "id": "minecraft:paper",
+            "count": 3,
+            "name": "Papier stérile"
+          }
+        ]
+      },
+      {
+        "id": "bint",
+        "slot": 16,
+        "tier": 1,
+        "item": "zmodfood:bint",
+        "nbt": null,
+        "count": 2,
+        "name": "§fBandage Médical Bint (x2)",
+        "desc": "§7Rouleau de gaze hydrophile pur coton haute densité.",
+        "costs": [
+          {
+            "id": "zombie_extreme:cloth",
+            "count": 5,
+            "name": "Tissu & gaze médicale"
+          },
+          {
+            "id": "minecraft:string",
+            "count": 8,
+            "name": "Fils & fibres de coton"
+          },
+          {
+            "id": "medicalmod:clean_water",
+            "count": 2,
+            "name": "Eau distillée injectable"
+          },
+          {
+            "id": "minecraft:paper",
+            "count": 4,
+            "name": "Papier stérile"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tier": 2,
+    "title": "§c§lTable Médicale §8(2/5) - §bSoins Avancés",
+    "items": [
+      {
+        "id": "pansement_hemostatique",
+        "slot": 11,
+        "tier": 2,
+        "item": "apocaly_soin:pansement_hemostatique",
+        "nbt": "{number_of_uses:1d,item_durability:1d,stack_size:3d}",
+        "count": 1,
+        "name": "§2Pansement Hémostatique Militaire",
+        "desc": "§7Gaze imprégnée d'agent coagulant minéral et clip de pression.",
+        "costs": [
+          {
+            "id": "apocaly_soin:bandage",
+            "count": 2,
+            "name": "Rouleaux de bandage"
+          },
+          {
+            "id": "minecraft:clay_ball",
+            "count": 4,
+            "name": "Argile kaolin coagulante"
+          },
+          {
+            "id": "zombie_extreme:rubber",
+            "count": 2,
+            "name": "Caoutchouc & tubulures"
+          },
+          {
+            "id": "minecraft:iron_ingot",
+            "count": 1,
+            "name": "Lingots de fer médical"
+          }
+        ]
+      },
+      {
+        "id": "ai2",
+        "slot": 12,
+        "tier": 2,
+        "item": "lrtactical:consumable",
+        "nbt": "{ConsumableId:\"lrtactical:ai2\"}",
+        "count": 1,
+        "name": "§6Trousse Individuelle AI-2",
+        "desc": "§7Boîtier d'urgence tactique (analgésiques, antibactériens et pansement).",
+        "costs": [
+          {
+            "id": "zmodfood:aspirin",
+            "count": 2,
+            "name": "Boîtes d'Aspirine"
+          },
+          {
+            "id": "zmodfood:tabletki",
+            "count": 2,
+            "name": "Flacons de Tabletki"
+          },
+          {
+            "id": "zmodfood:bint",
+            "count": 2,
+            "name": "Bandages médicaux Bint"
+          },
+          {
+            "id": "zombie_extreme:plastic",
+            "count": 3,
+            "name": "Polymère & piluliers"
+          }
+        ]
+      },
+      {
+        "id": "carfak",
+        "slot": 13,
+        "tier": 2,
+        "item": "lrtactical:consumable",
+        "nbt": "{ConsumableId:\"lrtactical:carfak\"}",
+        "count": 1,
+        "name": "§cTrousse de Secours Carfak",
+        "desc": "§7Kit individuel de combat (IFAK) : hémostatique, pansement et antalgiques.",
+        "costs": [
+          {
+            "id": "zombie_extreme:cloth",
+            "count": 4,
+            "name": "Tissu & gaze médicale"
+          },
+          {
+            "id": "apocaly_soin:pansement_hemostatique",
+            "count": 2,
+            "name": "Pansements hémostatiques"
+          },
+          {
+            "id": "apocaly_soin:bandage",
+            "count": 2,
+            "name": "Rouleaux de bandage"
+          },
+          {
+            "id": "zombie_extreme:vodka",
+            "count": 2,
+            "name": "Alcool antiseptique (Vodka)"
+          }
+        ]
+      },
+      {
+        "id": "antiradin",
+        "slot": 14,
+        "tier": 2,
+        "item": "zmodfood:antiradin",
+        "nbt": null,
+        "count": 1,
+        "name": "§bPlaquette Antiradin",
+        "desc": "§7Comprimés chélateurs et absorbants pour éliminer l'irradiation.",
+        "costs": [
+          {
+            "id": "minecraft:charcoal",
+            "count": 8,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "zombie_extreme:filter",
+            "count": 1,
+            "name": "Filtres nanométriques"
+          },
+          {
+            "id": "minecraft:copper_ingot",
+            "count": 3,
+            "name": "Lingots de cuivre pur"
+          },
+          {
+            "id": "zombie_extreme:plastic",
+            "count": 3,
+            "name": "Polymère & piluliers"
+          }
+        ]
+      },
+      {
+        "id": "antidouleurs",
+        "slot": 15,
+        "tier": 2,
+        "item": "apocaly_soin:antidouleurs",
+        "nbt": "{number_of_uses:1d,item_durability:1d,stack_size:1d}",
+        "count": 1,
+        "name": "§dAntidouleurs Puissants",
+        "desc": "§7Analgésiques de palier II pour soulager les douleurs aiguës et traumatismes.",
+        "costs": [
+          {
+            "id": "zmodfood:aspirin",
+            "count": 4,
+            "name": "Boîtes d'Aspirine"
+          },
+          {
+            "id": "minecraft:poppy",
+            "count": 6,
+            "name": "Coquelicots (Pavot)"
+          },
+          {
+            "id": "zombie_extreme:vodka",
+            "count": 3,
+            "name": "Alcool antiseptique (Vodka)"
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 3,
+            "name": "Fioles en verre vides"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tier": 3,
+    "title": "§c§lTable Médicale §8(3/5) - §eChirurgie Spécialisée",
+    "items": [
+      {
+        "id": "cms",
+        "slot": 11,
+        "tier": 3,
+        "item": "apocaly_soin:cms",
+        "nbt": "{number_of_uses:3d,item_durability:3d,stack_size:1d}",
+        "count": 1,
+        "name": "§cKit Chirurgical CMS",
+        "desc": "§7Trousse opératoire de terrain : incision, débridement et suture.",
+        "costs": [
+          {
+            "id": "medicalmod:surgery_tools",
+            "count": 1,
+            "name": "Trousse chirurgicale"
+          },
+          {
+            "id": "zombie_extreme:steel_plate",
+            "count": 2,
+            "name": "Plaques d'acier chirurgical"
+          },
+          {
+            "id": "minecraft:string",
+            "count": 6,
+            "name": "Fils & fibres de coton"
+          },
+          {
+            "id": "apocaly_soin:bandage",
+            "count": 3,
+            "name": "Rouleaux de bandage"
+          }
+        ]
+      },
+      {
+        "id": "cms_tactical",
+        "slot": 13,
+        "tier": 3,
+        "item": "lrtactical:consumable",
+        "nbt": "{ConsumableId:\"lrtactical:cms\",Damage:0}",
+        "count": 1,
+        "name": "§4Kit Chirurgical Tactique (L.R.)",
+        "desc": "§7Chirurgie lourde de campagne : agrafeuse cutanée, clamps et hémostase profonde.",
+        "costs": [
+          {
+            "id": "apocaly_soin:cms",
+            "count": 1,
+            "name": "Kits chirurgicaux CMS"
+          },
+          {
+            "id": "zombie_extreme:ignotsteel",
+            "count": 2,
+            "name": "Lingots d'acier trempé"
+          },
+          {
+            "id": "apocaly_soin:pansement_hemostatique",
+            "count": 2,
+            "name": "Pansements hémostatiques"
+          },
+          {
+            "id": "zombie_extreme:whiskey",
+            "count": 2,
+            "name": "Whiskey chirurgical"
+          }
+        ]
+      },
+      {
+        "id": "blood_pack",
+        "slot": 15,
+        "tier": 3,
+        "item": "lrtactical:consumable",
+        "nbt": "{ConsumableId:\"lrtactical:blood_pack\"}",
+        "count": 2,
+        "name": "§4Poche de Sang (x2)",
+        "desc": "§7Poche de transfusion de sang total avec solution anticoagulante.",
+        "costs": [
+          {
+            "id": "medicalmod:iv_bag",
+            "count": 2,
+            "name": "Poches de perfusion IV"
+          },
+          {
+            "id": "medicalmod:syringe",
+            "count": 2,
+            "name": "Seringues hypodermiques"
+          },
+          {
+            "id": "minecraft:beef",
+            "count": 4,
+            "name": "Bœuf cru (Albumine)"
+          },
+          {
+            "id": "minecraft:sugar",
+            "count": 4,
+            "name": "Sucre / Dextrose"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tier": 4,
+    "title": "§c§lTable Médicale §8(4/5) - §6Chirurgie Expérimentée",
+    "items": [
+      {
+        "id": "surv12",
+        "slot": 12,
+        "tier": 4,
+        "item": "lrtactical:consumable",
+        "nbt": "{ConsumableId:\"lrtactical:surv12\",Damage:0}",
+        "count": 1,
+        "name": "§8Kit Tactique Surv12",
+        "desc": "§7Valise de réfection anatomique complète : broches osseuses et micro-chirurgie.",
+        "costs": [
+          {
+            "id": "apocaly_soin:cms",
+            "count": 2,
+            "name": "Kits chirurgicaux CMS"
+          },
+          {
+            "id": "zombie_extreme:steel_plate",
+            "count": 3,
+            "name": "Plaques d'acier chirurgical"
+          },
+          {
+            "id": "minecraft:iron_ingot",
+            "count": 4,
+            "name": "Lingots de fer médical"
+          },
+          {
+            "id": "zombie_extreme:vodka",
+            "count": 3,
+            "name": "Alcool antiseptique (Vodka)"
+          }
+        ]
+      },
+      {
+        "id": "stimulant_regen_exp",
+        "slot": 14,
+        "tier": 4,
+        "item": "apocaly_soin:stimulant_regenerant_experimental",
+        "nbt": "{number_of_uses:1d,item_durability:1d,stack_size:1d}",
+        "count": 1,
+        "name": "§a§lStimulant Régénérant Expérimental",
+        "desc": "§7Injecteur vert : Catalyseur régénérateur de tissus vivants à haute intensité cellulaire.",
+        "costs": [
+          {
+            "id": "medicalmod:syringe",
+            "count": 2,
+            "name": "Seringues hypodermiques"
+          },
+          {
+            "id": "medicalmod:clean_water",
+            "count": 3,
+            "name": "Eau distillée injectable"
+          },
+          {
+            "id": "minecraft:honey_bottle",
+            "count": 4,
+            "name": "Fioles de miel pur"
+          },
+          {
+            "id": "zombie_extreme:acid_bottle",
+            "count": 1,
+            "name": "Acide de synthèse réactif"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tier": 5,
+    "title": "§c§lTable Médicale §8(5/5) - §dMédecine Expérimentale",
+    "items": [
+      {
+        "id": "morphine",
+        "slot": 11,
+        "tier": 5,
+        "item": "apocaly_soin:morphine",
+        "nbt": "{number_of_uses:1d,item_durability:1d,stack_size:1d}",
+        "count": 1,
+        "name": "§bSulfate de Morphine Pur",
+        "desc": "§7Injecteur cyan : Opioïde analgésique ultra-puissant pour les cas les plus critiques.",
+        "costs": [
+          {
+            "id": "medicalmod:syringe",
+            "count": 2,
+            "name": "Seringues hypodermiques"
+          },
+          {
+            "id": "minecraft:poppy",
+            "count": 10,
+            "name": "Coquelicots (Pavot)"
+          },
+          {
+            "id": "zombie_extreme:acid_bottle",
+            "count": 1,
+            "name": "Acide de synthèse réactif"
+          },
+          {
+            "id": "zombie_extreme:vodka",
+            "count": 3,
+            "name": "Alcool antiseptique (Vodka)"
+          }
+        ]
+      },
+      {
+        "id": "adrenaline",
+        "slot": 12,
+        "tier": 5,
+        "item": "apocaly_soin:adrenaline",
+        "nbt": "{number_of_uses:1d,item_durability:1d,stack_size:1d}",
+        "count": 1,
+        "name": "§cAuto-Injecteur d'Adrénaline",
+        "desc": "§7Injecteur rouge : Épinéphrine concentrée d'urgence vitale et réanimation critique.",
+        "costs": [
+          {
+            "id": "medicalmod:syringe",
+            "count": 2,
+            "name": "Seringues hypodermiques"
+          },
+          {
+            "id": "zombie_extreme:acid_bottle",
+            "count": 1,
+            "name": "Acide de synthèse réactif"
+          },
+          {
+            "id": "minecraft:iron_ingot",
+            "count": 2,
+            "name": "Lingots de fer médical"
+          },
+          {
+            "id": "medicalmod:clean_water",
+            "count": 3,
+            "name": "Eau distillée injectable"
+          }
+        ]
+      },
+      {
+        "id": "stimulant_regenerant",
+        "slot": 13,
+        "tier": 5,
+        "item": "apocaly_soin:stimulant_regenerant",
+        "nbt": "{number_of_uses:1d,item_durability:1d,stack_size:1d}",
+        "count": 1,
+        "name": "§6Stimulant Régénérant Purifié",
+        "desc": "§7Injecteur doré : Solution synthétique de régénération accélérée des tissus et organes.",
+        "costs": [
+          {
+            "id": "apocaly_soin:stimulant_regenerant_experimental",
+            "count": 1,
+            "name": "Stimulant Régénérant Expérimental (Vert)"
+          },
+          {
+            "id": "medicalmod:clean_water",
+            "count": 3,
+            "name": "Eau distillée injectable"
+          },
+          {
+            "id": "zombie_extreme:filter",
+            "count": 2,
+            "name": "Filtres nanométriques"
+          },
+          {
+            "id": "minecraft:honey_bottle",
+            "count": 4,
+            "name": "Fioles de miel pur"
+          }
+        ]
+      },
+      {
+        "id": "serum_retablissant_exp",
+        "slot": 14,
+        "tier": 5,
+        "item": "apocaly_soin:serum_retablissant_experimental",
+        "nbt": "{number_of_uses:1d,item_durability:1d,stack_size:1d}",
+        "count": 1,
+        "name": "§f§lSérum Rétablissant Expérimental",
+        "desc": "§7Injecteur argenté : Protocole de réfection cellulaire rapide contre traumatismes mortels.",
+        "costs": [
+          {
+            "id": "apocaly_soin:serum_retablissant",
+            "count": 1,
+            "name": "Sérum Rétablissant Avancé (Rose)"
+          },
+          {
+            "id": "zombie_extreme:acid_bottle",
+            "count": 2,
+            "name": "Acide de synthèse réactif"
+          },
+          {
+            "id": "medicalmod:syringe",
+            "count": 2,
+            "name": "Seringues hypodermiques"
+          },
+          {
+            "id": "zombie_extreme:batteries",
+            "count": 1,
+            "name": "Micro-batteries thermiques"
+          }
+        ]
+      },
+      {
+        "id": "stimulant_combat",
+        "slot": 15,
+        "tier": 5,
+        "item": "apocaly_soin:stimulant_de_combat",
+        "nbt": "{number_of_uses:1d,item_durability:1d,stack_size:1d}",
+        "count": 1,
+        "name": "§5Stimulant de Combat Militaire",
+        "desc": "§7Injecteur violet : Neuro-stimulant lourd décuplant force, résistance et réflexes.",
+        "costs": [
+          {
+            "id": "apocaly_soin:adrenaline",
+            "count": 1,
+            "name": "Auto-Injecteur d'Adrénaline (Rouge)"
+          },
+          {
+            "id": "zombie_extreme:acid_bottle",
+            "count": 1,
+            "name": "Acide de synthèse réactif"
+          },
+          {
+            "id": "zmodfood:aspirin",
+            "count": 4,
+            "name": "Boîtes d'Aspirine"
+          },
+          {
+            "id": "minecraft:sugar",
+            "count": 6,
+            "name": "Sucre / Dextrose"
+          }
+        ]
+      },
+      {
+        "id": "serum_retablissant",
+        "slot": 16,
+        "tier": 5,
+        "item": "apocaly_soin:serum_retablissant",
+        "nbt": "{number_of_uses:1d,item_durability:1d,stack_size:1d}",
+        "count": 1,
+        "name": "§dSérum Rétablissant Avancé",
+        "desc": "§7Injecteur rose : Composé biochimique restaurant les fonctions vitales et stabilisant les organes.",
+        "costs": [
+          {
+            "id": "apocaly_soin:morphine",
+            "count": 1,
+            "name": "Sulfate de Morphine Pur (Cyan)"
+          },
+          {
+            "id": "medicalmod:clean_water",
+            "count": 3,
+            "name": "Eau distillée injectable"
+          },
+          {
+            "id": "minecraft:charcoal",
+            "count": 6,
+            "name": "Charbon actif purifiant"
+          },
+          {
+            "id": "medicalmod:iv_bag",
+            "count": 2,
+            "name": "Poches de perfusion IV"
+          }
+        ]
+      }
+    ]
+  }
+]
