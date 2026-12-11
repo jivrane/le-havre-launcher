@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-11T14:16:34.534Z",
+  "generatedAt": "2026-12-11T20:19:11.932Z",
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
@@ -1471,8 +1471,8 @@
     },
     {
       "path": "mods/lehavre-1.0.0.jar",
-      "size": 831923,
-      "sha1": "f2f9514fa66cabd8db06ac024e16efbf04be1789",
+      "size": 831943,
+      "sha1": "c0604eae0d4e4b29a6e1db894e341c4282717610",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {
