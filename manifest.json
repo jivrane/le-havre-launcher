@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-13T20:06:48.848Z",
+  "generatedAt": "2026-12-13T20:29:33.298Z",
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
@@ -775,8 +775,8 @@
     },
     {
       "path": "config/lehavre/table_armure.json",
-      "size": 45302,
-      "sha1": "213e1ef4b88644ef16be29cbb5830e49b95fe6cb",
+      "size": 45832,
+      "sha1": "db24d3918d5506ea36f26f4082bc50398078943e",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/table_armure.json"
     },
     {
@@ -1164,6 +1164,12 @@
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/example.js"
     },
     {
+      "path": "kubejs/startup_scripts/healing_guns.js",
+      "size": 1014,
+      "sha1": "68e3d0e128eefd769c14fe3accbda8467c320960",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/healing_guns.js"
+    },
+    {
       "path": "kubejs/startup_scripts/le_havre_hud.js",
       "size": 37596,
       "sha1": "be1eec33a5efd5a6742bfb72abacd8657af537cc",
@@ -1489,8 +1495,8 @@
     },
     {
       "path": "mods/lehavre-1.0.0.jar",
-      "size": 1251891,
-      "sha1": "a425f618c2dbdd8bfa66a21d0b0a220224f73e6e",
+      "size": 1252626,
+      "sha1": "77fcea9252d7558ba53cd1e289e2373181b274e6",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {
@@ -18721,8 +18727,8 @@
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/guns/malorian_data.json",
-      "size": 6137,
-      "sha1": "ffe72fc20b57930513077002678d42b58f65edc2",
+      "size": 6133,
+      "sha1": "5602303d608abad06f24e290c4ff0e3a90376953",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/guns/malorian_data.json"
     },
     {

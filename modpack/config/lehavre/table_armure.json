@@ -1,5 +1,5 @@
 {
-  "_aide": "Table de création d'armure. mods : armures relevées (espace de noms de l'objet) dans l'ordre des filtres. retirerDeLEtabli : retire leurs recettes de l'établi et de la table de forgeage. exclure : identifiants d'armures à laisser telles quelles. paliers : noms des Tiers 1 à 5. armures : palier de chaque armure, À RÉGLER À LA MAIN : 1 à 5 = dans la table, 0 = hors table et recette supprimée (plus fabricable nulle part). « nom » et « protection » sont indicatifs (réécrits à chaque démarrage). nouvellesHorsTable : une armure absente de la liste est ajoutée en 0 (true) ou avec le palier proposé d'après sa protection (false). equilibrer / equilibrage : armure, robustesse et recul de CHAQUE pièce selon le tier de l'armure, dans l'ordre tête, torse, jambes, pieds (remplacent les valeurs du mod d'origine ; ce fichier est aussi lu par le client pour les infobulles). equivalences : objet → armure de la table dont il prend l'équilibrage (casques SpecOPS JVN relevées). effetsBloques : effets de tenue des mods supprimés (lrarmor:heavy_armor = DEFENDER dégâts ÷2, lrarmor:light_leg = Sentinelle +25 % vitesse). reductionDegatsTenue : tenue complète (préfixe des 4 pièces) → part des dégâts retirée après l'armure (0.10 = -10 %). Prise en compte au démarrage ou par /reload (rééquiper l'armure).",
+  "_aide": "Table de création d'armure. mods : armures relevées (espace de noms de l'objet) dans l'ordre des filtres. retirerDeLEtabli : retire leurs recettes de l'établi et de la table de forgeage. exclure : identifiants d'armures à laisser telles quelles. paliers : noms des Tiers 1 à 5. armures : palier de chaque armure, À RÉGLER À LA MAIN : 1 à 5 = dans la table, 0 = hors table et recette supprimée (plus fabricable nulle part). « nom » et « protection » sont indicatifs (réécrits à chaque démarrage). nouvellesHorsTable : une armure absente de la liste est ajoutée en 0 (true) ou avec le palier proposé d'après sa protection (false). equilibrer / equilibrage : armure, robustesse, recul et resistance (part des dégâts retirée après l'armure, 0.08 = -8 %, total plafonné à 80 %) de CHAQUE pièce selon le tier de l'armure, dans l'ordre tête, torse, jambes, pieds (remplacent les valeurs du mod d'origine ; ce fichier est aussi lu par le client pour les infobulles). equivalences : objet → armure de la table dont il prend l'équilibrage (casques SpecOPS JVN relevées). effetsBloques : effets de tenue des mods supprimés (lrarmor:heavy_armor = DEFENDER dégâts ÷2, lrarmor:light_leg = Sentinelle +25 % vitesse). reductionDegatsTenue : tenue complète (préfixe des 4 pièces) → part des dégâts retirée après l'armure (0.10 = -10 %). Prise en compte au démarrage ou par /reload (rééquiper l'armure).",
   "mods": [
     {
       "id": "lrarmor",
@@ -87,6 +87,12 @@
         0.0,
         0.0,
         0.0
+      ],
+      "resistance": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ]
     },
     "2": {
@@ -107,6 +113,12 @@
         0.0,
         0.0,
         0.0
+      ],
+      "resistance": [
+        0.01,
+        0.03,
+        0.03,
+        0.01
       ]
     },
     "3": {
@@ -114,7 +126,7 @@
         3.0,
         6.0,
         5.0,
-        2.0
+        3.0
       ],
       "robustesse": [
         1.0,
@@ -127,13 +139,19 @@
         0.0,
         0.0,
         0.0
+      ],
+      "resistance": [
+        0.02,
+        0.06,
+        0.05,
+        0.02
       ]
     },
     "4": {
       "armure": [
         3.0,
-        7.0,
-        5.0,
+        8.0,
+        6.0,
         3.0
       ],
       "robustesse": [
@@ -147,13 +165,19 @@
         0.025,
         0.025,
         0.025
+      ],
+      "resistance": [
+        0.03,
+        0.08,
+        0.07,
+        0.04
       ]
     },
     "5": {
       "armure": [
         4.0,
-        8.0,
-        6.0,
+        9.0,
+        7.0,
         4.0
       ],
       "robustesse": [
@@ -167,6 +191,12 @@
         0.05,
         0.05,
         0.05
+      ],
+      "resistance": [
+        0.05,
+        0.11,
+        0.1,
+        0.06
       ]
     }
   },
@@ -183,310 +213,160 @@
     "lrarmor:defender": 0.1
   },
   "armures": {
-    "lrarmor:medical_boots": {
-      "tier": 5,
-      "nom": "MEDICAL-BOOTS",
-      "protection": "pieds | armure 4 | robustesse 2 | recul 0.05 | score 15.833 | tier proposé 5"
-    },
-    "lrarmor:fbi_boots": {
-      "tier": 0,
-      "nom": "Sand Sneakers",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:medical_helmet": {
-      "tier": 5,
-      "nom": "MEDICAL-HELMET",
-      "protection": "tête | armure 4 | robustesse 2 | recul 0.05 | score 15.833 | tier proposé 5"
-    },
-    "lrarmor:chemical_protective_leggings": {
-      "tier": 0,
-      "nom": "Pantalon de protection NRBC",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:defender_chestplate": {
-      "tier": 5,
-      "nom": "DEFENDER-CHEST",
-      "protection": "torse | armure 8 | robustesse 2 | recul 0.05 | score 12.5 | tier proposé 4"
-    },
-    "lrarmor:attacker_helmet": {
-      "tier": 4,
-      "nom": "Casque légionnaire",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
-    },
-    "lrarmor:medical_chestplate": {
-      "tier": 5,
-      "nom": "MEDICAL-CHEST",
-      "protection": "torse | armure 8 | robustesse 2 | recul 0.05 | score 12.5 | tier proposé 4"
-    },
-    "lrarmor:joker_leggings": {
-      "tier": 0,
-      "nom": "\"Joker\" Pants",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:dea_armed_chestplate": {
-      "tier": 1,
-      "nom": "DEA Chest",
-      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
-    },
-    "lrarmor:fbi_leggings": {
-      "tier": 0,
-      "nom": "Green Combat Pants",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:atf_helmet": {
-      "tier": 0,
-      "nom": "Casquette de service",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:fbi_armed_helmet": {
-      "tier": 0,
-      "nom": "Casque de mercenaire",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "lrarmor:scout_leggings": {
-      "tier": 3,
-      "nom": "Treillis de sentinelle",
-      "protection": "jambes | armure 5 | robustesse 1 | recul 0 | score 9.333 | tier proposé 3"
-    },
-    "lrarmor:atf_chestplate": {
-      "tier": 0,
-      "nom": "Veste de service",
-      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
-    },
-    "lrarmor:joker_helmet": {
-      "tier": 0,
-      "nom": "\"Joker\" Headgear",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:armored_chemical_chestplate": {
-      "tier": 3,
-      "nom": "Veste renforcée NRBC",
-      "protection": "torse | armure 6 | robustesse 1 | recul 0 | score 8.5 | tier proposé 3"
-    },
-    "lrarmor:defender_boots": {
-      "tier": 5,
-      "nom": "DEFENDER-BOOTS",
-      "protection": "pieds | armure 4 | robustesse 2 | recul 0.05 | score 15.833 | tier proposé 5"
-    },
-    "lrarmor:fbi_chestplate": {
-      "tier": 0,
-      "nom": "FBI Jacket",
-      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
-    },
-    "lrarmor:defender_leggings": {
-      "tier": 5,
-      "nom": "DEFENDER-LEGS",
-      "protection": "jambes | armure 6 | robustesse 2 | recul 0.05 | score 12.5 | tier proposé 4"
-    },
-    "lrarmor:attacker_chestplate": {
-      "tier": 4,
-      "nom": "Cuirasse légionnaire",
-      "protection": "torse | armure 7 | robustesse 2 | recul 0.025 | score 11 | tier proposé 3"
-    },
-    "lrarmor:atf_vest_leggings": {
-      "tier": 0,
-      "nom": "Treillis d'artilleur",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:atf_boots": {
-      "tier": 0,
-      "nom": "Chaussures de service",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:sniper_chestplate": {
-      "tier": 4,
-      "nom": "Veste de faucheur",
-      "protection": "torse | armure 7 | robustesse 2 | recul 0.025 | score 11 | tier proposé 3"
-    },
     "lrarmor:dea_leggings": {
       "tier": 0,
       "nom": "Green Pants",
       "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:sniper_boots": {
-      "tier": 4,
-      "nom": "Bottes de Faucheur",
-      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
-    },
-    "lrarmor:chemical_protective_boots": {
-      "tier": 0,
-      "nom": "Bottes de protection NRBC",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:irs_chestplate": {
-      "tier": 0,
-      "nom": "Manteau",
-      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
-    },
-    "lrarmor:joker_armed_boots": {
-      "tier": 0,
-      "nom": "\"Joker\" Combat Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:irs_helmet": {
-      "tier": 0,
-      "nom": "Lunettes de soleil",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:dea_boots": {
-      "tier": 0,
-      "nom": "Black Shoes",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:irs_leggings": {
-      "tier": 0,
-      "nom": "Pantalon",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:defender_helmet": {
-      "tier": 5,
-      "nom": "DEFENDER-HELMET",
-      "protection": "tête | armure 4 | robustesse 2 | recul 0.05 | score 15.833 | tier proposé 5"
-    },
-    "lrarmor:sniper_leggings": {
-      "tier": 4,
-      "nom": "Pantalon de faucheur",
-      "protection": "jambes | armure 5 | robustesse 2 | recul 0.025 | score 10.583 | tier proposé 3"
-    },
-    "lrarmor:fbi_armed_boots": {
-      "tier": 0,
-      "nom": "Bottes de mercenaire",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:dea_armed_helmet": {
-      "tier": 1,
-      "nom": "Black Tactical Helmet",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "lrarmor:attacker_leggings": {
-      "tier": 4,
-      "nom": "Treillis légionnaire",
-      "protection": "jambes | armure 5 | robustesse 2 | recul 0.025 | score 10.583 | tier proposé 3"
-    },
-    "lrarmor:irs_boots": {
-      "tier": 0,
-      "nom": "Basket",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:atf_vest_boots": {
-      "tier": 0,
-      "nom": "Bottes d'artilleur",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:joker_armed_chestplate": {
-      "tier": 0,
-      "nom": "\"Joker\" Armored Chest",
-      "protection": "torse | armure 5 | robustesse 0 | recul 0 | score 6.25 | tier proposé 2"
-    },
-    "lrarmor:chemical_protective_helmet": {
-      "tier": 0,
-      "nom": "Masque de protection NRBC",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:atf_vest_helmet": {
-      "tier": 0,
-      "nom": "Casque d'artilleur",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "lrarmor:chemical_protective_chestplate": {
-      "tier": 0,
-      "nom": "Veste de protection NRBC",
-      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
-    },
-    "lrarmor:armored_chemical_leggings": {
-      "tier": 3,
-      "nom": "Pantalon renforcé NRBC",
-      "protection": "jambes | armure 5 | robustesse 1 | recul 0 | score 9.333 | tier proposé 3"
-    },
-    "lrarmor:medical_leggings": {
-      "tier": 5,
-      "nom": "MEDICAL-LEGS",
-      "protection": "jambes | armure 6 | robustesse 2 | recul 0.05 | score 12.5 | tier proposé 4"
-    },
-    "lrarmor:joker_boots": {
-      "tier": 0,
-      "nom": "\"Joker\" Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:scout_chestplate": {
-      "tier": 3,
-      "nom": "Gilet de sentinelle",
-      "protection": "torse | armure 6 | robustesse 1 | recul 0 | score 8.5 | tier proposé 3"
-    },
-    "lrarmor:atf_leggings": {
-      "tier": 0,
-      "nom": "Pantalon de service",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:dea_armed_leggings": {
-      "tier": 1,
-      "nom": "Denim Jeans",
-      "protection": "jambes | armure 3 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
-    },
-    "lrarmor:fbi_helmet": {
-      "tier": 0,
-      "nom": "FBI Cap",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:scout_helmet": {
-      "tier": 3,
-      "nom": "Casque de sentinelle",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
-    },
-    "lrarmor:scout_boots": {
-      "tier": 3,
-      "nom": "Bottes de sentinelle",
-      "protection": "pieds | armure 2 | robustesse 1 | recul 0 | score 7.667 | tier proposé 2"
-    },
-    "lrarmor:sniper_helmet": {
-      "tier": 4,
-      "nom": "Masque de faucheur",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
-    },
-    "lrarmor:fbi_armed_leggings": {
-      "tier": 0,
-      "nom": "Treillis de mercenaire",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:armored_chemical_helmet": {
-      "tier": 3,
-      "nom": "Masque renforcé NRBC",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
-    },
-    "lrarmor:armored_chemical_boots": {
-      "tier": 3,
-      "nom": "Bottes renforcées NRBC",
-      "protection": "pieds | armure 2 | robustesse 1 | recul 0 | score 7.667 | tier proposé 2"
     },
     "lrarmor:joker_chestplate": {
       "tier": 0,
       "nom": "\"Joker\" Jacket",
       "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
     },
-    "lrarmor:atf_vest_chestplate": {
-      "tier": 0,
-      "nom": "Gilet d'artilleur",
-      "protection": "torse | armure 7 | robustesse 3 | recul 0 | score 11.75 | tier proposé 4"
+    "lrarmor:defender_boots": {
+      "tier": 5,
+      "nom": "DEFENDER-BOOTS",
+      "protection": "pieds | armure 4 | robustesse 2 | recul 0.05 | score 15.833 | tier proposé 5"
     },
-    "lrarmor:fbi_armed_chestplate": {
-      "tier": 0,
-      "nom": "Plastron de de mercenaire",
-      "protection": "torse | armure 7 | robustesse 3 | recul 0 | score 11.75 | tier proposé 4"
+    "lrarmor:dea_armed_helmet": {
+      "tier": 1,
+      "nom": "Black Tactical Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "lrarmor:scout_helmet": {
+      "tier": 3,
+      "nom": "Casque de sentinelle",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
     },
     "lrarmor:joker_armed_leggings": {
       "tier": 0,
       "nom": "\"Joker\" Combat Pants",
       "protection": "jambes | armure 1 | robustesse 0 | recul 0 | score 1.667 | tier proposé 1"
     },
+    "lrarmor:joker_armed_chestplate": {
+      "tier": 0,
+      "nom": "\"Joker\" Armored Chest",
+      "protection": "torse | armure 5 | robustesse 0 | recul 0 | score 6.25 | tier proposé 2"
+    },
+    "lrarmor:atf_boots": {
+      "tier": 0,
+      "nom": "Chaussures de service",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:sniper_leggings": {
+      "tier": 4,
+      "nom": "Pantalon de faucheur",
+      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4"
+    },
+    "lrarmor:joker_helmet": {
+      "tier": 0,
+      "nom": "\"Joker\" Headgear",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
     "lrarmor:dea_armed_boots": {
       "tier": 1,
       "nom": "Black Combat Boots",
       "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "lrarmor:attacker_boots": {
+    "lrarmor:fbi_boots": {
+      "tier": 0,
+      "nom": "Sand Sneakers",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:atf_leggings": {
+      "tier": 0,
+      "nom": "Pantalon de service",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:chemical_protective_chestplate": {
+      "tier": 0,
+      "nom": "Veste de protection NRBC",
+      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
+    },
+    "lrarmor:scout_boots": {
+      "tier": 3,
+      "nom": "Bottes de sentinelle",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
+    },
+    "lrarmor:armored_chemical_boots": {
+      "tier": 3,
+      "nom": "Bottes renforcées NRBC",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
+    },
+    "lrarmor:irs_chestplate": {
+      "tier": 0,
+      "nom": "Manteau",
+      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
+    },
+    "lrarmor:sniper_helmet": {
       "tier": 4,
-      "nom": "Bottes légionnaire",
+      "nom": "Masque de faucheur",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
+    },
+    "lrarmor:irs_helmet": {
+      "tier": 0,
+      "nom": "Lunettes de soleil",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:sniper_boots": {
+      "tier": 4,
+      "nom": "Bottes de Faucheur",
       "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
+    },
+    "lrarmor:scout_chestplate": {
+      "tier": 3,
+      "nom": "Gilet de sentinelle",
+      "protection": "torse | armure 6 | robustesse 1 | recul 0 | score 8.5 | tier proposé 3"
+    },
+    "lrarmor:defender_helmet": {
+      "tier": 5,
+      "nom": "DEFENDER-HELMET",
+      "protection": "tête | armure 4 | robustesse 2 | recul 0.05 | score 15.833 | tier proposé 5"
+    },
+    "lrarmor:scout_leggings": {
+      "tier": 3,
+      "nom": "Treillis de sentinelle",
+      "protection": "jambes | armure 5 | robustesse 1 | recul 0 | score 9.333 | tier proposé 3"
+    },
+    "lrarmor:attacker_chestplate": {
+      "tier": 4,
+      "nom": "Cuirasse légionnaire",
+      "protection": "torse | armure 8 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4"
+    },
+    "lrarmor:dea_armed_leggings": {
+      "tier": 1,
+      "nom": "Denim Jeans",
+      "protection": "jambes | armure 3 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
+    },
+    "lrarmor:dea_boots": {
+      "tier": 0,
+      "nom": "Black Shoes",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:fbi_armed_helmet": {
+      "tier": 0,
+      "nom": "Casque de mercenaire",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "lrarmor:attacker_helmet": {
+      "tier": 4,
+      "nom": "Casque légionnaire",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
+    },
+    "lrarmor:joker_armed_boots": {
+      "tier": 0,
+      "nom": "\"Joker\" Combat Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:armored_chemical_chestplate": {
+      "tier": 3,
+      "nom": "Veste renforcée NRBC",
+      "protection": "torse | armure 6 | robustesse 1 | recul 0 | score 8.5 | tier proposé 3"
+    },
+    "lrarmor:irs_leggings": {
+      "tier": 0,
+      "nom": "Pantalon",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
     "lrarmor:dea_helmet": {
       "tier": 0,
@@ -498,59 +378,209 @@
       "nom": "\"Joker\" Armored Helmet",
       "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
+    "lrarmor:fbi_armed_boots": {
+      "tier": 0,
+      "nom": "Bottes de mercenaire",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:fbi_armed_chestplate": {
+      "tier": 0,
+      "nom": "Plastron de de mercenaire",
+      "protection": "torse | armure 7 | robustesse 3 | recul 0 | score 11.75 | tier proposé 4"
+    },
+    "lrarmor:joker_leggings": {
+      "tier": 0,
+      "nom": "\"Joker\" Pants",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:irs_boots": {
+      "tier": 0,
+      "nom": "Basket",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:armored_chemical_helmet": {
+      "tier": 3,
+      "nom": "Masque renforcé NRBC",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
+    },
+    "lrarmor:chemical_protective_leggings": {
+      "tier": 0,
+      "nom": "Pantalon de protection NRBC",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:medical_leggings": {
+      "tier": 5,
+      "nom": "MEDICAL-LEGS",
+      "protection": "jambes | armure 7 | robustesse 2 | recul 0.05 | score 14.167 | tier proposé 4"
+    },
+    "lrarmor:atf_chestplate": {
+      "tier": 0,
+      "nom": "Veste de service",
+      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
+    },
+    "lrarmor:fbi_armed_leggings": {
+      "tier": 0,
+      "nom": "Treillis de mercenaire",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:medical_chestplate": {
+      "tier": 5,
+      "nom": "MEDICAL-CHEST",
+      "protection": "torse | armure 9 | robustesse 2 | recul 0.05 | score 13.75 | tier proposé 4"
+    },
+    "lrarmor:fbi_helmet": {
+      "tier": 0,
+      "nom": "FBI Cap",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:joker_boots": {
+      "tier": 0,
+      "nom": "\"Joker\" Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:dea_armed_chestplate": {
+      "tier": 1,
+      "nom": "DEA Chest",
+      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
+    },
+    "lrarmor:chemical_protective_helmet": {
+      "tier": 0,
+      "nom": "Masque de protection NRBC",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:fbi_leggings": {
+      "tier": 0,
+      "nom": "Green Combat Pants",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:atf_vest_leggings": {
+      "tier": 0,
+      "nom": "Treillis d'artilleur",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:medical_boots": {
+      "tier": 5,
+      "nom": "MEDICAL-BOOTS",
+      "protection": "pieds | armure 4 | robustesse 2 | recul 0.05 | score 15.833 | tier proposé 5"
+    },
+    "lrarmor:atf_vest_helmet": {
+      "tier": 0,
+      "nom": "Casque d'artilleur",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "lrarmor:defender_chestplate": {
+      "tier": 5,
+      "nom": "DEFENDER-CHEST",
+      "protection": "torse | armure 9 | robustesse 2 | recul 0.05 | score 13.75 | tier proposé 4"
+    },
+    "lrarmor:atf_vest_boots": {
+      "tier": 0,
+      "nom": "Bottes d'artilleur",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:sniper_chestplate": {
+      "tier": 4,
+      "nom": "Veste de faucheur",
+      "protection": "torse | armure 8 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4"
+    },
+    "lrarmor:chemical_protective_boots": {
+      "tier": 0,
+      "nom": "Bottes de protection NRBC",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:atf_helmet": {
+      "tier": 0,
+      "nom": "Casquette de service",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:attacker_boots": {
+      "tier": 4,
+      "nom": "Bottes légionnaire",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
+    },
+    "lrarmor:medical_helmet": {
+      "tier": 5,
+      "nom": "MEDICAL-HELMET",
+      "protection": "tête | armure 4 | robustesse 2 | recul 0.05 | score 15.833 | tier proposé 5"
+    },
+    "lrarmor:armored_chemical_leggings": {
+      "tier": 3,
+      "nom": "Pantalon renforcé NRBC",
+      "protection": "jambes | armure 5 | robustesse 1 | recul 0 | score 9.333 | tier proposé 3"
+    },
+    "lrarmor:attacker_leggings": {
+      "tier": 4,
+      "nom": "Treillis légionnaire",
+      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4"
+    },
+    "lrarmor:fbi_chestplate": {
+      "tier": 0,
+      "nom": "FBI Jacket",
+      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
+    },
+    "lrarmor:atf_vest_chestplate": {
+      "tier": 0,
+      "nom": "Gilet d'artilleur",
+      "protection": "torse | armure 7 | robustesse 3 | recul 0 | score 11.75 | tier proposé 4"
+    },
+    "lrarmor:defender_leggings": {
+      "tier": 5,
+      "nom": "DEFENDER-LEGS",
+      "protection": "jambes | armure 7 | robustesse 2 | recul 0.05 | score 14.167 | tier proposé 4"
+    },
     "lrarmor:dea_chestplate": {
       "tier": 0,
       "nom": "DEA Jacket",
       "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "zrikons_military_armor:spec_ops_full_winter_chestplate": {
-      "tier": 4,
-      "nom": "SpecOPS Full Chestplate Winter",
-      "protection": "torse | armure 7 | robustesse 2 | recul 0.025 | score 11 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_full_leggings": {
-      "tier": 4,
-      "nom": "SpecOPS Full Leggings",
-      "protection": "jambes | armure 5 | robustesse 2 | recul 0.025 | score 10.583 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_light_helmet": {
-      "tier": 0,
-      "nom": "SpecOPS Light Helmet",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_full_winter_leggings": {
-      "tier": 4,
-      "nom": "SpecOPS Full Leggings Winter",
-      "protection": "jambes | armure 5 | robustesse 2 | recul 0.025 | score 10.583 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_light_black_chestplate": {
-      "tier": 0,
-      "nom": "SpecOPS Light Chestplate Black",
-      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:pilot_suite_boots": {
-      "tier": 0,
-      "nom": "Pilot Boots",
-      "protection": "pieds | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
     "zrikons_military_armor:spec_ops_full_winter_helmet": {
       "tier": 4,
       "nom": "SpecOPS Full Helmet Winter",
       "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
     },
-    "zrikons_military_armor:military_armor_spec_ops_black_helmet": {
-      "tier": 4,
-      "nom": "SpecOPS Full Helmet Black",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_full_helmet_winter_chestplate": {
+    "zrikons_military_armor:spec_ops_middle_helmet_chestplate": {
       "tier": 0,
-      "nom": "SpecOPS Middle Chestplate Winter",
+      "nom": "SpecOPS Middle Chestplate",
       "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
-    "zrikons_military_armor:pilot_suite_helmet": {
+    "zrikons_military_armor:spec_ops_full_chestplate": {
+      "tier": 4,
+      "nom": "SpecOPS Full Chestplate",
+      "protection": "torse | armure 8 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4"
+    },
+    "zrikons_military_armor:spec_ops_full_winter_boots": {
+      "tier": 4,
+      "nom": "SpecOPS Full Boots Winter",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
+    },
+    "zrikons_military_armor:military_armor_spec_ops_black_boots": {
+      "tier": 4,
+      "nom": "SpecOPS Full Boots Black",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
+    },
+    "zrikons_military_armor:pilot_suite_leggings": {
       "tier": 0,
-      "nom": "Pilot Helmet",
+      "nom": "Pilot Leggings",
+      "protection": "jambes | armure 6 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:spec_ops_full_leggings": {
+      "tier": 4,
+      "nom": "SpecOPS Full Leggings",
+      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4"
+    },
+    "zrikons_military_armor:spec_ops_full_helmet": {
+      "tier": 4,
+      "nom": "SpecOPS Full Helmet",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
+    },
+    "zrikons_military_armor:military_armor_spec_ops_black_chestplate": {
+      "tier": 4,
+      "nom": "SpecOPS Full Chestplate Black",
+      "protection": "torse | armure 8 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4"
+    },
+    "zrikons_military_armor:spec_ops_middle_helmet_black_helmet": {
+      "tier": 0,
+      "nom": "SpecOPS Middle Helmet Black",
       "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
     "zrikons_military_armor:spec_ops_middle_helmet_helmet": {
@@ -558,24 +588,14 @@
       "nom": "SpecOPS Middle Helmet",
       "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
-    "zrikons_military_armor:military_armor_spec_ops_black_chestplate": {
-      "tier": 4,
-      "nom": "SpecOPS Full Chestplate Black",
-      "protection": "torse | armure 7 | robustesse 2 | recul 0.025 | score 11 | tier proposé 3"
+    "zrikons_military_armor:spec_ops_light_black_helmet": {
+      "tier": 0,
+      "nom": "SpecOPS Light Helmet Black",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
     "zrikons_military_armor:spec_ops_light_winter_chestplate": {
       "tier": 0,
       "nom": "SpecOPS Light Chestplate Winter",
-      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_full_chestplate": {
-      "tier": 4,
-      "nom": "SpecOPS Full Chestplate",
-      "protection": "torse | armure 7 | robustesse 2 | recul 0.025 | score 11 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_middle_helmet_black_chestplate": {
-      "tier": 0,
-      "nom": "SpecOPS Middle Chestplate Black",
       "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
     "zrikons_military_armor:spec_ops_light_chestplate": {
@@ -583,149 +603,159 @@
       "nom": "SpecOPS Light Chestplate",
       "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
-    "zrikons_military_armor:spec_ops_full_helmet": {
-      "tier": 4,
-      "nom": "SpecOPS Full Helmet",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_light_winter_helmet": {
+    "zrikons_military_armor:pilot_suite_chestplate": {
       "tier": 0,
-      "nom": "SpecOPS Light Helmet Winter",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_middle_helmet_chestplate": {
-      "tier": 0,
-      "nom": "SpecOPS Middle Chestplate",
+      "nom": "Pilot Chestplate",
       "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
-    "zrikons_military_armor:spec_ops_middle_helmet_black_helmet": {
-      "tier": 0,
-      "nom": "SpecOPS Middle Helmet Black",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    "zrikons_military_armor:spec_ops_full_winter_chestplate": {
+      "tier": 4,
+      "nom": "SpecOPS Full Chestplate Winter",
+      "protection": "torse | armure 8 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4"
     },
-    "zrikons_military_armor:spec_ops_light_black_helmet": {
-      "tier": 0,
-      "nom": "SpecOPS Light Helmet Black",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    "zrikons_military_armor:military_armor_spec_ops_black_helmet": {
+      "tier": 4,
+      "nom": "SpecOPS Full Helmet Black",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
     },
-    "zrikons_military_armor:pilot_suite_leggings": {
+    "zrikons_military_armor:spec_ops_light_black_chestplate": {
       "tier": 0,
-      "nom": "Pilot Leggings",
-      "protection": "jambes | armure 6 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+      "nom": "SpecOPS Light Chestplate Black",
+      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
     "zrikons_military_armor:spec_ops_full_boots": {
       "tier": 4,
       "nom": "SpecOPS Full Boots",
       "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
     },
-    "zrikons_military_armor:spec_ops_full_winter_boots": {
-      "tier": 4,
-      "nom": "SpecOPS Full Boots Winter",
-      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
-    },
-    "zrikons_military_armor:pilot_suite_chestplate": {
-      "tier": 0,
-      "nom": "Pilot Chestplate",
-      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
     "zrikons_military_armor:military_armor_spec_ops_black_leggings": {
       "tier": 4,
       "nom": "SpecOPS Full Leggings Black",
-      "protection": "jambes | armure 5 | robustesse 2 | recul 0.025 | score 10.583 | tier proposé 3"
+      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4"
     },
-    "zrikons_military_armor:military_armor_spec_ops_black_boots": {
-      "tier": 4,
-      "nom": "SpecOPS Full Boots Black",
-      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3"
-    },
-    "zombie_extreme:combat_armor_boots": {
+    "zrikons_military_armor:pilot_suite_boots": {
       "tier": 0,
-      "nom": "Combat Boots",
-      "protection": "pieds | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
-    },
-    "zombie_extreme:hazmat_suit_boots": {
-      "tier": 0,
-      "nom": "Hazmat Suit Boots",
+      "nom": "Pilot Boots",
       "protection": "pieds | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "zrikons_military_armor:spec_ops_full_winter_leggings": {
+      "tier": 4,
+      "nom": "SpecOPS Full Leggings Winter",
+      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4"
+    },
+    "zrikons_military_armor:spec_ops_full_helmet_winter_chestplate": {
+      "tier": 0,
+      "nom": "SpecOPS Middle Chestplate Winter",
+      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:spec_ops_light_helmet": {
+      "tier": 0,
+      "nom": "SpecOPS Light Helmet",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:pilot_suite_helmet": {
+      "tier": 0,
+      "nom": "Pilot Helmet",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:spec_ops_middle_helmet_black_chestplate": {
+      "tier": 0,
+      "nom": "SpecOPS Middle Chestplate Black",
+      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:spec_ops_light_winter_helmet": {
+      "tier": 0,
+      "nom": "SpecOPS Light Helmet Winter",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
     "zombie_extreme:civilian_suit_chestplate": {
       "tier": 0,
       "nom": "Civil Vest",
       "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
     },
-    "zombie_extreme:exo_suit_boots": {
-      "tier": 0,
-      "nom": "Exo Boots",
-      "protection": "pieds | armure 8 | robustesse 1 | recul 0.1 | score 28.667 | tier proposé 5"
-    },
-    "zombie_extreme:hazmat_suit_leggings": {
-      "tier": 0,
-      "nom": "Hazmat Suit Leggings",
-      "protection": "jambes | armure 5 | robustesse 0 | recul 0 | score 8.333 | tier proposé 3"
-    },
-    "zombie_extreme:exo_suit_chestplate": {
-      "tier": 0,
-      "nom": "Exo Chestplate",
-      "protection": "torse | armure 10 | robustesse 1 | recul 0.1 | score 14.5 | tier proposé 5"
-    },
-    "zombie_extreme:exo_suit_leggings": {
-      "tier": 0,
-      "nom": "Exo Leggings",
-      "protection": "jambes | armure 9 | robustesse 1 | recul 0.1 | score 17.0 | tier proposé 5"
-    },
-    "zombie_extreme:civilian_suit_helmet": {
-      "tier": 0,
-      "nom": "Balaclava",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "zombie_extreme:hazmat_suit_chestplate": {
-      "tier": 0,
-      "nom": "Hazmat Suit Body",
-      "protection": "torse | armure 6 | robustesse 0 | recul 0 | score 7.5 | tier proposé 2"
-    },
-    "zombie_extreme:hazmat_suit_helmet": {
-      "tier": 0,
-      "nom": "Hazmat Suit Helmet",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
     "zombie_extreme:exo_suit_helmet": {
       "tier": 0,
       "nom": "Exo Helmet",
       "protection": "tête | armure 8 | robustesse 1 | recul 0.1 | score 28.667 | tier proposé 5"
-    },
-    "zombie_extreme:combat_armor_helmet": {
-      "tier": 0,
-      "nom": "Combat Helmet",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
-    },
-    "zombie_extreme:combat_armor_chestplate": {
-      "tier": 0,
-      "nom": "Combat Vest",
-      "protection": "torse | armure 7 | robustesse 1 | recul 0 | score 9.75 | tier proposé 3"
     },
     "zombie_extreme:combat_armor_leggings": {
       "tier": 0,
       "nom": "Combat Leggings",
       "protection": "jambes | armure 6 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
     },
+    "zombie_extreme:combat_armor_chestplate": {
+      "tier": 0,
+      "nom": "Combat Vest",
+      "protection": "torse | armure 7 | robustesse 1 | recul 0 | score 9.75 | tier proposé 3"
+    },
     "zombie_extreme:berret_helmet": {
       "tier": 0,
       "nom": "Berret",
       "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "superbwarfare:us_helmet_pasgt": {
+    "zombie_extreme:exo_suit_chestplate": {
       "tier": 0,
-      "nom": "US PASGT Helmet",
-      "protection": "tête | armure 3 | robustesse 4 | recul 0.05 | score 14.5 | tier proposé 5"
+      "nom": "Exo Chestplate",
+      "protection": "torse | armure 10 | robustesse 1 | recul 0.1 | score 14.5 | tier proposé 5"
+    },
+    "zombie_extreme:exo_suit_boots": {
+      "tier": 0,
+      "nom": "Exo Boots",
+      "protection": "pieds | armure 8 | robustesse 1 | recul 0.1 | score 28.667 | tier proposé 5"
+    },
+    "zombie_extreme:hazmat_suit_boots": {
+      "tier": 0,
+      "nom": "Hazmat Suit Boots",
+      "protection": "pieds | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "zombie_extreme:civilian_suit_helmet": {
+      "tier": 0,
+      "nom": "Balaclava",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "zombie_extreme:hazmat_suit_leggings": {
+      "tier": 0,
+      "nom": "Hazmat Suit Leggings",
+      "protection": "jambes | armure 5 | robustesse 0 | recul 0 | score 8.333 | tier proposé 3"
+    },
+    "zombie_extreme:combat_armor_helmet": {
+      "tier": 0,
+      "nom": "Combat Helmet",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
+    },
+    "zombie_extreme:exo_suit_leggings": {
+      "tier": 0,
+      "nom": "Exo Leggings",
+      "protection": "jambes | armure 9 | robustesse 1 | recul 0.1 | score 17.0 | tier proposé 5"
+    },
+    "zombie_extreme:hazmat_suit_helmet": {
+      "tier": 0,
+      "nom": "Hazmat Suit Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "zombie_extreme:combat_armor_boots": {
+      "tier": 0,
+      "nom": "Combat Boots",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
+    },
+    "zombie_extreme:hazmat_suit_chestplate": {
+      "tier": 0,
+      "nom": "Hazmat Suit Body",
+      "protection": "torse | armure 6 | robustesse 0 | recul 0 | score 7.5 | tier proposé 2"
+    },
+    "superbwarfare:ge_helmet_m_35": {
+      "tier": 0,
+      "nom": "German M35 Helmet",
+      "protection": "tête | armure 2 | robustesse 1 | recul 0 | score 7.667 | tier proposé 2"
     },
     "superbwarfare:ru_chest_6b43": {
       "tier": 0,
       "nom": "Russian 6b43 Chest",
       "protection": "torse | armure 8 | robustesse 4 | recul 0.05 | score 14.5 | tier proposé 5"
     },
-    "superbwarfare:ru_helmet_6b47": {
+    "superbwarfare:us_helmet_pasgt": {
       "tier": 0,
-      "nom": "Russian 6b47 Helmet",
+      "nom": "US PASGT Helmet",
       "protection": "tête | armure 3 | robustesse 4 | recul 0.05 | score 14.5 | tier proposé 5"
     },
     "superbwarfare:us_chest_iotv": {
@@ -733,259 +763,124 @@
       "nom": "US IOTV Chest",
       "protection": "torse | armure 8 | robustesse 4 | recul 0.05 | score 14.5 | tier proposé 5"
     },
-    "superbwarfare:ge_helmet_m_35": {
+    "superbwarfare:ru_helmet_6b47": {
       "tier": 0,
-      "nom": "German M35 Helmet",
-      "protection": "tête | armure 2 | robustesse 1 | recul 0 | score 7.667 | tier proposé 2"
-    },
-    "marbledsarsenal:olive_helmet_cm6m_gas_mask": {
-      "tier": 0,
-      "nom": "Olive Helmet CM-6M Gas Mask",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:mangrove_ghillie_helmet": {
-      "tier": 0,
-      "nom": "Mangrove Ghillie Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:black_plate_carrier_heavy": {
-      "tier": 0,
-      "nom": "Heavy Black Plate Carrier",
-      "protection": "torse | armure 8 | robustesse 1.5 | recul 0.1 | score 12.5 | tier proposé 4"
-    },
-    "marbledsarsenal:dark_oak_ghillie_helmet": {
-      "tier": 0,
-      "nom": "Dark Oak Ghillie Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:olive_juggernaut_armor_leggings": {
-      "tier": 0,
-      "nom": "Olive Juggernaut Armor Leggings",
-      "protection": "jambes | armure 7 | robustesse 3 | recul 0.2 | score 16.667 | tier proposé 5"
-    },
-    "marbledsarsenal:black_juggernaut_armor_chestplate": {
-      "tier": 0,
-      "nom": "Black Juggernaut Armor Chestplate",
-      "protection": "torse | armure 9 | robustesse 3 | recul 0.2 | score 16.25 | tier proposé 5"
-    },
-    "marbledsarsenal:olive_juggernaut_armor_helmet": {
-      "tier": 0,
-      "nom": "Olive Juggernaut Armor Helmet",
-      "protection": "tête | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
-    },
-    "marbledsarsenal:desert_military_armor_helmet": {
-      "tier": 2,
-      "nom": "Desert Military Armor Helmet",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:cm8m_gas_mask": {
-      "tier": 0,
-      "nom": "CM-8M Gas Mask",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:oak_ghillie_boots": {
-      "tier": 0,
-      "nom": "Oak Ghillie Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:birch_ghillie_chestplate": {
-      "tier": 0,
-      "nom": "Birch Ghillie Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:desert_military_armor_leggings": {
-      "tier": 2,
-      "nom": "Desert Military Armor Leggings",
-      "protection": "jambes | armure 4 | robustesse 1 | recul 0 | score 7.667 | tier proposé 2"
-    },
-    "marbledsarsenal:jungle_ghillie_chestplate": {
-      "tier": 0,
-      "nom": "Jungle Ghillie Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:olive_juggernaut_armor_chestplate": {
-      "tier": 0,
-      "nom": "Olive Juggernaut Armor Chestplate",
-      "protection": "torse | armure 9 | robustesse 3 | recul 0.2 | score 16.25 | tier proposé 5"
-    },
-    "marbledsarsenal:riot_armor_boots": {
-      "tier": 0,
-      "nom": "Riot Armor Boots",
-      "protection": "pieds | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
-    },
-    "marbledsarsenal:azalea_ghillie_chestplate": {
-      "tier": 0,
-      "nom": "Azalea Ghillie Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:black_gp5_gas_mask": {
-      "tier": 0,
-      "nom": "Black GP-5 Gas Mask",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:winter_military_armor_helmet": {
-      "tier": 2,
-      "nom": "Winter Military Armor Helmet",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:mangrove_ghillie_leggings": {
-      "tier": 0,
-      "nom": "Mangrove Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:swat_armor_helmet": {
-      "tier": 0,
-      "nom": "SWAT Armor Helmet",
-      "protection": "tête | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
-    },
-    "marbledsarsenal:swat_armor_leggings": {
-      "tier": 0,
-      "nom": "SWAT Armor Leggings",
-      "protection": "jambes | armure 5 | robustesse 2 | recul 0.1 | score 11.333 | tier proposé 3"
-    },
-    "marbledsarsenal:un_combat_helmet": {
-      "tier": 0,
-      "nom": "UN Combat Helmet",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:olive_plate_carrier_light": {
-      "tier": 0,
-      "nom": "Light Olive Plate Carrier",
-      "protection": "torse | armure 6 | robustesse 0.5 | recul 0 | score 8 | tier proposé 3"
-    },
-    "marbledsarsenal:riot_armor_leggings": {
-      "tier": 0,
-      "nom": "Riot Armor Leggings",
-      "protection": "jambes | armure 5 | robustesse 2 | recul 0.1 | score 11.333 | tier proposé 3"
-    },
-    "marbledsarsenal:winter_military_armor_chestplate": {
-      "tier": 2,
-      "nom": "Winter Military Armor Chestplate",
-      "protection": "torse | armure 6 | robustesse 1 | recul 0 | score 8.5 | tier proposé 3"
-    },
-    "marbledsarsenal:dark_oak_ghillie_boots": {
-      "tier": 0,
-      "nom": "Dark Oak Ghillie Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:riot_armor_chestplate": {
-      "tier": 0,
-      "nom": "Riot Armor Chestplate",
-      "protection": "torse | armure 7 | robustesse 2 | recul 0.1 | score 11.75 | tier proposé 4"
-    },
-    "marbledsarsenal:white_gp5_gas_mask": {
-      "tier": 0,
-      "nom": "White GP-5 Gas Mask",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:spruce_ghillie_leggings": {
-      "tier": 0,
-      "nom": "Spruce Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:un_helmet_cm7m_gas_mask": {
-      "tier": 0,
-      "nom": "UN Helmet CM-7M Gas Mask",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:red_military_beret": {
-      "tier": 0,
-      "nom": "Red Military Beret",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:oak_ghillie_helmet": {
-      "tier": 0,
-      "nom": "Oak Ghillie Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+      "nom": "Russian 6b47 Helmet",
+      "protection": "tête | armure 3 | robustesse 4 | recul 0.05 | score 14.5 | tier proposé 5"
     },
     "marbledsarsenal:cm7m_gas_mask": {
       "tier": 0,
       "nom": "CM-7M Gas Mask",
       "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:acacia_ghillie_chestplate": {
+    "marbledsarsenal:riot_armor_boots": {
       "tier": 0,
-      "nom": "Acacia Ghillie Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+      "nom": "Riot Armor Boots",
+      "protection": "pieds | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
     },
-    "marbledsarsenal:helmet_cm7m_gas_mask": {
+    "marbledsarsenal:swat_armor_leggings": {
       "tier": 0,
-      "nom": "Helmet CM-7M Gas Mask",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+      "nom": "SWAT Armor Leggings",
+      "protection": "jambes | armure 5 | robustesse 2 | recul 0.1 | score 11.333 | tier proposé 3"
     },
-    "marbledsarsenal:cherry_ghillie_chestplate": {
+    "marbledsarsenal:olive_plate_carrier_light": {
       "tier": 0,
-      "nom": "Cherry Ghillie Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+      "nom": "Light Olive Plate Carrier",
+      "protection": "torse | armure 6 | robustesse 0.5 | recul 0 | score 8 | tier proposé 3"
     },
-    "marbledsarsenal:un_military_beret": {
+    "marbledsarsenal:oak_ghillie_helmet": {
       "tier": 0,
-      "nom": "UN Military Beret",
+      "nom": "Oak Ghillie Helmet",
       "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:jungle_ghillie_boots": {
+    "marbledsarsenal:black_military_beret": {
       "tier": 0,
-      "nom": "Jungle Ghillie Boots",
+      "nom": "Black Military Beret",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:cherry_ghillie_boots": {
+      "tier": 0,
+      "nom": "Cherry Ghillie Boots",
       "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:olive_plate_carrier_heavy": {
+    "marbledsarsenal:azalea_ghillie_chestplate": {
       "tier": 0,
-      "nom": "Heavy Olive Plate Carrier",
-      "protection": "torse | armure 8 | robustesse 1.5 | recul 0.1 | score 12.5 | tier proposé 4"
+      "nom": "Azalea Ghillie Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
     },
-    "marbledsarsenal:olive_helmet_cm7m_gas_mask": {
+    "marbledsarsenal:helmet_cm6m_gas_mask": {
       "tier": 0,
-      "nom": "Olive Helmet CM-7M Gas Mask",
+      "nom": "Helmet CM-6M Gas Mask",
       "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
-    "marbledsarsenal:black_juggernaut_armor_boots": {
+    "marbledsarsenal:olive_helmet_cm6m_gas_mask": {
       "tier": 0,
-      "nom": "Black Juggernaut Armor Boots",
-      "protection": "pieds | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
+      "nom": "Olive Helmet CM-6M Gas Mask",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
-    "marbledsarsenal:winter_military_armor_boots": {
+    "marbledsarsenal:oak_ghillie_boots": {
+      "tier": 0,
+      "nom": "Oak Ghillie Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:desert_military_armor_chestplate": {
       "tier": 2,
-      "nom": "Winter Military Armor Boots",
-      "protection": "pieds | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+      "nom": "Desert Military Armor Chestplate",
+      "protection": "torse | armure 6 | robustesse 1 | recul 0 | score 8.5 | tier proposé 3"
     },
-    "marbledsarsenal:acacia_ghillie_boots": {
+    "marbledsarsenal:olive_juggernaut_armor_leggings": {
       "tier": 0,
-      "nom": "Acacia Ghillie Boots",
+      "nom": "Olive Juggernaut Armor Leggings",
+      "protection": "jambes | armure 7 | robustesse 3 | recul 0.2 | score 16.667 | tier proposé 5"
+    },
+    "marbledsarsenal:swat_armor_chestplate": {
+      "tier": 0,
+      "nom": "SWAT Armor Chestplate",
+      "protection": "torse | armure 7 | robustesse 2 | recul 0.1 | score 11.75 | tier proposé 4"
+    },
+    "marbledsarsenal:spruce_ghillie_boots": {
+      "tier": 0,
+      "nom": "Spruce Ghillie Boots",
       "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:hazmat_armor_helmet": {
+    "marbledsarsenal:jungle_ghillie_chestplate": {
       "tier": 0,
-      "nom": "Hazmat Armor Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+      "nom": "Jungle Ghillie Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
     },
-    "marbledsarsenal:cherry_ghillie_helmet": {
+    "marbledsarsenal:riot_armor_helmet": {
       "tier": 0,
-      "nom": "Cherry Ghillie Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+      "nom": "Riot Armor Helmet",
+      "protection": "tête | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
+    },
+    "marbledsarsenal:azalea_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Azalea Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:combat_helmet": {
+      "tier": 0,
+      "nom": "Combat Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:acacia_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Acacia Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
     "marbledsarsenal:acacia_ghillie_helmet": {
       "tier": 0,
       "nom": "Acacia Ghillie Helmet",
       "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:black_juggernaut_armor_leggings": {
-      "tier": 0,
-      "nom": "Black Juggernaut Armor Leggings",
-      "protection": "jambes | armure 7 | robustesse 3 | recul 0.2 | score 16.667 | tier proposé 5"
+    "marbledsarsenal:winter_military_armor_leggings": {
+      "tier": 2,
+      "nom": "Winter Military Armor Leggings",
+      "protection": "jambes | armure 4 | robustesse 1 | recul 0 | score 7.667 | tier proposé 2"
     },
-    "marbledsarsenal:olive_combat_helmet": {
+    "marbledsarsenal:acacia_ghillie_boots": {
       "tier": 0,
-      "nom": "Olive Combat Helmet",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:hazmat_armor_leggings": {
-      "tier": 0,
-      "nom": "Hazmat Armor Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:hazmat_armor_boots": {
-      "tier": 0,
-      "nom": "Hazmat Armor Boots",
+      "nom": "Acacia Ghillie Boots",
       "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
     "marbledsarsenal:azalea_ghillie_helmet": {
@@ -993,20 +888,40 @@
       "nom": "Azalea Ghillie Helmet",
       "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:hazmat_armor_chestplate": {
+    "marbledsarsenal:winter_military_armor_boots": {
+      "tier": 2,
+      "nom": "Winter Military Armor Boots",
+      "protection": "pieds | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:birch_ghillie_helmet": {
       "tier": 0,
-      "nom": "Hazmat Armor Chestplate",
+      "nom": "Birch Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:olive_juggernaut_armor_boots": {
+      "tier": 0,
+      "nom": "Olive Juggernaut Armor Boots",
+      "protection": "pieds | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
+    },
+    "marbledsarsenal:riot_armor_chestplate": {
+      "tier": 0,
+      "nom": "Riot Armor Chestplate",
+      "protection": "torse | armure 7 | robustesse 2 | recul 0.1 | score 11.75 | tier proposé 4"
+    },
+    "marbledsarsenal:hazmat_armor_helmet": {
+      "tier": 0,
+      "nom": "Hazmat Armor Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:black_juggernaut_armor_boots": {
+      "tier": 0,
+      "nom": "Black Juggernaut Armor Boots",
+      "protection": "pieds | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
+    },
+    "marbledsarsenal:cherry_ghillie_chestplate": {
+      "tier": 0,
+      "nom": "Cherry Ghillie Chestplate",
       "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:jungle_ghillie_leggings": {
-      "tier": 0,
-      "nom": "Jungle Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:cherry_ghillie_boots": {
-      "tier": 0,
-      "nom": "Cherry Ghillie Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
     "marbledsarsenal:oak_ghillie_leggings": {
       "tier": 0,
@@ -1018,9 +933,79 @@
       "nom": "Dark Oak Ghillie Leggings",
       "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:spruce_ghillie_boots": {
+    "marbledsarsenal:winter_military_armor_helmet": {
+      "tier": 2,
+      "nom": "Winter Military Armor Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:oak_ghillie_chestplate": {
       "tier": 0,
-      "nom": "Spruce Ghillie Boots",
+      "nom": "Oak Ghillie Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+    },
+    "marbledsarsenal:cherry_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Cherry Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:jungle_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Jungle Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:white_gp5_gas_mask": {
+      "tier": 0,
+      "nom": "White GP-5 Gas Mask",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:dark_oak_ghillie_helmet": {
+      "tier": 0,
+      "nom": "Dark Oak Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:riot_armor_leggings": {
+      "tier": 0,
+      "nom": "Riot Armor Leggings",
+      "protection": "jambes | armure 5 | robustesse 2 | recul 0.1 | score 11.333 | tier proposé 3"
+    },
+    "marbledsarsenal:mangrove_ghillie_boots": {
+      "tier": 0,
+      "nom": "Mangrove Ghillie Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:hazmat_armor_leggings": {
+      "tier": 0,
+      "nom": "Hazmat Armor Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:olive_juggernaut_armor_helmet": {
+      "tier": 0,
+      "nom": "Olive Juggernaut Armor Helmet",
+      "protection": "tête | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
+    },
+    "marbledsarsenal:red_military_beret": {
+      "tier": 0,
+      "nom": "Red Military Beret",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:spruce_ghillie_helmet": {
+      "tier": 0,
+      "nom": "Spruce Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:desert_military_armor_helmet": {
+      "tier": 2,
+      "nom": "Desert Military Armor Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:winter_military_armor_chestplate": {
+      "tier": 2,
+      "nom": "Winter Military Armor Chestplate",
+      "protection": "torse | armure 6 | robustesse 1 | recul 0 | score 8.5 | tier proposé 3"
+    },
+    "marbledsarsenal:dark_oak_ghillie_boots": {
+      "tier": 0,
+      "nom": "Dark Oak Ghillie Boots",
       "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
     "marbledsarsenal:birch_ghillie_boots": {
@@ -1028,19 +1013,54 @@
       "nom": "Birch Ghillie Boots",
       "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:birch_ghillie_helmet": {
+    "marbledsarsenal:birch_ghillie_chestplate": {
       "tier": 0,
-      "nom": "Birch Ghillie Helmet",
+      "nom": "Birch Ghillie Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+    },
+    "marbledsarsenal:olive_plate_carrier_heavy": {
+      "tier": 0,
+      "nom": "Heavy Olive Plate Carrier",
+      "protection": "torse | armure 8 | robustesse 1.5 | recul 0.1 | score 12.5 | tier proposé 4"
+    },
+    "marbledsarsenal:un_military_beret": {
+      "tier": 0,
+      "nom": "UN Military Beret",
       "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:azalea_ghillie_leggings": {
-      "tier": 0,
-      "nom": "Azalea Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    "marbledsarsenal:desert_military_armor_boots": {
+      "tier": 2,
+      "nom": "Desert Military Armor Boots",
+      "protection": "pieds | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
-    "marbledsarsenal:helmet_cm8m_gas_mask": {
+    "marbledsarsenal:black_gp5_gas_mask": {
       "tier": 0,
-      "nom": "Helmet CM-8M Gas Mask",
+      "nom": "Black GP-5 Gas Mask",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:un_combat_helmet": {
+      "tier": 0,
+      "nom": "UN Combat Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:jungle_ghillie_boots": {
+      "tier": 0,
+      "nom": "Jungle Ghillie Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:cherry_ghillie_helmet": {
+      "tier": 0,
+      "nom": "Cherry Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:olive_juggernaut_armor_chestplate": {
+      "tier": 0,
+      "nom": "Olive Juggernaut Armor Chestplate",
+      "protection": "torse | armure 9 | robustesse 3 | recul 0.2 | score 16.25 | tier proposé 5"
+    },
+    "marbledsarsenal:un_helmet_cm8m_gas_mask": {
+      "tier": 0,
+      "nom": "UN Helmet CM-8M Gas Mask",
       "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
     "marbledsarsenal:mangrove_ghillie_chestplate": {
@@ -1048,59 +1068,29 @@
       "nom": "Mangrove Ghillie Chestplate",
       "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
     },
-    "marbledsarsenal:black_juggernaut_armor_helmet": {
+    "marbledsarsenal:mangrove_ghillie_leggings": {
       "tier": 0,
-      "nom": "Black Juggernaut Armor Helmet",
-      "protection": "tête | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
-    },
-    "marbledsarsenal:cherry_ghillie_leggings": {
-      "tier": 0,
-      "nom": "Cherry Ghillie Leggings",
+      "nom": "Mangrove Ghillie Leggings",
       "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:mangrove_ghillie_boots": {
+    "marbledsarsenal:birch_ghillie_leggings": {
       "tier": 0,
-      "nom": "Mangrove Ghillie Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+      "nom": "Birch Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:oak_ghillie_chestplate": {
+    "marbledsarsenal:hazmat_armor_chestplate": {
       "tier": 0,
-      "nom": "Oak Ghillie Chestplate",
+      "nom": "Hazmat Armor Chestplate",
       "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
     },
-    "marbledsarsenal:dark_oak_ghillie_chestplate": {
+    "marbledsarsenal:olive_combat_helmet": {
       "tier": 0,
-      "nom": "Dark Oak Ghillie Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:un_helmet_cm8m_gas_mask": {
-      "tier": 0,
-      "nom": "UN Helmet CM-8M Gas Mask",
+      "nom": "Olive Combat Helmet",
       "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
-    "marbledsarsenal:swat_armor_boots": {
+    "marbledsarsenal:olive_helmet_cm7m_gas_mask": {
       "tier": 0,
-      "nom": "SWAT Armor Boots",
-      "protection": "pieds | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
-    },
-    "marbledsarsenal:black_military_beret": {
-      "tier": 0,
-      "nom": "Black Military Beret",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:un_helmet_cm6m_gas_mask": {
-      "tier": 0,
-      "nom": "UN Helmet CM-6M Gas Mask",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:spruce_ghillie_helmet": {
-      "tier": 0,
-      "nom": "Spruce Ghillie Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:helmet_cm6m_gas_mask": {
-      "tier": 0,
-      "nom": "Helmet CM-6M Gas Mask",
+      "nom": "Olive Helmet CM-7M Gas Mask",
       "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
     "marbledsarsenal:black_plate_carrier_light": {
@@ -1108,59 +1098,54 @@
       "nom": "Light Black Plate Carrier",
       "protection": "torse | armure 6 | robustesse 0.5 | recul 0 | score 8 | tier proposé 3"
     },
-    "marbledsarsenal:cm6m_gas_mask": {
+    "marbledsarsenal:helmet_cm8m_gas_mask": {
       "tier": 0,
-      "nom": "CM-6M Gas Mask",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:olive_helmet_cm8m_gas_mask": {
-      "tier": 0,
-      "nom": "Olive Helmet CM-8M Gas Mask",
+      "nom": "Helmet CM-8M Gas Mask",
       "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
-    "marbledsarsenal:winter_military_armor_leggings": {
+    "marbledsarsenal:cm8m_gas_mask": {
+      "tier": 0,
+      "nom": "CM-8M Gas Mask",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:black_juggernaut_armor_helmet": {
+      "tier": 0,
+      "nom": "Black Juggernaut Armor Helmet",
+      "protection": "tête | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
+    },
+    "marbledsarsenal:un_helmet_cm7m_gas_mask": {
+      "tier": 0,
+      "nom": "UN Helmet CM-7M Gas Mask",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:desert_military_armor_leggings": {
       "tier": 2,
-      "nom": "Winter Military Armor Leggings",
+      "nom": "Desert Military Armor Leggings",
       "protection": "jambes | armure 4 | robustesse 1 | recul 0 | score 7.667 | tier proposé 2"
     },
-    "marbledsarsenal:birch_ghillie_leggings": {
+    "marbledsarsenal:dark_oak_ghillie_chestplate": {
       "tier": 0,
-      "nom": "Birch Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:desert_military_armor_boots": {
-      "tier": 2,
-      "nom": "Desert Military Armor Boots",
-      "protection": "pieds | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:spruce_ghillie_chestplate": {
-      "tier": 0,
-      "nom": "Spruce Ghillie Chestplate",
+      "nom": "Dark Oak Ghillie Chestplate",
       "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
     },
-    "marbledsarsenal:acacia_ghillie_leggings": {
+    "marbledsarsenal:jungle_ghillie_helmet": {
       "tier": 0,
-      "nom": "Acacia Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+      "nom": "Jungle Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:swat_armor_chestplate": {
+    "marbledsarsenal:black_juggernaut_armor_chestplate": {
       "tier": 0,
-      "nom": "SWAT Armor Chestplate",
-      "protection": "torse | armure 7 | robustesse 2 | recul 0.1 | score 11.75 | tier proposé 4"
+      "nom": "Black Juggernaut Armor Chestplate",
+      "protection": "torse | armure 9 | robustesse 3 | recul 0.2 | score 16.25 | tier proposé 5"
     },
-    "marbledsarsenal:olive_juggernaut_armor_boots": {
+    "marbledsarsenal:mangrove_ghillie_helmet": {
       "tier": 0,
-      "nom": "Olive Juggernaut Armor Boots",
-      "protection": "pieds | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
+      "nom": "Mangrove Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:desert_military_armor_chestplate": {
-      "tier": 2,
-      "nom": "Desert Military Armor Chestplate",
-      "protection": "torse | armure 6 | robustesse 1 | recul 0 | score 8.5 | tier proposé 3"
-    },
-    "marbledsarsenal:combat_helmet": {
+    "marbledsarsenal:helmet_cm7m_gas_mask": {
       "tier": 0,
-      "nom": "Combat Helmet",
+      "nom": "Helmet CM-7M Gas Mask",
       "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
     "marbledsarsenal:azalea_ghillie_boots": {
@@ -1168,15 +1153,60 @@
       "nom": "Azalea Ghillie Boots",
       "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:riot_armor_helmet": {
+    "marbledsarsenal:cm6m_gas_mask": {
       "tier": 0,
-      "nom": "Riot Armor Helmet",
+      "nom": "CM-6M Gas Mask",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:black_juggernaut_armor_leggings": {
+      "tier": 0,
+      "nom": "Black Juggernaut Armor Leggings",
+      "protection": "jambes | armure 7 | robustesse 3 | recul 0.2 | score 16.667 | tier proposé 5"
+    },
+    "marbledsarsenal:spruce_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Spruce Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:spruce_ghillie_chestplate": {
+      "tier": 0,
+      "nom": "Spruce Ghillie Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+    },
+    "marbledsarsenal:acacia_ghillie_chestplate": {
+      "tier": 0,
+      "nom": "Acacia Ghillie Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+    },
+    "marbledsarsenal:swat_armor_helmet": {
+      "tier": 0,
+      "nom": "SWAT Armor Helmet",
       "protection": "tête | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
     },
-    "marbledsarsenal:jungle_ghillie_helmet": {
+    "marbledsarsenal:un_helmet_cm6m_gas_mask": {
       "tier": 0,
-      "nom": "Jungle Ghillie Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+      "nom": "UN Helmet CM-6M Gas Mask",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:black_plate_carrier_heavy": {
+      "tier": 0,
+      "nom": "Heavy Black Plate Carrier",
+      "protection": "torse | armure 8 | robustesse 1.5 | recul 0.1 | score 12.5 | tier proposé 4"
+    },
+    "marbledsarsenal:swat_armor_boots": {
+      "tier": 0,
+      "nom": "SWAT Armor Boots",
+      "protection": "pieds | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
+    },
+    "marbledsarsenal:olive_helmet_cm8m_gas_mask": {
+      "tier": 0,
+      "nom": "Olive Helmet CM-8M Gas Mask",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:hazmat_armor_boots": {
+      "tier": 0,
+      "nom": "Hazmat Armor Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     }
   }
 }
