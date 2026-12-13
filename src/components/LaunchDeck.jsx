@@ -7,7 +7,8 @@ export default function LaunchDeck({
   isLaunching, 
   syncProgress, 
   gameRunning, 
-  onOpenFolder 
+  onOpenFolder,
+  onOpenCrashReport
 }) {
   return (
     <div className="panel-metal-glow rounded-lg p-5 relative overflow-hidden">
@@ -35,6 +36,15 @@ export default function LaunchDeck({
                 <span className="text-gray-300 font-bold">{syncProgress.progress}%</span>
               )}
             </div>
+
+            {syncProgress.stage === 'ERROR' && syncProgress.crashReport && onOpenCrashReport && (
+              <button
+                onClick={onOpenCrashReport}
+                className="mt-2 text-[11px] font-mono-tech text-red-300 hover:text-red-200 underline"
+              >
+                Ouvrir le rapport de crash
+              </button>
+            )}
 
             {syncProgress.stage !== 'ERROR' && (
               <div className="w-full h-2.5 bg-gray-900 rounded-full overflow-hidden border border-gray-800 p-0.5">

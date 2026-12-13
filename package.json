@@ -1,6 +1,6 @@
 {
   "name": "le-havre-launcher",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Launcher officiel pour le serveur Minecraft Post-Apocalyptique Le Havre",
   "author": "Le Havre",
   "main": "electron/main.js",
@@ -23,6 +23,7 @@
       "package.json"
     ],
     "win": {
+      "icon": "build/icon.png",
       "target": [
         "nsis",
         "portable"
@@ -36,6 +37,9 @@
     }
   },
   "dependencies": {
+    "@fontsource/black-ops-one": "^5.3.1",
+    "@fontsource/exo-2": "^5.3.1",
+    "@fontsource/vt323": "^5.3.1",
     "lucide-react": "^1.16.0",
     "minecraft-launcher-core": "^3.18.2",
     "msmc": "^5.0.5",

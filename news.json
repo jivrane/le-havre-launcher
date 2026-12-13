@@ -1,0 +1,23 @@
+{
+  "_aide": "Transmissions affichées dans le launcher. Badges : URGENT (rouge), DIRECTIVE (orange), SYSTÈME (vert), autre (bleu). Publier avec scripts/sync-and-push.ps1.",
+  "news": [
+    {
+      "badge": "URGENT",
+      "title": "Transmission #104 : Cargaison TACZ reçue",
+      "date": "24 NOV 2026",
+      "content": "De nouveaux fusils et accessoires tactiques ont été découverts dans les décombres du secteur portuaire. Pensez à calibrer vos optiques."
+    },
+    {
+      "badge": "DIRECTIVE",
+      "title": "Protocole d'évacuation des zones contaminées",
+      "date": "21 NOV 2026",
+      "content": "Des pics de radiations ont été détectés en périphérie. Munissez-vous impérativement de filtres et de kits médicaux avant toute expédition."
+    },
+    {
+      "badge": "SYSTÈME",
+      "title": "Mise à niveau du SAS de synchronisation",
+      "date": "18 NOV 2026",
+      "content": "Le launcher vérifie désormais vos configurations et textures d'armes sans aucun temps mort. Bon déploiement à tous les survivants."
+    }
+  ]
+}

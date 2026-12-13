@@ -19,6 +19,7 @@ export default function App() {
   const [syncProgress, setSyncProgress] = useState(null);
   const [gameRunning, setGameRunning] = useState(false);
   const [activeTab, setActiveTab] = useState('console'); // 'console' | 'survival-guide'
+  const [news, setNews] = useState(null); // null = transmissions intégrées
 
   // Charger profil et paramètres au démarrage
   useEffect(() => {
@@ -32,6 +33,11 @@ export default function App() {
 
         // Ping initial du serveur
         refreshServer(loadedSettings);
+
+        // Transmissions publiées en ligne (repli : liste intégrée)
+        window.electronAPI.getNews().then((items) => {
+          if (Array.isArray(items) && items.length > 0) setNews(items);
+        }).catch(() => {});
 
         // Écoute de la progression de synchronisation
         window.electronAPI.onSyncProgress((data) => {
@@ -125,7 +131,7 @@ export default function App() {
     setSyncProgress({ stage: 'INIT', progress: 5, message: 'Initialisation du protocole de déploiement...' });
 
     if (window.electronAPI) {
-      await window.electronAPI.launchGame({ ram: settings?.ram || 6, user });
+      await window.electronAPI.launchGame({ ram: settings?.ram || 6 });
     } else {
       // Simulation browser
       setTimeout(() => setSyncProgress({ stage: 'SYNC', progress: 50, message: 'Synchronisation TACZ...' }), 1000);
@@ -206,7 +212,7 @@ export default function App() {
                 onRefresh={() => refreshServer()} 
               />
               <div className="flex-1 overflow-hidden">
-                <NewsTransmissions />
+                <NewsTransmissions news={news} />
               </div>
             </div>
 
@@ -231,6 +237,7 @@ export default function App() {
                 syncProgress={syncProgress}
                 gameRunning={gameRunning}
                 onOpenFolder={handleOpenFolder}
+                onOpenCrashReport={() => window.electronAPI?.openCrashReport()}
               />
             </div>
           </div>

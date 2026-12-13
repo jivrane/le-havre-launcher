@@ -20,7 +20,7 @@ if ($LASTEXITCODE -ne 0) { throw "generate-manifest.js a echoue (code $LASTEXITC
 
 # 2. Vérifier les changements Git
 Write-Host "`n[2/3] Préparation des fichiers Git..." -ForegroundColor Cyan
-& "C:\Users\elijo\AppData\Local\Programs\Git\cmd\git.exe" add manifest.json modpack scripts package.json package-lock.json
+& "C:\Users\elijo\AppData\Local\Programs\Git\cmd\git.exe" add manifest.json news.json modpack scripts package.json package-lock.json
 $status = & "C:\Users\elijo\AppData\Local\Programs\Git\cmd\git.exe" status --porcelain
 
 if ($status) {

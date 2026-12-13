@@ -1,8 +1,16 @@
 import React from 'react';
 import { Newspaper, BellRing, Crosshair, Sparkles } from 'lucide-react';
 
-export default function NewsTransmissions() {
-  const news = [
+// Couleur du badge selon son libellé (news.json ne transporte que le texte)
+const BADGE_COLORS = {
+  URGENT: 'bg-red-950 text-red-400 border-red-800',
+  DIRECTIVE: 'bg-amber-950 text-amber-400 border-amber-800',
+  'SYSTÈME': 'bg-emerald-950 text-emerald-400 border-emerald-800'
+};
+const DEFAULT_BADGE_COLOR = 'bg-sky-950 text-sky-400 border-sky-800';
+
+export default function NewsTransmissions({ news: remoteNews }) {
+  const builtInNews = [
     {
       id: 1,
       badge: 'URGENT',
@@ -29,6 +37,11 @@ export default function NewsTransmissions() {
     }
   ];
 
+  const news = (remoteNews && remoteNews.length > 0 ? remoteNews : builtInNews).map((item) => ({
+    ...item,
+    badgeColor: item.badgeColor || BADGE_COLORS[(item.badge || '').toUpperCase()] || DEFAULT_BADGE_COLOR
+  }));
+
   return (
     <div className="panel-metal rounded-lg p-4 flex flex-col h-full">
       <div className="flex items-center justify-between mb-3 pb-2 border-b border-gray-800/80">
@@ -38,7 +51,7 @@ export default function NewsTransmissions() {
         </span>
         <span className="text-[10px] font-mono-tech text-gray-500 flex items-center">
           <BellRing className="w-3 h-3 text-amber-400 mr-1" />
-          3 FLUX
+          {news.length} FLUX
         </span>
       </div>
 

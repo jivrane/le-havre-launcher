@@ -1,10 +1,8 @@
-// Fix TLS interception (NextDNS, proxies d'entreprise, etc.) pour que MCLC puisse contacter Mojang
-process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
-
-import { app, BrowserWindow, ipcMain, shell } from 'electron';
+import { app, BrowserWindow, ipcMain, shell, safeStorage } from 'electron';
 import path from 'path';
 import fs from 'fs';
 import { fileURLToPath } from 'url';
+import { createRequire } from 'module';
 import net from 'net';
 import { Auth } from 'msmc';
 import { synchronizeGameFiles } from './syncManager.js';
@@ -13,8 +11,17 @@ import { launchMinecraft } from './gameLauncher.js';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
+// Interception TLS (NextDNS, antivirus, proxy d'entreprise) : on ajoute les certificats
+// racine du magasin Windows au lieu de désactiver la vérification HTTPS.
+try {
+  createRequire(import.meta.url)('win-ca').inject('+');
+} catch (e) {
+  console.warn('win-ca indisponible, certificats Node par défaut utilisés:', e.message);
+}
+
 let mainWindow = null;
-const isDev = process.env.NODE_ENV === 'development' || !app.isPackaged;
+let launchInProgress = false;
+let lastCrashReport = null;
 
 // Chemins des données de l'application
 const userDataDir = app.getPath('userData');
@@ -39,20 +46,107 @@ const defaultSettings = {
 function loadSettings() {
   try {
     if (fs.existsSync(settingsFile)) {
-      return { ...defaultSettings, ...JSON.parse(fs.readFileSync(settingsFile, 'utf-8')) };
+      const s = { ...defaultSettings, ...JSON.parse(fs.readFileSync(settingsFile, 'utf-8')) };
+      // La 1.0.0 enregistrait l'ancien dépôt (LeHavreMC/launcher-manifest, supprimé : 404) : sans cette
+      // migration, le launcher ne trouve plus de manifeste et ne met plus jamais les mods à jour.
+      if (!s.gitManifestUrl || s.gitManifestUrl.includes('LeHavreMC/launcher-manifest')) {
+        s.gitManifestUrl = defaultSettings.gitManifestUrl;
+        try { fs.writeFileSync(settingsFile, JSON.stringify(s, null, 2), 'utf-8'); } catch {}
+      }
+      return s;
     }
   } catch (e) {
     console.error('Erreur chargement settings:', e);
   }
-  return defaultSettings;
+  return { ...defaultSettings };
+}
+
+// Le renderer ne peut enregistrer que des champs connus, avec le bon type.
+function sanitizeSettings(input) {
+  const s = { ...loadSettings() };
+  if (!input || typeof input !== 'object') return s;
+  const str = (v) => (typeof v === 'string' ? v.trim() : undefined);
+
+  const ram = Number(input.ram);
+  if (Number.isFinite(ram) && ram >= 2 && ram <= 64) s.ram = Math.round(ram);
+  if (str(input.gameDir)) s.gameDir = str(input.gameDir);
+  if (typeof input.javaPath === 'string') s.javaPath = input.javaPath.trim();
+  if (typeof input.jvmArgs === 'string') s.jvmArgs = input.jvmArgs.trim();
+  if (typeof input.autoConnect === 'boolean') s.autoConnect = input.autoConnect;
+  if (typeof input.serverIp === 'string') s.serverIp = input.serverIp.trim();
+  const port = Number(input.serverPort);
+  if (Number.isInteger(port) && port > 0 && port < 65536) s.serverPort = port;
+  if (typeof input.gitManifestUrl === 'string' && /^https?:\/\//.test(input.gitManifestUrl.trim())) {
+    s.gitManifestUrl = input.gitManifestUrl.trim();
+  }
+  return s;
 }
 
 function saveSettings(settings) {
   try {
-    fs.writeFileSync(settingsFile, JSON.stringify(settings, null, 2), 'utf-8');
+    fs.writeFileSync(settingsFile, JSON.stringify(sanitizeSettings(settings), null, 2), 'utf-8');
     return true;
   } catch (e) {
     console.error('Erreur sauvegarde settings:', e);
+    return false;
+  }
+}
+
+// --- Profil Microsoft : les jetons sont chiffrés par Windows (DPAPI via safeStorage) ---
+
+function writeProfile(profile) {
+  const { mclcAuth, refreshToken, ...pub } = profile;
+  const secrets = JSON.stringify({ mclcAuth, refreshToken });
+  const stored = safeStorage.isEncryptionAvailable()
+    ? { ...pub, enc: true, secrets: safeStorage.encryptString(secrets).toString('base64') }
+    : { ...pub, enc: false, secrets };
+  fs.writeFileSync(userFile, JSON.stringify(stored, null, 2), 'utf-8');
+}
+
+// Renvoie le profil complet (avec jetons) ou null. Migre les anciens profils en clair.
+function readProfile() {
+  try {
+    if (!fs.existsSync(userFile)) return null;
+    const stored = JSON.parse(fs.readFileSync(userFile, 'utf-8'));
+
+    // Profil 1.0.0 : jetons en clair → on le réécrit chiffré
+    if (stored && stored.mclcAuth) {
+      writeProfile(stored);
+      return stored;
+    }
+
+    if (stored && stored.secrets) {
+      const raw = stored.enc
+        ? safeStorage.decryptString(Buffer.from(stored.secrets, 'base64'))
+        : stored.secrets;
+      const { mclcAuth, refreshToken } = JSON.parse(raw);
+      if (mclcAuth) {
+        const { secrets, enc, ...pub } = stored;
+        return { ...pub, mclcAuth, refreshToken };
+      }
+    }
+
+    // Profil inutilisable (ancien format sans token, autre session Windows) : reconnexion Microsoft
+    fs.unlinkSync(userFile);
+  } catch (e) {
+    console.error('Erreur lecture profile:', e);
+    try { fs.unlinkSync(userFile); } catch {}
+  }
+  return null;
+}
+
+// Ce que l'interface a le droit de voir : jamais les jetons.
+function publicProfile(profile) {
+  if (!profile) return null;
+  const { username, uuid, isOfficial, connectedAt } = profile;
+  return { username, uuid, isOfficial, connectedAt };
+}
+
+function isWebUrl(url) {
+  try {
+    const { protocol } = new URL(url);
+    return protocol === 'https:' || protocol === 'http:';
+  } catch {
     return false;
   }
 }
@@ -82,10 +176,18 @@ function createWindow() {
     mainWindow.loadURL('http://localhost:5173');
   }
 
-  // Ouvrir les liens externes dans le navigateur par défaut de l'utilisateur
+  // Liens externes : navigateur par défaut, et uniquement des adresses web (pas de file:, ms-*, etc.)
   mainWindow.webContents.setWindowOpenHandler(({ url }) => {
-    shell.openExternal(url);
+    if (isWebUrl(url)) shell.openExternal(url);
     return { action: 'deny' };
+  });
+
+  // La fenêtre du launcher ne quitte jamais sa propre page
+  mainWindow.webContents.on('will-navigate', (event, url) => {
+    if (url !== mainWindow.webContents.getURL()) {
+      event.preventDefault();
+      if (isWebUrl(url)) shell.openExternal(url);
+    }
   });
 }
 
@@ -124,22 +226,44 @@ ipcMain.on('open-game-dir', () => {
   shell.openPath(settings.gameDir);
 });
 
-// IPC : Profil utilisateur
-ipcMain.handle('auth-get-user', () => {
-  try {
-    if (fs.existsSync(userFile)) {
-      const profile = JSON.parse(fs.readFileSync(userFile, 'utf-8'));
-      if (profile && profile.mclcAuth) {
-        return profile;
-      }
-      // Ancien profil sans token réel MCLC : forcer une vraie reconnexion Microsoft
-      fs.unlinkSync(userFile);
-    }
-  } catch (e) {
-    console.error('Erreur lecture profile:', e);
-  }
-  return null;
+// IPC : rapport du dernier crash (chemin connu du seul processus principal)
+ipcMain.handle('open-crash-report', async () => {
+  const target = lastCrashReport && fs.existsSync(lastCrashReport)
+    ? lastCrashReport
+    : path.join(loadSettings().gameDir, 'logs', 'latest.log');
+  if (!fs.existsSync(target)) return false;
+  return (await shell.openPath(target)) === '';
 });
+
+// IPC : Transmissions (news.json publié à côté du manifeste)
+ipcMain.handle('news-get', async () => {
+  const { gitManifestUrl } = loadSettings();
+  if (!/manifest\.json(\?.*)?$/.test(gitManifestUrl || '')) return null;
+  const newsUrl = gitManifestUrl.replace(/manifest\.json(\?.*)?$/, 'news.json');
+  try {
+    const res = await fetch(`${newsUrl}?cb=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(6000) });
+    if (!res.ok) return null;
+    const data = await res.json();
+    const items = Array.isArray(data) ? data : data?.news;
+    if (!Array.isArray(items)) return null;
+    return items
+      .filter((n) => n && typeof n.title === 'string' && typeof n.content === 'string')
+      .slice(0, 20)
+      .map((n, i) => ({
+        id: i + 1,
+        badge: typeof n.badge === 'string' ? n.badge : 'INFO',
+        title: n.title,
+        date: typeof n.date === 'string' ? n.date : '',
+        content: n.content
+      }));
+  } catch (e) {
+    console.warn('Transmissions indisponibles:', e.message);
+    return null;
+  }
+});
+
+// IPC : Profil utilisateur
+ipcMain.handle('auth-get-user', () => publicProfile(readProfile()));
 
 ipcMain.handle('auth-logout', () => {
   try {
@@ -170,18 +294,17 @@ ipcMain.handle('auth-microsoft-login', async () => {
       return { success: false, error: 'Ce compte Microsoft ne possède pas Minecraft Java Edition.' };
     }
 
-    const mclcAuth = mcToken.mclc(true);
     const profile = {
       username: mcToken.profile.name,
       uuid: mcToken.profile.id,
       isOfficial: true,
-      mclcAuth,
+      mclcAuth: mcToken.mclc(true),
       refreshToken: xboxManager.msToken?.refresh_token || mcToken.refreshTkn || null,
       connectedAt: new Date().toISOString()
     };
 
-    fs.writeFileSync(userFile, JSON.stringify(profile, null, 2), 'utf-8');
-    return { success: true, profile };
+    writeProfile(profile);
+    return { success: true, profile: publicProfile(profile) };
   } catch (err) {
     console.error('Erreur auth Microsoft:', err);
     return { success: false, error: typeof err === 'string' ? err : (err.message || 'Connexion annulée') };
@@ -225,57 +348,46 @@ ipcMain.handle('server-ping', async (_event, { host, port }) => {
 });
 
 // IPC : Lancement du jeu et Synchronisation des fichiers
-ipcMain.handle('game-launch', async (_event, options) => {
+ipcMain.handle('game-launch', async (_event, options = {}) => {
+  if (launchInProgress) return { success: false, error: 'Lancement déjà en cours.' };
+  launchInProgress = true;
+
   const settings = loadSettings();
   const gameDir = settings.gameDir;
-
-  if (!fs.existsSync(gameDir)) {
-    fs.mkdirSync(gameDir, { recursive: true });
-  }
+  const send = (channel, data) => mainWindow?.webContents.send(channel, data);
 
   try {
-    // 0. Vérification et rafraîchissement du token Microsoft si disponible
-    let storedUser = options.user;
-    if (fs.existsSync(userFile)) {
-      storedUser = JSON.parse(fs.readFileSync(userFile, 'utf-8'));
-    }
+    fs.mkdirSync(gameDir, { recursive: true });
 
+    // 0. Profil et jetons lus uniquement côté processus principal
+    const storedUser = readProfile();
     if (!storedUser || !storedUser.mclcAuth) {
       throw new Error('Session expirée. Veuillez vous reconnecter avec votre compte Microsoft.');
     }
 
     if (storedUser.refreshToken) {
       try {
-        mainWindow?.webContents.send('sync-progress', {
-          stage: 'AUTH',
-          progress: 3,
-          message: 'Vérification de la session Microsoft...'
-        });
+        send('sync-progress', { stage: 'AUTH', progress: 3, message: 'Vérification de la session Microsoft...' });
         const authManager = new Auth('select_account');
         const xboxManager = await authManager.refresh(storedUser.refreshToken);
         const mcToken = await xboxManager.getMinecraft();
         storedUser.mclcAuth = mcToken.mclc(true);
         storedUser.refreshToken = xboxManager.msToken?.refresh_token || storedUser.refreshToken;
-        fs.writeFileSync(userFile, JSON.stringify(storedUser, null, 2), 'utf-8');
+        writeProfile(storedUser);
       } catch (refreshErr) {
         console.warn('Impossible de rafraîchir le token, tentative avec le token actuel:', refreshErr);
       }
     }
 
-    // 1. Synchronisation réelle des mods, configs et TACZ depuis GitHub
-    await synchronizeGameFiles(
-      gameDir,
-      settings.gitManifestUrl,
-      (progressData) => {
-        mainWindow?.webContents.send('sync-progress', progressData);
-      }
-    );
+    // 1. Synchronisation des mods, configs et TACZ
+    await synchronizeGameFiles(gameDir, settings.gitManifestUrl, (p) => send('sync-progress', p));
 
-    // 2. Lancement réel de Minecraft 1.20.1 + Forge 47.4.28 (avec Java 17 auto)
+    // 2. Lancement de Minecraft 1.20.1 + Forge 47.4.28 (avec Java 17 auto)
+    lastCrashReport = null;
     await launchMinecraft(
       {
         gameDir,
-        ram: options.ram || settings.ram || 6,
+        ram: Number(options.ram) || settings.ram || 6,
         jvmArgs: settings.jvmArgs,
         mclcAuth: storedUser.mclcAuth,
         serverIp: settings.serverIp,
@@ -283,23 +395,31 @@ ipcMain.handle('game-launch', async (_event, options) => {
         autoConnect: settings.autoConnect,
         javaPath: settings.javaPath
       },
-      (progressData) => {
-        mainWindow?.webContents.send('sync-progress', progressData);
-      },
-      () => {
-        mainWindow?.webContents.send('game-status', 'STOPPED');
+      (p) => send('sync-progress', p),
+      ({ code, crashReport, crashed }) => {
+        // STOPPED d'abord : l'interface remet son état à zéro, puis affiche l'erreur éventuelle
+        send('game-status', 'STOPPED');
+        if (crashed) {
+          lastCrashReport = crashReport;
+          send('sync-progress', {
+            stage: 'ERROR',
+            progress: 0,
+            crashReport: true,
+            message: crashReport
+              ? `Minecraft a planté (code ${code}). Rapport : ${path.basename(crashReport)}`
+              : `Minecraft s'est fermé anormalement (code ${code}). Consultez logs/latest.log.`
+          });
+        }
       }
     );
 
-    mainWindow?.webContents.send('game-status', 'RUNNING');
+    send('game-status', 'RUNNING');
     return { success: true };
   } catch (err) {
     console.error('Erreur lors du lancement / sync:', err);
-    mainWindow?.webContents.send('sync-progress', {
-      stage: 'ERROR',
-      progress: 0,
-      message: 'Erreur : ' + err.message
-    });
+    send('sync-progress', { stage: 'ERROR', progress: 0, message: 'Erreur : ' + err.message });
     return { success: false, error: err.message };
+  } finally {
+    launchInProgress = false;
   }
 });

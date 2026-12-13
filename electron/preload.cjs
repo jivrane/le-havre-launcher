@@ -15,6 +15,10 @@ contextBridge.exposeInMainWorld('electronAPI', {
   getSettings: () => ipcRenderer.invoke('settings-get'),
   saveSettings: (settings) => ipcRenderer.invoke('settings-save', settings),
   openGameDir: () => ipcRenderer.send('open-game-dir'),
+  openCrashReport: () => ipcRenderer.invoke('open-crash-report'),
+
+  // Transmissions (news.json publié avec le manifeste)
+  getNews: () => ipcRenderer.invoke('news-get'),
 
   // Statut du serveur
   checkServerStatus: (host, port) => ipcRenderer.invoke('server-ping', { host, port }),
