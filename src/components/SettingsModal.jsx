@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { X, Settings, Folder, Save, Sliders, Server, GitBranch } from 'lucide-react';
 
-export default function SettingsModal({ settings, onSave, onClose, onOpenFolder }) {
+export default function SettingsModal({ settings, isStaff = false, onSave, onClose, onOpenFolder }) {
   const [formData, setFormData] = useState(settings || {});
 
   const handleSubmit = (e) => {
@@ -50,7 +50,12 @@ export default function SettingsModal({ settings, onSave, onClose, onOpenFolder 
             />
           </div>
 
-          {/* URL de synchronisation GitHub */}
+          {/* Réglages réservés au staff : source du manifeste et adresse du serveur */}
+          {isStaff && (
+          <>
+          <div className="text-[10px] text-sky-400 border-t border-gray-800 pt-3">
+            RÉGLAGES STAFF (invisibles pour les joueurs)
+          </div>
           <div>
             <label className="block text-gray-400 mb-1 flex items-center space-x-1.5">
               <GitBranch className="w-3.5 h-3.5 text-amber-400" />
@@ -64,7 +69,7 @@ export default function SettingsModal({ settings, onSave, onClose, onOpenFolder 
               className="w-full bg-black/60 border border-gray-800 focus:border-amber-500 rounded p-2 text-gray-200 outline-none text-[11px]"
             />
             <span className="text-[10px] text-gray-500 mt-1 block">
-              Quand tu auras ton VPS, tu pourras changer cette adresse ici en 1 clic.
+              Ne change que sur ton PC. L'adresse officielle des joueurs se règle dans server.json sur GitHub.
             </span>
           </div>
 
@@ -75,9 +80,10 @@ export default function SettingsModal({ settings, onSave, onClose, onOpenFolder 
                 <Server className="w-3 h-3 text-amber-400" />
                 <span>ADRESSE IP DU SERVEUR</span>
               </label>
-              <input 
-                type="text" 
-                value={formData.serverIp || '127.0.0.1'} 
+              <input
+                type="text"
+                value={formData.serverIp || ''}
+                placeholder="Vide = adresse officielle (server.json)"
                 onChange={(e) => setFormData({ ...formData, serverIp: e.target.value })}
                 className="w-full bg-black/60 border border-gray-800 focus:border-amber-500 rounded p-2 text-gray-200 outline-none"
               />
@@ -92,6 +98,8 @@ export default function SettingsModal({ settings, onSave, onClose, onOpenFolder 
               />
             </div>
           </div>
+          </>
+          )}
 
           {/* Arguments JVM */}
           <div>

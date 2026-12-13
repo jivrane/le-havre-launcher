@@ -28,7 +28,7 @@ try {
   run(process.execPath, [path.join(scriptDir, 'generate-manifest.js')]);
 
   console.log('\n[2/3] Préparation des fichiers Git...');
-  const paths = ['manifest.json', 'staff.json', 'news.json', 'modpack', 'modpack-staff', 'scripts', 'package.json', 'package-lock.json']
+  const paths = ['manifest.json', 'staff.json', 'news.json', 'server.json', 'modpack', 'modpack-staff', 'scripts', 'package.json', 'package-lock.json']
     .filter((p) => fs.existsSync(p));
   run(GIT, ['add', '-A', '--', ...paths]);
   const staged = spawnSync(GIT, ['diff', '--cached', '--quiet']).status !== 0;

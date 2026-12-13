@@ -270,9 +270,84 @@ ipcMain.on('window-maximize', () => {
 });
 ipcMain.on('window-close', () => mainWindow?.close());
 
+// --- Fichiers publiés à côté du manifeste (server.json, staff.json, news.json) ---
+
+async function fetchSiblingJson(fileName) {
+  const { gitManifestUrl } = loadSettings();
+  if (!/manifest\.json(\?.*)?$/.test(gitManifestUrl || '')) return null;
+  const url = gitManifestUrl.replace(/manifest\.json(\?.*)?$/, fileName);
+  try {
+    const res = await fetch(`${url}?cb=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(6000) });
+    return res.ok ? await res.json() : null;
+  } catch (e) {
+    console.warn(`${fileName} indisponible:`, e.message);
+    return null;
+  }
+}
+
+// Le compte connecté fait-il partie du staff ? (staff.json en ligne, sinon dernier manifeste reçu)
+async function isCurrentUserStaff() {
+  const profile = readProfile();
+  if (!profile) return false;
+  let staffList = (await fetchSiblingJson('staff.json'))?.staff;
+  if (!Array.isArray(staffList)) {
+    try {
+      staffList = JSON.parse(fs.readFileSync(path.join(loadSettings().gameDir, '.lehavre-manifest.json'), 'utf-8')).staff;
+    } catch {}
+  }
+  return isStaffMember(staffList, profile.uuid);
+}
+
+// Adresse officielle du serveur (server.json, gardée en cache pour le hors-ligne)
+const serverCacheFile = path.join(userDataDir, 'server.json');
+async function getOfficialServer() {
+  const remote = await fetchSiblingJson('server.json');
+  if (remote && typeof remote.ip === 'string') {
+    const server = {
+      ip: remote.ip.trim(),
+      port: Number.isInteger(remote.port) ? remote.port : 25565,
+      autoConnect: remote.autoConnect === true
+    };
+    try { fs.writeFileSync(serverCacheFile, JSON.stringify(server, null, 2), 'utf-8'); } catch {}
+    return server;
+  }
+  try {
+    return JSON.parse(fs.readFileSync(serverCacheFile, 'utf-8'));
+  } catch {
+    return { ip: '', port: 25565, autoConnect: false };
+  }
+}
+
+// Adresse réellement utilisée : celle de server.json pour les joueurs ; un membre du staff
+// peut la remplacer dans CONFIG (ex. 127.0.0.1 sur la machine qui héberge le serveur).
+async function getEffectiveServer() {
+  const official = await getOfficialServer();
+  const settings = loadSettings();
+  if (settings.serverIp && (await isCurrentUserStaff())) {
+    return { ip: settings.serverIp, port: settings.serverPort || 25565, autoConnect: settings.autoConnect || official.autoConnect, custom: true };
+  }
+  return { ...official, custom: false };
+}
+
 // IPC : Paramètres
 ipcMain.handle('settings-get', () => loadSettings());
-ipcMain.handle('settings-save', (_event, settings) => saveSettings(settings));
+ipcMain.handle('settings-save', async (_event, settings) => {
+  // Adresse du serveur et source du manifeste : réservées au staff
+  if (!(await isCurrentUserStaff())) {
+    const current = loadSettings();
+    settings = {
+      ...settings,
+      serverIp: current.serverIp,
+      serverPort: current.serverPort,
+      gitManifestUrl: current.gitManifestUrl
+    };
+  }
+  return saveSettings(settings);
+});
+ipcMain.handle('server-info', async () => {
+  const { ip, port, custom } = await getEffectiveServer();
+  return { ip, port, custom };
+});
 ipcMain.on('open-game-dir', () => {
   const settings = loadSettings();
   if (!fs.existsSync(settings.gameDir)) {
@@ -292,13 +367,8 @@ ipcMain.handle('open-crash-report', async () => {
 
 // IPC : Transmissions (news.json publié à côté du manifeste)
 ipcMain.handle('news-get', async () => {
-  const { gitManifestUrl } = loadSettings();
-  if (!/manifest\.json(\?.*)?$/.test(gitManifestUrl || '')) return null;
-  const newsUrl = gitManifestUrl.replace(/manifest\.json(\?.*)?$/, 'news.json');
   try {
-    const res = await fetch(`${newsUrl}?cb=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(6000) });
-    if (!res.ok) return null;
-    const data = await res.json();
+    const data = await fetchSiblingJson('news.json');
     const items = Array.isArray(data) ? data : data?.news;
     if (!Array.isArray(items)) return null;
     return items
@@ -317,30 +387,9 @@ ipcMain.handle('news-get', async () => {
   }
 });
 
-// IPC : le compte connecté fait-il partie du staff ? (staff.json publié à côté du manifeste,
-// sinon liste du dernier manifeste reçu). Sert seulement à l'affichage : la synchro revérifie.
-ipcMain.handle('staff-get', async () => {
-  const profile = readProfile();
-  if (!profile) return { isStaff: false };
-  const { gitManifestUrl, gameDir } = loadSettings();
-  let staffList = null;
-
-  if (/manifest\.json(\?.*)?$/.test(gitManifestUrl || '')) {
-    try {
-      const url = gitManifestUrl.replace(/manifest\.json(\?.*)?$/, 'staff.json');
-      const res = await fetch(`${url}?cb=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(6000) });
-      if (res.ok) staffList = (await res.json())?.staff;
-    } catch (e) {
-      console.warn('Liste staff indisponible:', e.message);
-    }
-  }
-  if (!Array.isArray(staffList)) {
-    try {
-      staffList = JSON.parse(fs.readFileSync(path.join(gameDir, '.lehavre-manifest.json'), 'utf-8')).staff;
-    } catch {}
-  }
-  return { isStaff: isStaffMember(staffList, profile.uuid) };
-});
+// IPC : le compte connecté fait-il partie du staff ? Sert à l'affichage ; la synchro et
+// l'enregistrement des paramètres revérifient de leur côté.
+ipcMain.handle('staff-get', async () => ({ isStaff: await isCurrentUserStaff() }));
 
 // IPC : Profil utilisateur
 ipcMain.handle('auth-get-user', () => publicProfile(readProfile()));
@@ -392,7 +441,10 @@ ipcMain.handle('auth-microsoft-login', async () => {
 });
 
 // IPC : Ping du serveur Minecraft
-ipcMain.handle('server-ping', async (_event, { host, port }) => {
+// L'adresse vient toujours du processus principal (server.json ou réglage staff), jamais de l'interface.
+ipcMain.handle('server-ping', async () => {
+  const { ip: host, port } = await getEffectiveServer();
+  if (!host) return { online: false, ping: -1, error: 'Adresse du serveur non configurée' };
   return new Promise((resolve) => {
     const socket = new net.Socket();
     const timeout = 3000;
@@ -467,15 +519,16 @@ ipcMain.handle('game-launch', async (_event, options = {}) => {
 
     // 2. Lancement de Minecraft 1.20.1 + Forge 47.4.28 (avec Java 17 auto)
     lastCrashReport = null;
+    const server = await getEffectiveServer();
     await launchMinecraft(
       {
         gameDir,
         ram: Number(options.ram) || settings.ram || 6,
         jvmArgs: settings.jvmArgs,
         mclcAuth: storedUser.mclcAuth,
-        serverIp: settings.serverIp,
-        serverPort: settings.serverPort,
-        autoConnect: settings.autoConnect,
+        serverIp: server.ip,
+        serverPort: server.port,
+        autoConnect: server.autoConnect,
         javaPath: settings.javaPath
       },
       (p) => send('sync-progress', p),

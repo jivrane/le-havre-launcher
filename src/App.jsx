@@ -23,10 +23,14 @@ export default function App() {
   const [updateStatus, setUpdateStatus] = useState({ state: 'idle' });
   const [updateError, setUpdateError] = useState(null);
   const [isStaff, setIsStaff] = useState(false);
+  const [serverInfo, setServerInfo] = useState(null);
 
   const refreshStaff = () => {
     window.electronAPI?.getStaffStatus()
-      .then((s) => setIsStaff(!!s?.isStaff))
+      .then((s) => {
+        setIsStaff(!!s?.isStaff);
+        refreshServer(); // un staff peut avoir sa propre adresse
+      })
       .catch(() => setIsStaff(false));
   };
 
@@ -83,13 +87,15 @@ export default function App() {
     init();
   }, []);
 
-  const refreshServer = async (currentSettings = settings) => {
+  // L'adresse est choisie par le processus principal (server.json, ou réglage staff)
+  const refreshServer = async () => {
     if (!window.electronAPI) return;
-    const res = await window.electronAPI.checkServerStatus(
-      currentSettings?.serverIp || '127.0.0.1',
-      currentSettings?.serverPort || 25565
-    );
+    const [res, info] = await Promise.all([
+      window.electronAPI.checkServerStatus(),
+      window.electronAPI.getServerInfo().catch(() => null)
+    ]);
     if (res) setServerStatus(res);
+    setServerInfo(info);
   };
 
   const handleLogin = async () => {
@@ -135,12 +141,15 @@ export default function App() {
     }
   };
 
-  const handleSaveSettings = (newSettings) => {
-    setSettings(newSettings);
+  const handleSaveSettings = async (newSettings) => {
     if (window.electronAPI) {
-      window.electronAPI.saveSettings(newSettings);
+      await window.electronAPI.saveSettings(newSettings);
+      // Relire ce qui a vraiment été enregistré (champs staff ignorés pour un joueur)
+      setSettings(await window.electronAPI.getSettings());
+    } else {
+      setSettings(newSettings);
     }
-    refreshServer(newSettings);
+    refreshServer();
   };
 
   const handleInstallUpdate = async () => {
@@ -265,7 +274,8 @@ export default function App() {
             {/* Colonne gauche (7 cols) : Statut Serveur & Transmissions */}
             <div className="col-span-7 flex flex-col space-y-4 h-full">
               <ServerStatusCard 
-                serverStatus={serverStatus} 
+                serverStatus={serverStatus}
+                serverInfo={serverInfo}
                 onRefresh={() => refreshServer()} 
               />
               <div className="flex-1 overflow-hidden">
@@ -348,8 +358,9 @@ export default function App() {
       {/* Modal des Paramètres */}
       {showSettings && (
         <SettingsModal 
-          settings={settings} 
-          onSave={handleSaveSettings} 
+          settings={settings}
+          isStaff={isStaff}
+          onSave={handleSaveSettings}
           onClose={() => setShowSettings(false)} 
           onOpenFolder={handleOpenFolder} 
         />

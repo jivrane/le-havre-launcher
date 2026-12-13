@@ -29,7 +29,8 @@ contextBridge.exposeInMainWorld('electronAPI', {
   getNews: () => ipcRenderer.invoke('news-get'),
 
   // Statut du serveur
-  checkServerStatus: (host, port) => ipcRenderer.invoke('server-ping', { host, port }),
+  checkServerStatus: () => ipcRenderer.invoke('server-ping'),
+  getServerInfo: () => ipcRenderer.invoke('server-info'),
 
   // Synchronisation et Lancement
   launchGame: (options) => ipcRenderer.invoke('game-launch', options),
