@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:556x45",
     "ammo_amount":  30,
     "bolt":  "open_bolt",
@@ -13,7 +13,7 @@
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  1.5,
-                                                                  "damage":  7.2
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  7,
@@ -21,15 +21,15 @@
                                                               },
                                                               {
                                                                   "distance":  18,
-                                                                  "damage":  5.8
+                                                                  "damage":  6
                                                               },
                                                               {
                                                                   "distance":  32,
-                                                                  "damage":  5.2
+                                                                  "damage":  6
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  4.5
+                                                                  "damage":  6
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

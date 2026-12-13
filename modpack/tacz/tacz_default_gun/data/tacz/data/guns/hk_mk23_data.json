@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:45acp",
     "rpm":  50,
     "script":  "tacz:hk_mk23_logic",
@@ -27,22 +27,22 @@
     "bullet":  {
                    "life":  1,
                    "bullet_amount":  1,
-                   "damage":  12,
+                   "damage":  5,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.2,
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  20,
-                                                                  "damage":  12
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  50,
-                                                                  "damage":  11
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  9
+                                                                  "damage":  5
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

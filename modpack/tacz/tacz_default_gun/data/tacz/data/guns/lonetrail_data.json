@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:30_06",
     "bolt":  "open_bolt",
     "ammo_amount":  1,
@@ -11,22 +11,22 @@
     "bullet":  {
                    "life":  0.8,
                    "bullet_amount":  1,
-                   "damage":  21.5,
+                   "damage":  5,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.40,
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  45,
-                                                                  "damage":  24
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  75,
-                                                                  "damage":  21
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  18
+                                                                  "damage":  5
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

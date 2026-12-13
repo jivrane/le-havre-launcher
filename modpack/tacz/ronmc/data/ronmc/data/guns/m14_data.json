@@ -1,4 +1,4 @@
-﻿{
+{
   "ammo": "ronmc:762x51",
   "ammo_amount": 20,
   "bolt": "closed_bolt",
@@ -6,15 +6,15 @@
   "bullet": {
     "life": 0.8,
     "bullet_amount": 1,
-    "damage": 16,
+    "damage": 7,
     "tracer_count_interval": 0,
     "extra_damage": {
       "armor_ignore": 0.5,
       "head_shot_multiplier": 1.0,
       "damage_adjust": [
-        {"distance": 60, "damage": 16},
-        {"distance": 120, "damage": 13.5},
-        {"distance": "infinite", "damage": 10.5}
+        {"distance": 60, "damage": 7},
+        {"distance": 120, "damage": 7},
+        {"distance": "infinite", "damage": 7}
       ]
     },
     "speed": 310,
@@ -59,7 +59,7 @@
   ],
   "fire_mode_adjust": {
     "auto": {
-      "damage": -5,
+      "damage": 0,
       "rpm": 380,
       "speed": -30,
       "knockback": 0,

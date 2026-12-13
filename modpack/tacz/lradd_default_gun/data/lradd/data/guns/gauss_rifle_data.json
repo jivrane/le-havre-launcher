@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "fallout:2mm_ec",
     "ammo_amount":  20,
     "extended_mag_ammo_amount":  [
@@ -11,7 +11,7 @@
     "bullet":  {
                    "life":  0.6,
                    "bullet_amount":  1,
-                   "damage":  55,
+                   "damage":  15,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.55,
@@ -19,27 +19,27 @@
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  1,
-                                                                  "damage":  70
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  5,
-                                                                  "damage":  60
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  8,
-                                                                  "damage":  55
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  25,
-                                                                  "damage":  50
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  45,
-                                                                  "damage":  45
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  40
+                                                                  "damage":  15
                                                               }
                                                           ]
                                     },

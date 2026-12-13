@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "daffas_arsenal:500",
     "ammo_amount":  5,
     "extended_mag_ammo_amount":  [
@@ -11,54 +11,54 @@
     "bullet":  {
                    "life":  0.8,
                    "bullet_amount":  1,
-                   "damage":  50,
+                   "damage":  5,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.50,
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  10,
-                                                                  "damage":  50
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  20,
-                                                                  "damage":  48
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  30,
-                                                                  "damage":  46
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  40,
-                                                                  "damage":  44
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  50,
-                                                                  "damage":  42
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  60,
-                                                                  "damage":  40
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  70,
-                                                                  "damage":  38
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  80,
-                                                                  "damage":  36
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  90,
-                                                                  "damage":  34
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  100,
-                                                                  "damage":  32
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  30
+                                                                  "damage":  5
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

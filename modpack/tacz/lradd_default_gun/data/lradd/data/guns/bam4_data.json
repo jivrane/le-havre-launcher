@@ -11,30 +11,30 @@
     "bullet":  {
                    "life":  1.0,
                    "bullet_amount":  1,
-                   "damage":  8.0,
+                   "damage":  7,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.45,
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  2,
-                                                                  "damage":  8.0
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  8.5,
-                                                                  "damage":  8.0
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  30,
-                                                                  "damage":  7.6
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  46,
-                                                                  "damage":  7.2
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  7.0
+                                                                  "damage":  7
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

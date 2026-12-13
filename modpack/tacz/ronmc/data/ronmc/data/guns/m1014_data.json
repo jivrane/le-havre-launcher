@@ -1,4 +1,4 @@
-﻿{
+{
   "ammo": "tacz:12g",
   "ammo_amount": 7,
   "bolt": "manual_action",
@@ -6,15 +6,15 @@
   "bullet": {
     "life": 0.6,
     "bullet_amount": 7,
-    "damage": 36,
+    "damage": 24,
     "tracer_count_interval": 0,
     "extra_damage": {
       "armor_ignore": 0.25,
       "head_shot_multiplier": 1.0,
       "damage_adjust": [
-        {"distance": 18, "damage": 36},
-        {"distance": 32, "damage": 27},
-        {"distance": "infinite", "damage": 18}
+        {"distance": 18, "damage": 24},
+        {"distance": 32, "damage": 18},
+        {"distance": "infinite", "damage": 12}
       ]
     },
     "speed": 150,

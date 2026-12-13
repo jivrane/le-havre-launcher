@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "lradd:nail",
     "ammo_amount":  30,
     "extended_mag_ammo_amount":  [
@@ -18,7 +18,7 @@
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  1,
-                                                                  "damage":  5.2
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  6,
@@ -26,15 +26,15 @@
                                                               },
                                                               {
                                                                   "distance":  17,
-                                                                  "damage":  3.7
+                                                                  "damage":  4
                                                               },
                                                               {
                                                                   "distance":  26,
-                                                                  "damage":  3.2
+                                                                  "damage":  4
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  2.5
+                                                                  "damage":  4
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

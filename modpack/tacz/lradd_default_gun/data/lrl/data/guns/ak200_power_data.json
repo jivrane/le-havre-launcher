@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "lradd:545x39",
     "ammo_amount":  30,
     "extended_mag_ammo_amount":  [
@@ -26,11 +26,11 @@
                                                               },
                                                               {
                                                                   "distance":  85,
-                                                                  "damage":  5.4
+                                                                  "damage":  6
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  4.8
+                                                                  "damage":  6
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

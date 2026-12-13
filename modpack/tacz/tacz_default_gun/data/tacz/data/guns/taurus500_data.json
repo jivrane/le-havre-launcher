@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:500mag",
     "ammo_amount":  5,
     "extended_mag_ammo_amount":  [
@@ -10,26 +10,26 @@
     "bullet":  {
                    "life":  0.85,
                    "bullet_amount":  1,
-                   "damage":  40,
+                   "damage":  5,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.50,
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  40,
-                                                                  "damage":  40
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  55,
-                                                                  "damage":  30
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  75,
-                                                                  "damage":  20
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  15
+                                                                  "damage":  5
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

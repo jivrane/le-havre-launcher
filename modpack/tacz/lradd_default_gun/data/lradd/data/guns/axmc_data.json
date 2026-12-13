@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:338",
     "ammo_amount":  8,
     "bolt":  "manual_action",
@@ -6,7 +6,7 @@
     "bullet":  {
                    "life":  1.2,
                    "bullet_amount":  1,
-                   "damage":  36.5,
+                   "damage":  15,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.65,
@@ -14,23 +14,23 @@
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  4,
-                                                                  "damage":  46
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  10,
-                                                                  "damage":  42.5
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  60,
-                                                                  "damage":  36.5
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  85,
-                                                                  "damage":  32
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  27.5
+                                                                  "damage":  15
                                                               }
                                                           ]
                                     },

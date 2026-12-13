@@ -1,16 +1,16 @@
-﻿{
+{
   "ammo": "tacz:9mm",
   "rpm": 400,
   "bullet": {
     "life": 0.8,
     "bullet_amount": 1,
-    "damage": 6,
+    "damage": 5,
     "tracer_count_interval": 0,
     "extra_damage": {
       "armor_ignore": 0,
       "head_shot_multiplier": 1.0,
       "damage_adjust": [
-        {"distance": 18, "damage": 7},
+        {"distance": 18, "damage": 5},
         {"distance": 45, "damage": 5},
         {"distance": "infinite", "damage": 4}
       ]

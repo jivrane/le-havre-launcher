@@ -1,6 +1,6 @@
-﻿{
+{
   "ammo": "tacz:9mm",
-  "rpm": 600,
+  "rpm": 450,
   "script": "tacz:xmag_reload_logic",
   "script_param": {
     "reload_feed": 1.2,
@@ -23,15 +23,15 @@
   "bullet": {
     "life": 1,
     "bullet_amount": 1,
-    "damage": 10.5,
+    "damage": 5,
     "tracer_count_interval": 0,
     "extra_damage": {
       "armor_ignore": 0.2,
       "head_shot_multiplier": 1.0,
       "damage_adjust": [
-        {"distance": 20, "damage": 10.5},
-        {"distance": 50, "damage": 8},
-        {"distance": "infinite", "damage": 7}
+        {"distance": 20, "damage": 5},
+        {"distance": 50, "damage": 5},
+        {"distance": "infinite", "damage": 5}
       ]
     },
     "speed": 160,

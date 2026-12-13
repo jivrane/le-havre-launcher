@@ -1,6 +1,6 @@
-﻿{
+{
     "ammo":  "tacz:9mm",
-    "rpm":  900,
+    "rpm":  450,
     "bullet":  {
                    "life":  0.6,
                    "bullet_amount":  1,
@@ -19,7 +19,7 @@
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  3
+                                                                  "damage":  4
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1
@@ -60,9 +60,7 @@
                            "reload":  0.1
                        },
     "crawl_recoil_multiplier":  0.75,
-    "fire_mode":  [
-                      "auto"
-                  ],
+    "fire_mode":  ["semi"],
     "allow_attachment_types":  [
                                    "scope",
                                    "extended_mag"

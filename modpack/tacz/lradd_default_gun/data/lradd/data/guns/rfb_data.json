@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:762x39",
     "ammo_amount":  20,
     "extended_mag_ammo_amount":  [
@@ -11,30 +11,30 @@
     "bullet":  {
                    "life":  0.9,
                    "bullet_amount":  1,
-                   "damage":  8.7,
+                   "damage":  7,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.35,
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  1.35,
-                                                                  "damage":  9.4
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  10.7,
-                                                                  "damage":  8.7
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  19,
-                                                                  "damage":  8.2
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  34,
-                                                                  "damage":  7.8
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  7.1
+                                                                  "damage":  7
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

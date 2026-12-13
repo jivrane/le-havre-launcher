@@ -1,4 +1,4 @@
-﻿{
+{
     "weight":  2.0,
     "movement_speed":  {
                            "base":  0.0,
@@ -12,7 +12,7 @@
     "bullet":  {
                    "life":  10,
                    "bullet_amount":  1,
-                   "damage":  20,
+                   "damage":  15,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.8,
@@ -20,19 +20,19 @@
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  10,
-                                                                  "damage":  25
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  30,
-                                                                  "damage":  20
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  50,
-                                                                  "damage":  18.5
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  60,
-                                                                  "damage":  16
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  "infinite",

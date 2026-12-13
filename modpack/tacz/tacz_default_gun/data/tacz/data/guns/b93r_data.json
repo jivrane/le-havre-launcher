@@ -1,6 +1,6 @@
-﻿{
+{
     "ammo":  "tacz:9mm",
-    "rpm":  900,
+    "rpm":  450,
     "script":  "tacz:xmag_reload_logic",
     "script_param":  {
                          "reload_feed":  1.2,
@@ -23,18 +23,18 @@
     "bullet":  {
                    "life":  0.6,
                    "bullet_amount":  1,
-                   "damage":  7.5,
+                   "damage":  5,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.20,
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  16,
-                                                                  "damage":  7.5
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  32,
-                                                                  "damage":  6
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  48,
@@ -42,7 +42,7 @@
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  3
+                                                                  "damage":  4
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1
@@ -83,10 +83,7 @@
                            "reload":  0.1
                        },
     "crawl_recoil_multiplier":  0.75,
-    "fire_mode":  [
-                      "burst",
-                      "semi"
-                  ],
+    "fire_mode":  ["semi"],
     "burst_data":  {
                        "continuous_shoot":  false,
                        "count":  3,

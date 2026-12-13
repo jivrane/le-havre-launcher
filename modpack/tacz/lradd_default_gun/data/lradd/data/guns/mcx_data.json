@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:68x51fury",
     "ammo_amount":  30,
     "extended_mag_ammo_amount":  [
@@ -11,26 +11,26 @@
     "bullet":  {
                    "life":  0.8,
                    "bullet_amount":  1,
-                   "damage":  8.2,
+                   "damage":  7,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.4,
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  1.5,
-                                                                  "damage":  9
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  10,
-                                                                  "damage":  8.2
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  26,
-                                                                  "damage":  7.8
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  40,
-                                                                  "damage":  7.2
+                                                                  "damage":  7
                                                               },
                                                               {
                                                                   "distance":  "infinite",

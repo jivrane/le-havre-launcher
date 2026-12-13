@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:50bmg",
     "ammo_amount":  10,
     "extended_mag_ammo_amount":  [
@@ -11,7 +11,7 @@
     "bullet":  {
                    "life":  1.1,
                    "bullet_amount":  1,
-                   "damage":  55,
+                   "damage":  15,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.5,
@@ -19,15 +19,15 @@
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  65,
-                                                                  "damage":  50
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  120,
-                                                                  "damage":  40
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  35
+                                                                  "damage":  15
                                                               }
                                                           ]
                                     },

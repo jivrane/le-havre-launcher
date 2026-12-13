@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:792x57",
     "ammo_amount":  4,
     "extended_mag_ammo_amount":  [
@@ -11,7 +11,7 @@
     "bullet":  {
                    "life":  0.9,
                    "bullet_amount":  1,
-                   "damage":  26,
+                   "damage":  15,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.40,
@@ -19,11 +19,11 @@
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  40,
-                                                                  "damage":  26
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  80,
-                                                                  "damage":  22
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  "infinite",

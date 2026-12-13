@@ -1,4 +1,4 @@
-﻿{
+{
   "ammo": "tacz:556x45",
   "ammo_amount": 30,
   "extended_mag_ammo_amount": [
@@ -19,7 +19,7 @@
       "damage_adjust": [
         {"distance": 28, "damage": 7},
         {"distance": 65, "damage": 6},
-        {"distance": "infinite", "damage": 5}
+        {"distance": "infinite", "damage": 6}
       ]
     },
     "speed": 295,

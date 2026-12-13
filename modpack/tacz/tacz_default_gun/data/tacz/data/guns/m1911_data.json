@@ -1,21 +1,21 @@
-﻿{
+{
     "ammo":  "tacz:45acp",
     "rpm":  350,
     "bullet":  {
                    "life":  1,
                    "bullet_amount":  1,
-                   "damage":  11,
+                   "damage":  5,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.2,
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  19,
-                                                                  "damage":  11
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  40,
-                                                                  "damage":  9
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  "infinite",

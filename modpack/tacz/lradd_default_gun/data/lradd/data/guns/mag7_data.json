@@ -1,4 +1,4 @@
-﻿{
+{
     "weight":  5.0,
     "movement_speed":  {
                            "base":  0.0,
@@ -12,30 +12,30 @@
     "bullet":  {
                    "life":  0.5,
                    "bullet_amount":  8,
-                   "damage":  50,
+                   "damage":  24,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.25,
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  4,
-                                                                  "damage":  50
+                                                                  "damage":  24
                                                               },
                                                               {
                                                                   "distance":  10,
-                                                                  "damage":  42.5
+                                                                  "damage":  20.4
                                                               },
                                                               {
                                                                   "distance":  16,
-                                                                  "damage":  32.5
+                                                                  "damage":  15.6
                                                               },
                                                               {
                                                                   "distance":  22,
-                                                                  "damage":  25
+                                                                  "damage":  12
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  20
+                                                                  "damage":  9.6
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

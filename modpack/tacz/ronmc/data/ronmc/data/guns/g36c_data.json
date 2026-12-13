@@ -1,4 +1,4 @@
-﻿{
+{
   "ammo": "tacz:556x45",
   "ammo_amount": 30,
   "bolt": "closed_bolt",
@@ -14,8 +14,8 @@
       "head_shot_multiplier": 1.0,
       "damage_adjust": [
         {"distance": 30, "damage": 7},
-        {"distance": 55, "damage": 5.5},
-        {"distance": "infinite", "damage": 5}
+        {"distance": 55, "damage": 6},
+        {"distance": "infinite", "damage": 6}
       ]
     },
     "speed": 285,

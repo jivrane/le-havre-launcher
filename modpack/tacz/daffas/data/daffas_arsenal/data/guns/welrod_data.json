@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:9mm",
     "ammo_amount":  5,
     "extended_mag_ammo_amount":  [
@@ -11,30 +11,30 @@
     "bullet":  {
                    "life":  0.8,
                    "bullet_amount":  1,
-                   "damage":  10,
+                   "damage":  5,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.0,
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  10,
-                                                                  "damage":  10.0
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  30,
-                                                                  "damage":  9
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  50,
-                                                                  "damage":  8
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  70,
-                                                                  "damage":  7
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  90,
-                                                                  "damage":  6
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  110,
@@ -46,19 +46,19 @@
                                                               },
                                                               {
                                                                   "distance":  150,
-                                                                  "damage":  3
+                                                                  "damage":  4
                                                               },
                                                               {
                                                                   "distance":  170,
-                                                                  "damage":  2
+                                                                  "damage":  4
                                                               },
                                                               {
                                                                   "distance":  190,
-                                                                  "damage":  1
+                                                                  "damage":  4
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  0.1
+                                                                  "damage":  4
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

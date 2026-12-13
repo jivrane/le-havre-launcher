@@ -1,4 +1,4 @@
-﻿{
+{
   // 指定枪械弹药
   "ammo": "tacz:762x39",
   // 弹容
@@ -44,7 +44,7 @@
     // 用于霰弹，默认为 1，每发的伤害 / bullet_amount，每次射击扣除一发子弹
     "bullet_amount": 1,
     // 伤害
-    "damage": 9,
+    "damage": 7,
     // 曳光弹间隔数量，没有此字段则不发射曳光弹
     // 设置为 0 则是每发都是曳光弹
     "tracer_count_interval": 0,
@@ -56,8 +56,8 @@
       "head_shot_multiplier": 1.0,
       // 距离-伤害分段常函数
       "damage_adjust": [
-        {"distance": 30, "damage": 9},
-        {"distance": 60, "damage": 7.5},
+        {"distance": 30, "damage": 7},
+        {"distance": 60, "damage": 7},
         // 如果你忘记写这个无穷，那么超过上述距离，我就认为是 0
         {"distance": "infinite", "damage": 6}
       ]

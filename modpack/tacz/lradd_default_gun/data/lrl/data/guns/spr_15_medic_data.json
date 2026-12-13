@@ -11,16 +11,16 @@
   "bullet": {
     "life": 0.4,
     "bullet_amount": 1,
-    "damage": 10,
+    "damage": 8,
     "tracer_count_interval": 0,
     "extra_damage": {
       "armor_ignore": 0.3,
       "head_shot_multiplier": 1.5,
       "damage_adjust": [
-        {"distance": 40, "damage": 10},
-        {"distance": 70, "damage": 9.4},
-        {"distance": 100, "damage": 8.6},
-        {"distance": "infinite", "damage": 7.5}
+        {"distance": 40, "damage": 8},
+        {"distance": 70, "damage": 8},
+        {"distance": 100, "damage": 8},
+        {"distance": "infinite", "damage": 8}
       ]
     },
     "speed": 350,
@@ -54,21 +54,19 @@
   "weight": 3.5,
   "sprint_time": 0.18,
   "fire_mode": [
+    "auto",
     "semi"
   ],
   "recoil": {
     "pitch": [
-      {"time": 0, "value": [1.75, 1.75]},
-      {"time": 0.05, "value": [1.75, 1.75]},
-      {"time": 0.25, "value": [-0.35, -0.25]},
-      {"time": 0.5, "value": [0, 0]},
-      {"time": 0.7, "value": [0.15, 0.25]},
-      {"time": 0.9, "value": [0, 0]}
+      {"time": 0, "value": [0.75, 0.75]},
+      {"time": 0.2, "value": [0.75, 0.75]},
+      {"time": 0.45, "value": [-0.15, -0.15]},
+      {"time": 0.6, "value": [0, 0]}
     ],
     "yaw": [
-      {"time": 0, "value": [-0.55, 0.35]},
-      {"time": 0.05, "value": [-0.55, 0.35]},
-      {"time": 0.25, "value": [0, 0]}
+      {"time": 0, "value": [-0.3, 0.25]},
+      {"time": 0.3, "value": [0, 0]}
     ]
   },
   "inaccuracy": {

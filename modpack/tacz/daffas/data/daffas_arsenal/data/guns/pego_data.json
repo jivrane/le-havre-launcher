@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:57x28",
     "ammo_amount":  50,
     "bolt":  "closed_bolt",
@@ -13,7 +13,7 @@
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  10,
-                                                                  "damage":  5.0
+                                                                  "damage":  5
                                                               },
                                                               {
                                                                   "distance":  20,
@@ -33,15 +33,15 @@
                                                               },
                                                               {
                                                                   "distance":  60,
-                                                                  "damage":  4.0
+                                                                  "damage":  4
                                                               },
                                                               {
                                                                   "distance":  70,
-                                                                  "damage":  3.7
+                                                                  "damage":  4
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  3.5
+                                                                  "damage":  4
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:12g",
     "ammo_amount":  6,
     "extended_mag_ammo_amount":  [
@@ -11,22 +11,22 @@
     "bullet":  {
                    "life":  0.6,
                    "bullet_amount":  8,
-                   "damage":  40,
+                   "damage":  24,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.25,
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  14,
-                                                                  "damage":  40
+                                                                  "damage":  24
                                                               },
                                                               {
                                                                   "distance":  28,
-                                                                  "damage":  32
+                                                                  "damage":  19.2
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  24
+                                                                  "damage":  14.4
                                                               }
                                                           ],
                                         "head_shot_multiplier":  1

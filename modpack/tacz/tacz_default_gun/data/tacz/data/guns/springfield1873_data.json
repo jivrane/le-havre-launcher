@@ -1,4 +1,4 @@
-﻿{
+{
     "ammo":  "tacz:45_70",
     "bolt":  "open_bolt",
     "ammo_amount":  1,
@@ -11,7 +11,7 @@
     "bullet":  {
                    "life":  0.8,
                    "bullet_amount":  1,
-                   "damage":  35,
+                   "damage":  15,
                    "tracer_count_interval":  0,
                    "extra_damage":  {
                                         "armor_ignore":  0.25,
@@ -19,19 +19,19 @@
                                         "damage_adjust":  [
                                                               {
                                                                   "distance":  40,
-                                                                  "damage":  35
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  64,
-                                                                  "damage":  28
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  88,
-                                                                  "damage":  19
+                                                                  "damage":  15
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  16
+                                                                  "damage":  15
                                                               }
                                                           ]
                                     },
