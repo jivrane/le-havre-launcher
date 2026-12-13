@@ -1,7 +1,31 @@
 import React from 'react';
 import { UserCheck, LogIn, LogOut, ShieldCheck, Skull, KeyRound } from 'lucide-react';
 
-export default function SurvivorProfileCard({ user, onLogin, onLogout, loading }) {
+export default function SurvivorProfileCard({
+  user,
+  onLogin,
+  onLogout,
+  loading,
+  isStaff = false,
+  useStaffPack = true,
+  onStaffPackChange,
+  disabled = false
+}) {
+  const packButton = (active, label, value) => (
+    <button
+      type="button"
+      onClick={() => onStaffPackChange?.(value)}
+      disabled={disabled}
+      className={`flex-1 py-1 rounded border text-[11px] font-mono-tech font-bold transition-all disabled:opacity-50 ${
+        active
+          ? 'bg-amber-500 text-black border-amber-400'
+          : 'bg-black/50 text-gray-400 border-gray-800 hover:text-gray-200 hover:border-gray-700'
+      }`}
+    >
+      {label}
+    </button>
+  );
+
   return (
     <div className="panel-metal rounded-lg p-4 relative overflow-hidden">
       {/* Liseré haut de sécurité */}
@@ -50,7 +74,11 @@ export default function SurvivorProfileCard({ user, onLogin, onLogout, loading }
               <div className="text-[11px] font-mono-tech text-gray-400 flex items-center space-x-1">
                 <span>ID: {user.uuid ? user.uuid.slice(0, 8) + '...' : 'OFFICIEL'}</span>
                 <span className="text-gray-600">•</span>
-                <span className="text-amber-400/90">CLASSE: COMBAT</span>
+                {isStaff ? (
+                  <span className="text-sky-400 font-bold">STAFF</span>
+                ) : (
+                  <span className="text-amber-400/90">CLASSE: COMBAT</span>
+                )}
               </div>
             </div>
           </div>
@@ -63,7 +91,19 @@ export default function SurvivorProfileCard({ user, onLogin, onLogout, loading }
             <LogOut className="w-4 h-4" />
           </button>
         </div>
-      ) : (
+      ) : null}
+
+      {user && isStaff && (
+        <div className="mt-3 pt-2.5 border-t border-gray-800/60">
+          <div className="text-[10px] font-mono-tech text-gray-500 mb-1.5">MODPACK AU PROCHAIN LANCEMENT</div>
+          <div className="flex space-x-1.5">
+            {packButton(!useStaffPack, 'JOUEUR', false)}
+            {packButton(useStaffPack, 'STAFF', true)}
+          </div>
+        </div>
+      )}
+
+      {!user && (
         <div className="text-center py-2">
           <p className="text-xs text-gray-400 mb-3 font-mono-tech">
             Accès restreint. Authentification Microsoft requise pour franchir le sas du Havre.

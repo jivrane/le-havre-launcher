@@ -154,14 +154,41 @@ async function moveObsoleteMods(gameDir, manifestPaths) {
   return moved;
 }
 
-export async function synchronizeGameFiles(gameDir, manifestSource, onProgress) {
+// UUID Minecraft sans tirets, en minuscules
+export const normalizeUuid = (u) => String(u || '').replace(/-/g, '').toLowerCase();
+
+export function isStaffMember(staffList, uuid) {
+  const id = normalizeUuid(uuid);
+  return !!id && Array.isArray(staffList) && staffList.some((s) => normalizeUuid(s) === id);
+}
+
+// Un mod staff mis de côté (passage au pack joueur) est remis en place sans le retélécharger.
+async function restoreFromRemoved(gameRoot, item) {
+  if (!item.path.startsWith('mods/')) return false;
+  const candidate = path.join(gameRoot, REMOVED_MODS_DIR, item.path.slice('mods/'.length));
+  try {
+    const stat = await fsp.stat(candidate);
+    if (stat.size !== item.size || (await sha1OfFile(candidate)) !== item.sha1) return false;
+    await fsp.rename(candidate, path.resolve(gameRoot, item.path));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+// pack : { uuid, wantStaff } → le pack staff n'est donné qu'aux UUID listés dans le manifeste.
+export async function synchronizeGameFiles(gameDir, manifestSource, onProgress, pack = {}) {
   await fsp.mkdir(gameDir, { recursive: true });
   const gameRoot = path.resolve(gameDir);
 
   onProgress({ stage: 'MANIFEST', progress: 5, message: 'Récupération du manifeste des mods...' });
   const manifest = await loadManifest(gameDir, manifestSource, onProgress);
 
-  const files = manifest.files;
+  const useStaffPack = !!pack.wantStaff && isStaffMember(manifest.staff, pack.uuid);
+  const staffFiles = useStaffPack && Array.isArray(manifest.staffFiles)
+    ? manifest.staffFiles.filter((f) => f && typeof f.path === 'string' && typeof f.sha1 === 'string')
+    : [];
+  const files = [...manifest.files, ...staffFiles];
   const totalFiles = files.length;
   const manifestPaths = new Set(files.map((f) => f.path));
 
@@ -230,7 +257,9 @@ export async function synchronizeGameFiles(gameDir, manifestSource, onProgress) 
 
       try {
         await fsp.mkdir(path.dirname(targetPath), { recursive: true });
-        if (item.url) {
+        if (await restoreFromRemoved(gameRoot, item)) {
+          // remis en place depuis mods_retires/
+        } else if (item.url) {
           await downloadFileWithRetry(item.url, targetPath, item.sha1);
         } else {
           // Manifeste de développement sans URL : copie depuis le serveur local
@@ -272,10 +301,10 @@ export async function synchronizeGameFiles(gameDir, manifestSource, onProgress) 
     console.log(`Mods obsolètes déplacés dans ${REMOVED_MODS_DIR}/ :`, moved);
   }
 
-  const parts = [];
+  const parts = [useStaffPack ? 'modpack STAFF' : 'modpack joueur'];
   parts.push(updatedCount > 0 ? `${updatedCount} fichier(s) mis à jour` : 'tous les fichiers sont à jour');
   if (moved.length > 0) parts.push(`${moved.length} ancien(s) mod(s) retiré(s)`);
   onProgress({ stage: 'FINALIZING', progress: 95, message: `Synchronisation terminée : ${parts.join(', ')}.` });
 
-  return { success: true, updated: updatedCount, removed: moved };
+  return { success: true, updated: updatedCount, removed: moved, staffPack: useStaffPack };
 }

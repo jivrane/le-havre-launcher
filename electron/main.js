@@ -5,7 +5,7 @@ import { fileURLToPath } from 'url';
 import { createRequire } from 'module';
 import net from 'net';
 import { Auth } from 'msmc';
-import { synchronizeGameFiles } from './syncManager.js';
+import { synchronizeGameFiles, isStaffMember } from './syncManager.js';
 import { launchMinecraft } from './gameLauncher.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -91,6 +91,8 @@ const defaultSettings = {
   autoConnect: false,
   serverIp: '',
   serverPort: 25565,
+  // Pour les comptes staff : true = modpack staff, false = modpack joueur
+  useStaffPack: true,
   gitManifestUrl: 'https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/manifest.json'
 };
 
@@ -124,6 +126,7 @@ function sanitizeSettings(input) {
   if (typeof input.javaPath === 'string') s.javaPath = input.javaPath.trim();
   if (typeof input.jvmArgs === 'string') s.jvmArgs = input.jvmArgs.trim();
   if (typeof input.autoConnect === 'boolean') s.autoConnect = input.autoConnect;
+  if (typeof input.useStaffPack === 'boolean') s.useStaffPack = input.useStaffPack;
   if (typeof input.serverIp === 'string') s.serverIp = input.serverIp.trim();
   const port = Number(input.serverPort);
   if (Number.isInteger(port) && port > 0 && port < 65536) s.serverPort = port;
@@ -314,6 +317,31 @@ ipcMain.handle('news-get', async () => {
   }
 });
 
+// IPC : le compte connecté fait-il partie du staff ? (staff.json publié à côté du manifeste,
+// sinon liste du dernier manifeste reçu). Sert seulement à l'affichage : la synchro revérifie.
+ipcMain.handle('staff-get', async () => {
+  const profile = readProfile();
+  if (!profile) return { isStaff: false };
+  const { gitManifestUrl, gameDir } = loadSettings();
+  let staffList = null;
+
+  if (/manifest\.json(\?.*)?$/.test(gitManifestUrl || '')) {
+    try {
+      const url = gitManifestUrl.replace(/manifest\.json(\?.*)?$/, 'staff.json');
+      const res = await fetch(`${url}?cb=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(6000) });
+      if (res.ok) staffList = (await res.json())?.staff;
+    } catch (e) {
+      console.warn('Liste staff indisponible:', e.message);
+    }
+  }
+  if (!Array.isArray(staffList)) {
+    try {
+      staffList = JSON.parse(fs.readFileSync(path.join(gameDir, '.lehavre-manifest.json'), 'utf-8')).staff;
+    } catch {}
+  }
+  return { isStaff: isStaffMember(staffList, profile.uuid) };
+});
+
 // IPC : Profil utilisateur
 ipcMain.handle('auth-get-user', () => publicProfile(readProfile()));
 
@@ -432,7 +460,10 @@ ipcMain.handle('game-launch', async (_event, options = {}) => {
     }
 
     // 1. Synchronisation des mods, configs et TACZ
-    await synchronizeGameFiles(gameDir, settings.gitManifestUrl, (p) => send('sync-progress', p));
+    await synchronizeGameFiles(gameDir, settings.gitManifestUrl, (p) => send('sync-progress', p), {
+      uuid: storedUser.uuid,
+      wantStaff: settings.useStaffPack !== false
+    });
 
     // 2. Lancement de Minecraft 1.20.1 + Forge 47.4.28 (avec Java 17 auto)
     lastCrashReport = null;

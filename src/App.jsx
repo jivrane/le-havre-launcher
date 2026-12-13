@@ -22,13 +22,23 @@ export default function App() {
   const [news, setNews] = useState(null); // null = transmissions intégrées
   const [updateStatus, setUpdateStatus] = useState({ state: 'idle' });
   const [updateError, setUpdateError] = useState(null);
+  const [isStaff, setIsStaff] = useState(false);
+
+  const refreshStaff = () => {
+    window.electronAPI?.getStaffStatus()
+      .then((s) => setIsStaff(!!s?.isStaff))
+      .catch(() => setIsStaff(false));
+  };
 
   // Charger profil et paramètres au démarrage
   useEffect(() => {
     async function init() {
       if (window.electronAPI) {
         const storedUser = await window.electronAPI.getUserProfile();
-        if (storedUser) setUser(storedUser);
+        if (storedUser) {
+          setUser(storedUser);
+          refreshStaff();
+        }
 
         const loadedSettings = await window.electronAPI.getSettings();
         if (loadedSettings) setSettings(loadedSettings);
@@ -88,6 +98,7 @@ export default function App() {
       const res = await window.electronAPI.loginMicrosoft();
       if (res.success && res.profile) {
         setUser(res.profile);
+        refreshStaff();
       } else if (res.error) {
         console.warn('Erreur ou annulation auth:', res.error);
       }
@@ -107,6 +118,13 @@ export default function App() {
       await window.electronAPI.logout();
     }
     setUser(null);
+    setIsStaff(false);
+  };
+
+  const handleStaffPackChange = (useStaffPack) => {
+    const updated = { ...settings, useStaffPack };
+    setSettings(updated);
+    window.electronAPI?.saveSettings(updated);
   };
 
   const handleRamChange = (newRam) => {
@@ -261,7 +279,11 @@ export default function App() {
                 user={user} 
                 onLogin={handleLogin} 
                 onLogout={handleLogout} 
-                loading={authLoading} 
+                loading={authLoading}
+                isStaff={isStaff}
+                useStaffPack={settings?.useStaffPack !== false}
+                onStaffPackChange={handleStaffPackChange}
+                disabled={isLaunching || gameRunning}
               />
 
               <RamSlider 
