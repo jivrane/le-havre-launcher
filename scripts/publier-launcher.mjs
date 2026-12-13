@@ -54,7 +54,14 @@ try {
 
   // 3. Construction et envoi sur les Releases GitHub (installeur + latest.yml)
   console.log(`[3/4] Construction et publication de la version ${version}...`);
-  run(NPM, ['run', 'release'], { env: { ...process.env, GH_TOKEN: token } });
+  // GitHub répond parfois 422 au premier envoi (Release créée, latest.yml manquant) :
+  // un second passage complète la Release existante.
+  try {
+    run(NPM, ['run', 'release'], { env: { ...process.env, GH_TOKEN: token } });
+  } catch (firstErr) {
+    console.warn(`\nPremier envoi incomplet (${firstErr.message}), nouvelle tentative...\n`);
+    run(NPM, ['run', 'release'], { env: { ...process.env, GH_TOKEN: token } });
+  }
 
   // 4. Commit du numéro de version (s'il a changé) et envoi
   console.log('[4/4] Commit de la version...');
