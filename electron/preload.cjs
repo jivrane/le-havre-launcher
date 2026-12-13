@@ -17,6 +17,13 @@ contextBridge.exposeInMainWorld('electronAPI', {
   openGameDir: () => ipcRenderer.send('open-game-dir'),
   openCrashReport: () => ipcRenderer.invoke('open-crash-report'),
 
+  // Mise à jour automatique du launcher
+  getUpdateStatus: () => ipcRenderer.invoke('update-get-status'),
+  installUpdate: () => ipcRenderer.invoke('update-install'),
+  onUpdateStatus: (callback) => {
+    ipcRenderer.on('update-status', (_event, status) => callback(status));
+  },
+
   // Transmissions (news.json publié avec le manifeste)
   getNews: () => ipcRenderer.invoke('news-get'),
 

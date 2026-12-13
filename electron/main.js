@@ -13,15 +13,66 @@ const __dirname = path.dirname(__filename);
 
 // Interception TLS (NextDNS, antivirus, proxy d'entreprise) : on ajoute les certificats
 // racine du magasin Windows au lieu de désactiver la vérification HTTPS.
+const require = createRequire(import.meta.url);
 try {
-  createRequire(import.meta.url)('win-ca').inject('+');
+  require('win-ca').inject('+');
 } catch (e) {
   console.warn('win-ca indisponible, certificats Node par défaut utilisés:', e.message);
 }
+const { autoUpdater } = require('electron-updater');
 
 let mainWindow = null;
 let launchInProgress = false;
+let gameRunning = false;
 let lastCrashReport = null;
+// Dernier état de mise à jour du launcher, renvoyé à l'interface quand elle le demande
+let updateStatus = { state: 'idle' };
+
+// --- Mise à jour automatique du launcher (Releases GitHub, voir "publish" dans package.json) ---
+const UPDATE_CHECK_INTERVAL = 30 * 60 * 1000;
+
+function setUpdateStatus(status) {
+  updateStatus = status;
+  mainWindow?.webContents.send('update-status', status);
+}
+
+function setupAutoUpdate() {
+  // En développement (npm start), pas de mise à jour : il n'y a pas d'installation à remplacer.
+  if (!app.isPackaged) return;
+
+  autoUpdater.autoDownload = true;
+  // Si le joueur ferme le launcher sans cliquer, la mise à jour s'installe à la fermeture.
+  autoUpdater.autoInstallOnAppQuit = true;
+
+  autoUpdater.on('update-available', (info) => setUpdateStatus({ state: 'downloading', version: info.version, percent: 0 }));
+  autoUpdater.on('download-progress', (p) =>
+    setUpdateStatus({ state: 'downloading', version: updateStatus.version, percent: Math.round(p.percent || 0) })
+  );
+  autoUpdater.on('update-downloaded', (info) => setUpdateStatus({ state: 'ready', version: info.version }));
+  autoUpdater.on('error', (err) => {
+    console.warn('Mise à jour du launcher impossible:', err?.message || err);
+    // Une erreur ne bloque jamais le jeu ; on garde une mise à jour déjà prête si c'est le cas.
+    if (updateStatus.state !== 'ready') setUpdateStatus({ state: 'idle' });
+  });
+
+  const check = () => {
+    if (updateStatus.state === 'ready' || updateStatus.state === 'downloading') return;
+    autoUpdater.checkForUpdates().catch((e) => console.warn('Vérification de mise à jour échouée:', e?.message || e));
+  };
+  check();
+  setInterval(check, UPDATE_CHECK_INTERVAL);
+}
+
+ipcMain.handle('update-get-status', () => updateStatus);
+ipcMain.handle('update-install', () => {
+  if (updateStatus.state !== 'ready') return { success: false, error: 'Aucune mise à jour prête.' };
+  if (gameRunning || launchInProgress) {
+    return { success: false, error: 'Fermez Minecraft avant de redémarrer le launcher.' };
+  }
+  // Installation silencieuse puis relance automatique du launcher
+  setImmediate(() => autoUpdater.quitAndInstall(true, true));
+  return { success: true };
+});
 
 // Chemins des données de l'application
 const userDataDir = app.getPath('userData');
@@ -194,6 +245,7 @@ function createWindow() {
 // Initialisation de l'application
 app.whenReady().then(() => {
   createWindow();
+  setupAutoUpdate();
 
   app.on('activate', () => {
     if (BrowserWindow.getAllWindows().length === 0) createWindow();
@@ -398,6 +450,7 @@ ipcMain.handle('game-launch', async (_event, options = {}) => {
       (p) => send('sync-progress', p),
       ({ code, crashReport, crashed }) => {
         // STOPPED d'abord : l'interface remet son état à zéro, puis affiche l'erreur éventuelle
+        gameRunning = false;
         send('game-status', 'STOPPED');
         if (crashed) {
           lastCrashReport = crashReport;
@@ -413,6 +466,7 @@ ipcMain.handle('game-launch', async (_event, options = {}) => {
       }
     );
 
+    gameRunning = true;
     send('game-status', 'RUNNING');
     return { success: true };
   } catch (err) {

@@ -7,7 +7,7 @@ import RamSlider from './components/RamSlider';
 import LaunchDeck from './components/LaunchDeck';
 import NewsTransmissions from './components/NewsTransmissions';
 import SettingsModal from './components/SettingsModal';
-import { Terminal, Shield, Crosshair, Settings as SettingsIcon, MessageSquare } from 'lucide-react';
+import { Terminal, Shield, Crosshair, Settings as SettingsIcon, MessageSquare, Download } from 'lucide-react';
 
 export default function App() {
   const [user, setUser] = useState(null);
@@ -20,6 +20,8 @@ export default function App() {
   const [gameRunning, setGameRunning] = useState(false);
   const [activeTab, setActiveTab] = useState('console'); // 'console' | 'survival-guide'
   const [news, setNews] = useState(null); // null = transmissions intégrées
+  const [updateStatus, setUpdateStatus] = useState({ state: 'idle' });
+  const [updateError, setUpdateError] = useState(null);
 
   // Charger profil et paramètres au démarrage
   useEffect(() => {
@@ -33,6 +35,10 @@ export default function App() {
 
         // Ping initial du serveur
         refreshServer(loadedSettings);
+
+        // Mise à jour automatique du launcher
+        window.electronAPI.onUpdateStatus(setUpdateStatus);
+        window.electronAPI.getUpdateStatus().then((s) => s && setUpdateStatus(s)).catch(() => {});
 
         // Transmissions publiées en ligne (repli : liste intégrée)
         window.electronAPI.getNews().then((items) => {
@@ -119,6 +125,12 @@ export default function App() {
     refreshServer(newSettings);
   };
 
+  const handleInstallUpdate = async () => {
+    setUpdateError(null);
+    const res = await window.electronAPI?.installUpdate();
+    if (res && !res.success) setUpdateError(res.error);
+  };
+
   const handleOpenFolder = () => {
     if (window.electronAPI) {
       window.electronAPI.openGameDir();
@@ -200,6 +212,33 @@ export default function App() {
           </button>
         </div>
       </div>
+
+      {/* Bandeau de mise à jour du launcher */}
+      {(updateStatus.state === 'downloading' || updateStatus.state === 'ready') && (
+        <div className="z-20 relative px-4 py-2 bg-emerald-950/80 border-b border-emerald-700/60 flex items-center justify-between text-xs font-mono-tech text-emerald-300">
+          <span className="flex items-center space-x-2">
+            <Download className="w-3.5 h-3.5 shrink-0" />
+            {updateStatus.state === 'downloading' ? (
+              <span>Téléchargement de la mise à jour {updateStatus.version} du launcher... {updateStatus.percent ?? 0}%</span>
+            ) : (
+              <span>
+                Mise à jour {updateStatus.version} prête. Elle s'installera à la fermeture du launcher, ou maintenant :
+                {updateError && <span className="text-red-300 ml-2">{updateError}</span>}
+              </span>
+            )}
+          </span>
+          {updateStatus.state === 'ready' && (
+            <button
+              onClick={handleInstallUpdate}
+              disabled={gameRunning || isLaunching}
+              className="ml-3 px-3 py-1 rounded bg-emerald-500 hover:bg-emerald-400 disabled:bg-gray-700 disabled:text-gray-400 text-black font-stencil font-bold whitespace-nowrap"
+              title={gameRunning ? 'Fermez Minecraft avant de redémarrer' : ''}
+            >
+              REDÉMARRER ET METTRE À JOUR
+            </button>
+          )}
+        </div>
+      )}
 
       {/* Contenu principal */}
       <div className="flex-1 p-5 overflow-hidden z-20 relative">
