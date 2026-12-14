@@ -3,7 +3,12 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-13T20:42:14.862Z",
+  "generatedAt": "2026-12-14T15:53:31.685Z",
+  "staff": [
+    "49472cd6caab40138f4ca7df956cbaf4",
+    "468ce3a9843b4d4b83d44b07df342b24",
+    "1de7aa9d16da463f8d34464cdad26bbb"
+  ],
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
@@ -726,6 +731,12 @@
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/armoire.json"
     },
     {
+      "path": "config/lehavre/bucheronnage.json",
+      "size": 504,
+      "sha1": "baf483fe8d0877e1d0ab364235284c298d71862c",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/bucheronnage.json"
+    },
+    {
       "path": "config/lehavre/fonderie.json",
       "size": 4846,
       "sha1": "cd2c3e7ffc237659786f1b08857b1b2f8eb9d4f6",
@@ -751,8 +762,8 @@
     },
     {
       "path": "config/lehavre/recolte_naturelle.json",
-      "size": 2725,
-      "sha1": "b1a8d37710bb6d6fd0a02c5d8037d2499a173e33",
+      "size": 3,
+      "sha1": "cd0d4cc32346750408f7d4f5e78ec9a6e5b79a0d",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/recolte_naturelle.json"
     },
     {
@@ -1495,8 +1506,8 @@
     },
     {
       "path": "mods/lehavre-1.0.0.jar",
-      "size": 1254247,
-      "sha1": "7c86005fc12556626c21b6633c7ce86430b4067f",
+      "size": 1266273,
+      "sha1": "3f77997a3fd8fd9f7de8d9c2c661dc992448374a",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {
@@ -47452,6 +47463,20 @@
       "size": 385,
       "sha1": "9ba143d7ef7603a01acff27d11b8b04610e9d5d2",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/tacz_default_gun/README.txt"
+    }
+  ],
+  "staffFiles": [
+    {
+      "path": "mods/freecam-forge-1.2.1+1.20.jar",
+      "size": 75389,
+      "sha1": "e4224b56750a1fe3956ae73a65f4470be3e0df3b",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack-staff/mods/freecam-forge-1.2.1%2B1.20.jar"
+    },
+    {
+      "path": "mods/journeymap-1.20.1-5.10.3-forge.jar",
+      "size": 7160405,
+      "sha1": "d0bbe7c23049892b154b6417904dd027fb53a37a",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack-staff/mods/journeymap-1.20.1-5.10.3-forge.jar"
     }
   ]
 }

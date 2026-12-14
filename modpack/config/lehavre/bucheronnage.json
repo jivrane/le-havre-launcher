@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "bloquerCasseSansHache": true,
+  "cooldownTicks": 16,
+  "hitsToChop": 5,
+  "respawnCheckSeconds": 5,
+  "respawnChance": 0.003,
+  "leafRadius": 4,
+  "durabilityChance": 0.5,
+  "durabilityDamage": 1,
+  "logMin": 1,
+  "logMax": 2,
+  "xp": 0,
+  "tags": ["minecraft:logs"],
+  "bonusHaches": {
+    "lehavre:hache_fer": 1,
+    "lehavre:hache_acier": 2,
+    "lehavre:hache_acier_renforce": 3
+  },
+  "extraDrops": [
+    { "id": "minecraft:stick", "chance": 0.35, "min": 1, "max": 2 }
+  ]
+}
