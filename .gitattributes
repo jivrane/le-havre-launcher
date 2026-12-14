@@ -1,0 +1,5 @@
+# Fichiers du modpack : octets identiques au manifeste (pas de conversion CRLF/LF)
+modpack/** -text
+modpack-staff/** -text
+manifest.json -text
+
