@@ -21,4 +21,21 @@ ServerEvents.recipes(event => {
         'lrtactical:consumable/vaseline',
         'zmodfood:antiradcraft'
     ].forEach(id => event.remove({ id: id }))
+
+    // Les lingots ne sortent que de la Fonderie (4 minerais bruts = 1 lingot) :
+    // plus de fonte des minerais au four / haut fourneau.
+    ;[
+        'minecraft:iron_ingot',
+        'minecraft:copper_ingot',
+        'minecraft:gold_ingot',
+        'zombie_extreme:ignotlead',
+        'zombie_extreme:ignot_tin',
+        'zombie_extreme:ignot_aluminum',
+        'zombie_extreme:ignotsteel'
+    ].forEach(lingot => {
+        event.remove({ type: 'minecraft:smelting', output: lingot })
+        event.remove({ type: 'minecraft:blasting', output: lingot })
+    })
+    // L'acier ne vient que de la Fonderie (4 fer + 1 charbon) : plus d'acier « infecté » à l'acide.
+    event.remove({ id: 'zombie_extreme:ignot_infected_steel_acid' })
 })

@@ -1,4 +1,5 @@
 {
+  "_aide": "Récolte au clic droit (sans casser le bloc). outil : pioche (défaut), pelle, hache, houe, cisailles, main. replaceWith : bloc laissé à la place (\"garder\" = le bloc reste mais le point est épuisé ; \"minecraft:air\" = disparaît ; vide = roche selon le minerai). respawnChance : chance de réapparition toutes les respawnCheckSeconds (0 = valeur générale). hits : coups nécessaires.",
   "enabled": true,
   "cooldownTicks": 20,
   "hitsToMine": 5,
@@ -23,10 +24,10 @@
       "label": "§eOr",
       "blocks": ["minecraft:gold_ore", "minecraft:deepslate_gold_ore"],
       "tags": ["minecraft:gold_ores", "forge:ores/gold"],
-      "hits": 5,
+      "hits": 6,
       "xp": 3,
       "drops": [
-        { "id": "minecraft:raw_gold", "chance": 1.0, "min": 2, "max": 3, "name": "Minerai d'Or Brut", "color": "#FFD84A", "desc": "§7Bloc de roche aurifère, à fondre pour en tirer des lingots." },
+        { "id": "minecraft:raw_gold", "chance": 1.0, "min": 1, "max": 3, "name": "Minerai d'Or Brut", "color": "#FFD84A", "desc": "§7Bloc de roche aurifère, à fondre pour en tirer des lingots." },
         { "id": "minecraft:gold_nugget", "chance": 0.5, "min": 1, "max": 3, "name": "Pépites d'Or", "color": "#F5C542", "desc": "§7Petits éclats d'or récupérés dans la gangue." }
       ]
     },
@@ -37,7 +38,7 @@
       "hits": 5,
       "xp": 2,
       "drops": [
-        { "id": "minecraft:raw_iron", "chance": 1.0, "min": 2, "max": 4, "name": "Minerai de Fer Brut", "color": "#D9C2AE", "desc": "§7Roche ferreuse lourde, à fondre pour en tirer des lingots." },
+        { "id": "minecraft:raw_iron", "chance": 1.0, "min": 2, "max": 3, "name": "Minerai de Fer Brut", "color": "#D9C2AE", "desc": "§7Roche ferreuse lourde, à fondre pour en tirer des lingots." },
         { "id": "minecraft:iron_nugget", "chance": 0.5, "min": 1, "max": 4, "name": "Éclats de Fer", "color": "#C8C8C8", "desc": "§7Fragments de fer détachés au coup de pioche." }
       ]
     },
@@ -45,7 +46,7 @@
       "label": "§cCuivre",
       "blocks": ["minecraft:copper_ore", "minecraft:deepslate_copper_ore"],
       "tags": ["minecraft:copper_ores", "forge:ores/copper"],
-      "hits": 5,
+      "hits": 4,
       "xp": 1,
       "drops": [
         { "id": "minecraft:raw_copper", "chance": 1.0, "min": 2, "max": 4, "name": "Minerai de Cuivre Brut", "color": "#E07A4F", "desc": "§7Roche cuivrée aux reflets orangés, à fondre en lingots." }
@@ -55,10 +56,171 @@
       "label": "§8Charbon",
       "blocks": ["minecraft:coal_ore", "minecraft:deepslate_coal_ore"],
       "tags": ["minecraft:coal_ores", "forge:ores/coal"],
-      "hits": 5,
+      "hits": 4,
       "xp": 1,
       "drops": [
-        { "id": "minecraft:coal", "chance": 1.0, "min": 2, "max": 5, "name": "Charbon de Mine", "color": "#9A9A9A", "desc": "§7Combustible noir et friable, extrait des veines profondes." }
+        { "id": "minecraft:coal", "chance": 1.0, "min": 2, "max": 4, "name": "Charbon de Mine", "color": "#9A9A9A", "desc": "§7Combustible noir et friable, extrait des veines profondes." }
+      ]
+    },
+    {
+      "label": "§fÉtain",
+      "blocks": ["zombie_extreme:ore_tin", "zombie_extreme:deepslate_tin"],
+      "tags": [],
+      "hits": 5,
+      "xp": 2,
+      "drops": [
+        { "id": "zombie_extreme:raw_tin", "chance": 1.0, "min": 2, "max": 3, "name": "Minerai d'Étain Brut", "color": "#D8DCE0", "desc": "§7Cassitérite grise, à fondre en lingots d'étain (bronze)." }
+      ]
+    },
+    {
+      "label": "§8Plomb",
+      "blocks": ["zombie_extreme:ore_lead", "zombie_extreme:deepslate_lead"],
+      "tags": [],
+      "hits": 6,
+      "xp": 2,
+      "drops": [
+        { "id": "zombie_extreme:raw_lead", "chance": 1.0, "min": 2, "max": 3, "name": "Minerai de Plomb Brut", "color": "#7C8494", "desc": "§7Galène lourde et terne, à fondre en lingots de plomb." }
+      ]
+    },
+    {
+      "label": "§bAluminium",
+      "blocks": ["zombie_extreme:ore_aluminum", "zombie_extreme:deepslate_aluminum"],
+      "tags": [],
+      "hits": 5,
+      "xp": 2,
+      "drops": [
+        { "id": "zombie_extreme:raw_aluminum", "chance": 1.0, "min": 2, "max": 3, "name": "Bauxite", "color": "#C9D6E0", "desc": "§7Roche alumineuse rougeâtre, à fondre en lingots d'aluminium." }
+      ]
+    },
+    {
+      "label": "§eSoufre",
+      "blocks": ["survival_instinct:sulfur_ore", "survival_instinct:deepslate_sulfur_ore"],
+      "tags": [],
+      "hits": 4,
+      "xp": 1,
+      "drops": [
+        { "id": "survival_instinct:sulfur", "chance": 1.0, "min": 2, "max": 4, "name": "Soufre Brut", "color": "#E8D44D", "desc": "§7Cristaux jaunes à l'odeur âcre : poudre noire et acide." }
+      ]
+    },
+    {
+      "label": "§4Débris Antiques",
+      "blocks": ["minecraft:ancient_debris"],
+      "tags": [],
+      "hits": 10,
+      "xp": 5,
+      "replaceWith": "minecraft:netherrack",
+      "respawnChance": 0.001,
+      "drops": [
+        { "id": "minecraft:netherite_scrap", "chance": 1.0, "min": 1, "max": 1, "name": "Fragment de Netherite", "color": "#6B4E4E", "desc": "§7Alliage ancien ultra-dense, base de la netherite." }
+      ]
+    },
+    {
+      "label": "§6Sable",
+      "outil": "pelle",
+      "origine": "§8⚒ Pelleté sur les rivages du Havre",
+      "blocks": ["minecraft:sand", "minecraft:red_sand"],
+      "tags": [],
+      "hits": 3,
+      "xp": 0,
+      "replaceWith": "garder",
+      "respawnChance": 0.02,
+      "drops": [
+        { "id": "minecraft:sand", "chance": 1.0, "min": 2, "max": 4 }
+      ]
+    },
+    {
+      "label": "§8Sable Bitumineux",
+      "outil": "pelle",
+      "origine": "§8⚒ Pelleté dans les gisements de schiste",
+      "blocks": ["zombie_extreme:oil_shale_sand"],
+      "tags": [],
+      "hits": 4,
+      "xp": 1,
+      "replaceWith": "minecraft:sand",
+      "respawnChance": 0.004,
+      "drops": [
+        { "id": "zombie_extreme:oil_shale", "chance": 1.0, "min": 1, "max": 3 }
+      ]
+    },
+    {
+      "label": "§8Terre Bitumineuse",
+      "outil": "pelle",
+      "origine": "§8⚒ Pelleté dans les gisements de schiste",
+      "blocks": ["zombie_extreme:burning_land_oil_shale"],
+      "tags": [],
+      "hits": 4,
+      "xp": 1,
+      "replaceWith": "garder",
+      "respawnChance": 0.004,
+      "drops": [
+        { "id": "zombie_extreme:oil_shale", "chance": 1.0, "min": 1, "max": 2 }
+      ]
+    },
+    {
+      "label": "§7Argile",
+      "outil": "pelle",
+      "origine": "§8⚒ Extraite des berges du Havre",
+      "blocks": ["minecraft:clay"],
+      "tags": [],
+      "hits": 3,
+      "xp": 0,
+      "replaceWith": "garder",
+      "respawnChance": 0.01,
+      "drops": [
+        { "id": "minecraft:clay_ball", "chance": 1.0, "min": 2, "max": 4 }
+      ]
+    },
+    {
+      "label": "§cCoquelicot",
+      "outil": "main",
+      "blocks": ["minecraft:poppy"],
+      "tags": [],
+      "hits": 1,
+      "xp": 0,
+      "replaceWith": "minecraft:air",
+      "respawnChance": 0.015,
+      "drops": [
+        { "id": "minecraft:poppy", "chance": 1.0, "min": 1, "max": 2 }
+      ]
+    },
+    {
+      "label": "§ePissenlit",
+      "outil": "main",
+      "blocks": ["minecraft:dandelion"],
+      "tags": [],
+      "hits": 1,
+      "xp": 0,
+      "replaceWith": "minecraft:air",
+      "respawnChance": 0.015,
+      "drops": [
+        { "id": "minecraft:dandelion", "chance": 1.0, "min": 1, "max": 2 }
+      ]
+    },
+    {
+      "label": "§aHerbes Sauvages",
+      "outil": "cisailles",
+      "blocks": ["minecraft:grass", "minecraft:fern"],
+      "tags": [],
+      "hits": 2,
+      "xp": 0,
+      "replaceWith": "minecraft:air",
+      "respawnChance": 0.02,
+      "drops": [
+        { "id": "minecraft:string", "chance": 0.5, "min": 1, "max": 1 },
+        { "id": "minecraft:wheat_seeds", "chance": 0.3, "min": 1, "max": 2 }
+      ]
+    },
+    {
+      "label": "§fToile d'Araignée",
+      "outil": "cisailles",
+      "blocks": ["minecraft:cobweb"],
+      "tags": [],
+      "hits": 2,
+      "xp": 0,
+      "replaceWith": "minecraft:air",
+      "respawnChance": 0.005,
+      "drops": [
+        { "id": "minecraft:string", "chance": 1.0, "min": 2, "max": 4 }
       ]
     }
   ]

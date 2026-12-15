@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-15T19:58:38.297Z",
+  "generatedAt": "2026-12-15T21:13:34.981Z",
   "staff": [
     "49472cd6caab40138f4ca7df956cbaf4",
     "468ce3a9843b4d4b83d44b07df342b24",
@@ -108,8 +108,8 @@
     },
     {
       "path": "config/badmobs-common.toml",
-      "size": 105366,
-      "sha1": "f54ac661e206d118c27af51098106d90ddeef0d5",
+      "size": 106716,
+      "sha1": "2b644fc3d104f645195488a73a25879eda26899a",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/badmobs-common.toml"
     },
     {
@@ -726,8 +726,8 @@
     },
     {
       "path": "config/lehavre/armoire.json",
-      "size": 8780,
-      "sha1": "4ab52a875898c0adef187a27c9a82dfc1de5ab25",
+      "size": 5175,
+      "sha1": "6dc7c9d23c298ca34deff5ebd610575f3f9f405b",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/armoire.json"
     },
     {
@@ -738,20 +738,20 @@
     },
     {
       "path": "config/lehavre/fonderie.json",
-      "size": 4846,
-      "sha1": "cd2c3e7ffc237659786f1b08857b1b2f8eb9d4f6",
+      "size": 18187,
+      "sha1": "e605ed2e6b3db3737d03b80009d1ca8de9733f76",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/fonderie.json"
     },
     {
       "path": "config/lehavre/laboratoire.json",
-      "size": 15248,
-      "sha1": "3fd5d19fc6b665ee6f3e5fb1b250439c9142694d",
+      "size": 21462,
+      "sha1": "50a7f5ca8ad325cabcab9eb8da1c442492bca0e9",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/laboratoire.json"
     },
     {
       "path": "config/lehavre/minage.json",
-      "size": 2671,
-      "sha1": "6076b322d71e384493b1c1957f609c063dc028c2",
+      "size": 8114,
+      "sha1": "8f3526fdf079330f38fcd21f346440e5798efc18",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/minage.json"
     },
     {
@@ -768,8 +768,8 @@
     },
     {
       "path": "config/lehavre/recolte_zones.json",
-      "size": 3571,
-      "sha1": "71b8c6e2f99e3d32676a775a62a144e790ae2c34",
+      "size": 2473,
+      "sha1": "3b57fdd723d19c6123d2bda8e210a007f6c59d45",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/recolte_zones.json"
     },
     {
@@ -786,14 +786,14 @@
     },
     {
       "path": "config/lehavre/table_armure.json",
-      "size": 46081,
-      "sha1": "fc8be2d0845dfebf5a09e6f263a7cebfb7592959",
+      "size": 67593,
+      "sha1": "a075b30b8349bd699f8cfb62c830e2175463de2f",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/table_armure.json"
     },
     {
       "path": "config/lehavre/table_medecine.json",
-      "size": 22041,
-      "sha1": "60e04f7800605e8185242b5cf69d5d69117dd1b4",
+      "size": 48313,
+      "sha1": "af947fafe87672e2d025cacaec41b53fbb89c0a9",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/table_medecine.json"
     },
     {
@@ -1140,8 +1140,8 @@
     },
     {
       "path": "kubejs/server_scripts/recettes_custom.js",
-      "size": 1237,
-      "sha1": "0956fe82c7513d69d6459ecced0f774245c1104a",
+      "size": 1977,
+      "sha1": "2124c7934145ce5a6cb5251741ed453be2bccd6a",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/recettes_custom.js"
     },
     {
@@ -1506,8 +1506,8 @@
     },
     {
       "path": "mods/lehavre-1.0.0.jar",
-      "size": 1266273,
-      "sha1": "3f77997a3fd8fd9f7de8d9c2c661dc992448374a",
+      "size": 1703165,
+      "sha1": "a145a776e81b70acafd90c34a17c0befd7d13352",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {
