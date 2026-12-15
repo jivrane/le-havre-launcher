@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-14T15:53:31.685Z",
+  "generatedAt": "2026-12-15T19:58:38.297Z",
   "staff": [
     "49472cd6caab40138f4ca7df956cbaf4",
     "468ce3a9843b4d4b83d44b07df342b24",
@@ -1140,8 +1140,8 @@
     },
     {
       "path": "kubejs/server_scripts/recettes_custom.js",
-      "size": 1281,
-      "sha1": "70fe4a8e9d73babdc52dae208b7a6040e932db35",
+      "size": 1237,
+      "sha1": "0956fe82c7513d69d6459ecced0f774245c1104a",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/recettes_custom.js"
     },
     {
@@ -1689,6 +1689,12 @@
       "size": 599911,
       "sha1": "60137bb03fe7dec06dad5ad88d729e993c619df4",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/supermartijn642corelib-1.1.26a-forge-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/survival_instinct-1.0.2-forge-1.20.1.jar",
+      "size": 2136620,
+      "sha1": "a2dbab6aded299d7304ee93634ec38dd08df059b",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/survival_instinct-1.0.2-forge-1.20.1.jar"
     },
     {
       "path": "mods/tacz-1.20.1-1.1.8-hotfix2.jar",
