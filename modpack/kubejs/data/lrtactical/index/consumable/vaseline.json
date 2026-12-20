@@ -1,0 +1,25 @@
+{
+    "name":  "item.lrtactical.vaseline",
+    "tooltip":  "item.lrtactical.vaseline.desc",
+    "base_item":  "lrtactical:consumable",
+    "data":  {
+                 "use_duration":  57,
+                 "cooldown":  60,
+                 "cooldown_category":  "lrtactical:medical",
+                 "stack_size":  1,
+                 "durability_damage":  1,
+                 "draw_time":  14,
+                 "put_away_time":  13,
+                 "use_mode":  "toggle",
+                 "heal":  1,
+                 "max_durability":  6,
+                 "effects":  [
+                                 {
+                                     "amplifier":  0,
+                                     "duration":  400,
+                                     "chance":  1,
+                                     "id":  "minecraft:absorption"
+                                 }
+                             ]
+             }
+}

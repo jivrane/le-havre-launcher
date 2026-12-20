@@ -403,10 +403,10 @@
                           "slot":  15,
                           "tier":  2,
                           "item":  "medicalmod:syringe",
-                          "nbt":  "{AntiOverdose:1,Enchantments:[{id:\"minecraft:unbreaking\",lvl:1s}],HideFlags:1,display:{Name:'{\"text\":\"Auto-Injecteur de Naloxone (Anti-Overdose)\",\"color\":\"aqua\",\"bold\":true,\"italic\":false}',Lore:['{\"text\":\"Médicament spécial d\\'urgence.\",\"color\":\"gray\",\"italic\":false}','{\"text\":\"Stoppe immédiatement une overdose et purge la toxicité.\",\"color\":\"green\",\"italic\":false}','{\"text\":\"Clic droit (ou Shift+Clic sur un joueur) pour injecter.\",\"color\":\"yellow\",\"italic\":false}']}}",
+                          "nbt":  "{AntiOverdose:1,Enchantments:[{id:\"minecraft:unbreaking\",lvl:1s}],HideFlags:1,display:{Name:'{\"text\":\"Auto-Injecteur de Naloxone (Anti-Overdose)\",\"color\":\"aqua\",\"bold\":true,\"italic\":false}',Lore:['{\"text\":\"Médicament spécial d\\'urgence.\",\"color\":\"gray\",\"italic\":false}','{\"text\":\"Stoppe l\\'overdose et retire 50 % de la toxicité.\",\"color\":\"green\",\"italic\":false}','{\"text\":\"Effet secondaire : immobilise le patient 2 min 30.\",\"color\":\"red\",\"italic\":false}','{\"text\":\"Clic droit (ou Shift+Clic sur un joueur) pour injecter.\",\"color\":\"yellow\",\"italic\":false}']}}",
                           "count":  1,
                           "name":  "§b§lAuto-Injecteur de Naloxone",
-                          "desc":  "§7Antagoniste des opioïdes dérivé du pavot : stoppe une overdose.",
+                          "desc":  "§7Antagoniste des opioïdes dérivé du pavot : stoppe une overdose, retire 50 % de la toxicité mais paralyse 2 min 30.",
                           "costs":  [
                                         {
                                             "id":  "medicalmod:syringe",

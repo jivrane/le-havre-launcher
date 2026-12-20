@@ -1,0 +1,20 @@
+{
+    "name":  "item.lrtactical.cms",
+    "tooltip":  "item.lrtactical.cms.desc",
+    "base_item":  "lrtactical:consumable",
+    "data":  {
+                 "use_duration":  259,
+                 "cooldown":  100,
+                 "cooldown_category":  "lrtactical:medical",
+                 "stack_size":  1,
+                 "durability_damage":  1,
+                 "draw_time":  15,
+                 "put_away_time":  10,
+                 "use_mode":  "toggle",
+                 "heal":  12,
+                 "remove_effects":  [
+                                        "@harmful"
+                                    ],
+                 "max_durability":  3
+             }
+}

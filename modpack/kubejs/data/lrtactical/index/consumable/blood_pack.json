@@ -1,0 +1,30 @@
+{
+    "name":  "item.lrtactical.blood_pack",
+    "tooltip":  "item.lrtactical.blood_pack.desc",
+    "base_item":  "lrtactical:consumable",
+    "data":  {
+                 "use_duration":  93,
+                 "cooldown":  80,
+                 "cooldown_category":  "lrtactical:medical",
+                 "stack_size":  2,
+                 "max_durability":  0,
+                 "durability_damage":  1,
+                 "draw_time":  5,
+                 "put_away_time":  8,
+                 "food":  4,
+                 "saturation":  0.6,
+                 "use_mode":  "toggle",
+                 "heal":  10,
+                 "remove_effects":  [
+                                        "@harmful"
+                                    ],
+                 "effects":  [
+                                 {
+                                     "amplifier":  0,
+                                     "duration":  200,
+                                     "chance":  1,
+                                     "id":  "minecraft:regeneration"
+                                 }
+                             ]
+             }
+}

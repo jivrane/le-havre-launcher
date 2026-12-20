@@ -4,7 +4,6 @@
                   "minecraft:coal":  8,
                   "minecraft:charcoal":  8,
                   "minecraft:coal_block":  80,
-                  "minecraft:blaze_rod":  12,
                   "minecraft:lava_bucket":  100
               },
     "recipes":  [

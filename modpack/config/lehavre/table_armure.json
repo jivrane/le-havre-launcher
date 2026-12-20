@@ -71,49 +71,49 @@
   "equilibrage": {
     "1": {
       "armure": [
-        2,
-        4,
-        3,
-        1
+        2.0,
+        4.0,
+        3.0,
+        1.0
       ],
       "robustesse": [
-        0,
-        0,
-        0,
-        0
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ],
       "recul": [
-        0,
-        0,
-        0,
-        0
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ],
       "resistance": [
-        0,
-        0,
-        0,
-        0
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ],
       "durabilite": 600
     },
     "2": {
       "armure": [
-        2,
-        6,
-        4,
-        2
+        2.0,
+        6.0,
+        4.0,
+        2.0
       ],
       "robustesse": [
-        0,
-        1,
-        1,
-        0
+        0.0,
+        1.0,
+        1.0,
+        0.0
       ],
       "recul": [
-        0,
-        0,
-        0,
-        0
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ],
       "resistance": [
         0.01,
@@ -125,22 +125,22 @@
     },
     "3": {
       "armure": [
-        3,
-        6,
-        5,
-        3
+        3.0,
+        6.0,
+        5.0,
+        3.0
       ],
       "robustesse": [
-        1,
-        1,
-        1,
-        1
+        1.0,
+        1.0,
+        1.0,
+        1.0
       ],
       "recul": [
-        0,
-        0,
-        0,
-        0
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ],
       "resistance": [
         0.02,
@@ -152,16 +152,16 @@
     },
     "4": {
       "armure": [
-        3,
-        8,
-        6,
-        3
+        3.0,
+        8.0,
+        6.0,
+        3.0
       ],
       "robustesse": [
-        1,
-        2,
-        2,
-        1
+        1.0,
+        2.0,
+        2.0,
+        1.0
       ],
       "recul": [
         0.025,
@@ -179,16 +179,16 @@
     },
     "5": {
       "armure": [
-        4,
-        9,
-        7,
-        4
+        4.0,
+        9.0,
+        7.0,
+        4.0
       ],
       "robustesse": [
-        2,
-        2,
-        2,
-        2
+        2.0,
+        2.0,
+        2.0,
+        2.0
       ],
       "recul": [
         0.05,
@@ -220,16 +220,16 @@
   "equilibrageTenue": {
     "lrarmor:medical": {
       "armure": [
-        4,
-        8,
-        6,
-        4
+        4.0,
+        8.0,
+        6.0,
+        4.0
       ],
       "robustesse": [
-        2,
-        2,
-        2,
-        1
+        2.0,
+        2.0,
+        2.0,
+        1.0
       ],
       "recul": [
         0.04,
@@ -247,392 +247,10 @@
     }
   },
   "armures": {
-    "lrarmor:joker_armed_helmet": {
-      "tier": 0,
-      "nom": "\"Joker\" Armored Helmet",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "lrarmor:atf_helmet": {
-      "tier": 0,
-      "nom": "Casquette de service",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:sniper_chestplate": {
-      "tier": 4,
-      "nom": "Veste de faucheur",
-      "protection": "torse | armure 8 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
-      "recette": [
-        {
-          "id": "zombie_extreme:steel_plate",
-          "count": 2,
-          "nom": "Plaque d'acier"
-        },
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 4,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 10,
-          "nom": "Tissu"
-        },
-        {
-          "id": "minecraft:string",
-          "count": 8,
-          "nom": "Fil"
-        }
-      ]
-    },
-    "lrarmor:fbi_leggings": {
-      "tier": 0,
-      "nom": "Green Combat Pants",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:atf_vest_leggings": {
-      "tier": 0,
-      "nom": "Treillis d'artilleur",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:joker_armed_boots": {
-      "tier": 0,
-      "nom": "\"Joker\" Combat Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:fbi_chestplate": {
-      "tier": 0,
-      "nom": "FBI Jacket",
-      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
-    },
-    "lrarmor:irs_leggings": {
-      "tier": 0,
-      "nom": "Pantalon",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:medical_leggings": {
-      "tier": 5,
-      "nom": "MEDICAL-LEGS",
-      "protection": "jambes | armure 6 | robustesse 2 | recul 0.04 | score 12.4 | tier proposé 4",
-      "recette": [
-        {
-          "id": "zombie_extreme:steel_plate",
-          "count": 2,
-          "nom": "Plaque d'acier"
-        },
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 4,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 8,
-          "nom": "Tissu"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 2,
-          "nom": "Caoutchouc"
-        }
-      ]
-    },
-    "lrarmor:joker_helmet": {
-      "tier": 0,
-      "nom": "\"Joker\" Headgear",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:chemical_protective_chestplate": {
-      "tier": 0,
-      "nom": "Veste de protection NRBC",
-      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
-    },
-    "lrarmor:dea_armed_boots": {
-      "tier": 1,
-      "nom": "Black Combat Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1",
-      "recette": [
-        {
-          "id": "minecraft:leather",
-          "count": 6,
-          "nom": "Cuir"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 2,
-          "nom": "Caoutchouc"
-        },
-        {
-          "id": "minecraft:string",
-          "count": 2,
-          "nom": "Fil"
-        }
-      ]
-    },
-    "lrarmor:dea_chestplate": {
-      "tier": 0,
-      "nom": "DEA Jacket",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "lrarmor:fbi_armed_helmet": {
-      "tier": 0,
-      "nom": "Casque de mercenaire",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "lrarmor:chemical_protective_helmet": {
-      "tier": 0,
-      "nom": "Masque de protection NRBC",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:fbi_armed_leggings": {
-      "tier": 0,
-      "nom": "Treillis de mercenaire",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:joker_armed_chestplate": {
-      "tier": 0,
-      "nom": "\"Joker\" Armored Chest",
-      "protection": "torse | armure 5 | robustesse 0 | recul 0 | score 6.25 | tier proposé 2"
-    },
-    "lrarmor:chemical_protective_leggings": {
-      "tier": 0,
-      "nom": "Pantalon de protection NRBC",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:dea_armed_helmet": {
-      "tier": 1,
-      "nom": "Black Tactical Helmet",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2",
-      "recette": [
-        {
-          "id": "minecraft:iron_ingot",
-          "count": 4,
-          "nom": "Lingot de fer"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 4,
-          "nom": "Cuir"
-        },
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 2,
-          "nom": "Tissu"
-        }
-      ]
-    },
-    "lrarmor:attacker_leggings": {
-      "tier": 4,
-      "nom": "Treillis légionnaire",
-      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
-      "recette": [
-        {
-          "id": "zombie_extreme:steel_plate",
-          "count": 2,
-          "nom": "Plaque d'acier"
-        },
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 4,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 6,
-          "nom": "Cuir"
-        }
-      ]
-    },
-    "lrarmor:armored_chemical_leggings": {
-      "tier": 3,
-      "nom": "Pantalon renforcé NRBC",
-      "protection": "jambes | armure 5 | robustesse 1 | recul 0 | score 9.333 | tier proposé 3",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 2,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 8,
-          "nom": "Caoutchouc"
-        },
-        {
-          "id": "zombie_extreme:plastic",
-          "count": 4,
-          "nom": "Plastique"
-        }
-      ]
-    },
-    "lrarmor:joker_leggings": {
-      "tier": 0,
-      "nom": "\"Joker\" Pants",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:dea_armed_chestplate": {
-      "tier": 1,
-      "nom": "DEA Chest",
-      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2",
-      "recette": [
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 8,
-          "nom": "Tissu"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 6,
-          "nom": "Cuir"
-        },
-        {
-          "id": "minecraft:string",
-          "count": 4,
-          "nom": "Fil"
-        }
-      ]
-    },
-    "lrarmor:attacker_chestplate": {
-      "tier": 4,
-      "nom": "Cuirasse légionnaire",
-      "protection": "torse | armure 8 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
-      "recette": [
-        {
-          "id": "zombie_extreme:steel_plate",
-          "count": 4,
-          "nom": "Plaque d'acier"
-        },
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 4,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 6,
-          "nom": "Cuir"
-        }
-      ]
-    },
-    "lrarmor:sniper_boots": {
-      "tier": 4,
-      "nom": "Bottes de Faucheur",
-      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 4,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 6,
-          "nom": "Cuir"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 4,
-          "nom": "Caoutchouc"
-        }
-      ]
-    },
-    "lrarmor:dea_leggings": {
-      "tier": 0,
-      "nom": "Green Pants",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:fbi_armed_chestplate": {
-      "tier": 0,
-      "nom": "Plastron de de mercenaire",
-      "protection": "torse | armure 7 | robustesse 3 | recul 0 | score 11.75 | tier proposé 4"
-    },
-    "lrarmor:armored_chemical_boots": {
-      "tier": 3,
-      "nom": "Bottes renforcées NRBC",
-      "protection": "pieds | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 2,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 6,
-          "nom": "Caoutchouc"
-        },
-        {
-          "id": "zombie_extreme:plastic",
-          "count": 2,
-          "nom": "Plastique"
-        }
-      ]
-    },
-    "lrarmor:chemical_protective_boots": {
-      "tier": 0,
-      "nom": "Bottes de protection NRBC",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
     "lrarmor:fbi_helmet": {
       "tier": 0,
       "nom": "FBI Cap",
       "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:fbi_armed_boots": {
-      "tier": 0,
-      "nom": "Bottes de mercenaire",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:armored_chemical_helmet": {
-      "tier": 3,
-      "nom": "Masque renforcé NRBC",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 2,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "zombie_extreme:filter",
-          "count": 4,
-          "nom": "Cartouche filtrante"
-        },
-        {
-          "id": "zombie_extreme:plastic",
-          "count": 4,
-          "nom": "Plastique"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 4,
-          "nom": "Caoutchouc"
-        }
-      ]
-    },
-    "lrarmor:atf_boots": {
-      "tier": 0,
-      "nom": "Chaussures de service",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:atf_vest_helmet": {
-      "tier": 0,
-      "nom": "Casque d'artilleur",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "lrarmor:irs_chestplate": {
-      "tier": 0,
-      "nom": "Manteau",
-      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
-    },
-    "lrarmor:dea_boots": {
-      "tier": 0,
-      "nom": "Black Shoes",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:atf_leggings": {
-      "tier": 0,
-      "nom": "Pantalon de service",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
     "lrarmor:scout_chestplate": {
       "tier": 3,
@@ -656,172 +274,52 @@
         }
       ]
     },
-    "lrarmor:medical_boots": {
-      "tier": 5,
-      "nom": "MEDICAL-BOOTS",
-      "protection": "pieds | armure 4 | robustesse 1 | recul 0.04 | score 14.733 | tier proposé 5",
-      "recette": [
-        {
-          "id": "zombie_extreme:steel_plate",
-          "count": 2,
-          "nom": "Plaque d'acier"
-        },
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 2,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 6,
-          "nom": "Cuir"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 4,
-          "nom": "Caoutchouc"
-        }
-      ]
-    },
-    "lrarmor:attacker_boots": {
-      "tier": 4,
-      "nom": "Bottes légionnaire",
-      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 4,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 6,
-          "nom": "Cuir"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 2,
-          "nom": "Caoutchouc"
-        }
-      ]
-    },
-    "lrarmor:defender_helmet": {
-      "tier": 5,
-      "nom": "DEFENDER-HELMET",
-      "protection": "tête | armure 4 | robustesse 2 | recul 0.05 | score 15.833 | tier proposé 5",
-      "recette": [
-        {
-          "id": "zombie_extreme:steel_plate",
-          "count": 4,
-          "nom": "Plaque d'acier"
-        },
-        {
-          "id": "zombie_extreme:ignot_aluminum",
-          "count": 4,
-          "nom": "Lingot d'aluminium"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 2,
-          "nom": "Caoutchouc"
-        }
-      ]
-    },
-    "lrarmor:irs_boots": {
-      "tier": 0,
-      "nom": "Basket",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "lrarmor:scout_leggings": {
-      "tier": 3,
-      "nom": "Treillis de sentinelle",
-      "protection": "jambes | armure 5 | robustesse 1 | recul 0 | score 9.333 | tier proposé 3",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 4,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 8,
-          "nom": "Tissu"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 4,
-          "nom": "Cuir"
-        }
-      ]
-    },
-    "lrarmor:atf_vest_chestplate": {
-      "tier": 0,
-      "nom": "Gilet d'artilleur",
-      "protection": "torse | armure 7 | robustesse 3 | recul 0 | score 11.75 | tier proposé 4"
-    },
-    "lrarmor:dea_armed_leggings": {
-      "tier": 1,
-      "nom": "Denim Jeans",
-      "protection": "jambes | armure 3 | robustesse 0 | recul 0 | score 5 | tier proposé 2",
-      "recette": [
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 6,
-          "nom": "Tissu"
-        },
-        {
-          "id": "minecraft:string",
-          "count": 4,
-          "nom": "Fil"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 2,
-          "nom": "Cuir"
-        }
-      ]
-    },
-    "lrarmor:sniper_leggings": {
-      "tier": 4,
-      "nom": "Pantalon de faucheur",
-      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 4,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 10,
-          "nom": "Tissu"
-        },
-        {
-          "id": "minecraft:string",
-          "count": 4,
-          "nom": "Fil"
-        }
-      ]
-    },
-    "lrarmor:irs_helmet": {
-      "tier": 0,
-      "nom": "Lunettes de soleil",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
     "lrarmor:joker_armed_leggings": {
       "tier": 0,
       "nom": "\"Joker\" Combat Pants",
       "protection": "jambes | armure 1 | robustesse 0 | recul 0 | score 1.667 | tier proposé 1"
     },
-    "lrarmor:joker_chestplate": {
+    "lrarmor:chemical_protective_leggings": {
       "tier": 0,
-      "nom": "\"Joker\" Jacket",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+      "nom": "Pantalon de protection NRBC",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "lrarmor:atf_vest_boots": {
+    "lrarmor:sniper_helmet": {
+      "tier": 4,
+      "nom": "Masque de faucheur",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:steel_plate",
+          "count": 2,
+          "nom": "Plaque d'acier"
+        },
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 4,
+          "nom": "Tissu"
+        },
+        {
+          "id": "zombie_extreme:filter",
+          "count": 2,
+          "nom": "Cartouche filtrante"
+        },
+        {
+          "id": "zombie_extreme:ignot_aluminum",
+          "count": 2,
+          "nom": "Lingot d'aluminium"
+        }
+      ]
+    },
+    "lrarmor:atf_vest_helmet": {
       "tier": 0,
-      "nom": "Bottes d'artilleur",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+      "nom": "Casque d'artilleur",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "lrarmor:joker_helmet": {
+      "tier": 0,
+      "nom": "\"Joker\" Headgear",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
     "lrarmor:defender_boots": {
       "tier": 5,
@@ -850,30 +348,133 @@
         }
       ]
     },
-    "lrarmor:medical_helmet": {
-      "tier": 5,
-      "nom": "MEDICAL-HELMET",
-      "protection": "tête | armure 4 | robustesse 2 | recul 0.04 | score 15.733 | tier proposé 5",
+    "lrarmor:atf_vest_boots": {
+      "tier": 0,
+      "nom": "Bottes d'artilleur",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:armored_chemical_leggings": {
+      "tier": 3,
+      "nom": "Pantalon renforcé NRBC",
+      "protection": "jambes | armure 5 | robustesse 1 | recul 0 | score 9.333 | tier proposé 3",
       "recette": [
         {
-          "id": "zombie_extreme:steel_plate",
+          "id": "zombie_extreme:ignotsteel",
           "count": 2,
-          "nom": "Plaque d'acier"
+          "nom": "Lingot d'acier"
         },
         {
-          "id": "zombie_extreme:ignot_aluminum",
+          "id": "zombie_extreme:rubber",
+          "count": 8,
+          "nom": "Caoutchouc"
+        },
+        {
+          "id": "zombie_extreme:plastic",
           "count": 4,
-          "nom": "Lingot d'aluminium"
+          "nom": "Plastique"
+        }
+      ]
+    },
+    "lrarmor:fbi_chestplate": {
+      "tier": 0,
+      "nom": "FBI Jacket",
+      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
+    },
+    "lrarmor:armored_chemical_boots": {
+      "tier": 3,
+      "nom": "Bottes renforcées NRBC",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 2,
+          "nom": "Lingot d'acier"
         },
         {
-          "id": "zombie_extreme:filter",
-          "count": 2,
-          "nom": "Cartouche filtrante"
+          "id": "zombie_extreme:rubber",
+          "count": 6,
+          "nom": "Caoutchouc"
         },
         {
-          "id": "zombie_extreme:batteries",
+          "id": "zombie_extreme:plastic",
           "count": 2,
-          "nom": "Batterie"
+          "nom": "Plastique"
+        }
+      ]
+    },
+    "lrarmor:dea_armed_leggings": {
+      "tier": 1,
+      "nom": "Denim Jeans",
+      "protection": "jambes | armure 3 | robustesse 0 | recul 0 | score 5 | tier proposé 2",
+      "recette": [
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 6,
+          "nom": "Tissu"
+        },
+        {
+          "id": "minecraft:string",
+          "count": 4,
+          "nom": "Fil"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 2,
+          "nom": "Cuir"
+        }
+      ]
+    },
+    "lrarmor:dea_armed_chestplate": {
+      "tier": 1,
+      "nom": "DEA Chest",
+      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2",
+      "recette": [
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 8,
+          "nom": "Tissu"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 6,
+          "nom": "Cuir"
+        },
+        {
+          "id": "minecraft:string",
+          "count": 4,
+          "nom": "Fil"
+        }
+      ]
+    },
+    "lrarmor:joker_leggings": {
+      "tier": 0,
+      "nom": "\"Joker\" Pants",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:chemical_protective_boots": {
+      "tier": 0,
+      "nom": "Bottes de protection NRBC",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:scout_boots": {
+      "tier": 3,
+      "nom": "Bottes de sentinelle",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 2,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 6,
+          "nom": "Cuir"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 4,
+          "nom": "Caoutchouc"
         }
       ]
     },
@@ -904,54 +505,15 @@
         }
       ]
     },
-    "lrarmor:joker_boots": {
+    "lrarmor:fbi_armed_leggings": {
       "tier": 0,
-      "nom": "\"Joker\" Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+      "nom": "Treillis de mercenaire",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "lrarmor:scout_helmet": {
-      "tier": 3,
-      "nom": "Casque de sentinelle",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 4,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 4,
-          "nom": "Cuir"
-        },
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 2,
-          "nom": "Tissu"
-        }
-      ]
-    },
-    "lrarmor:defender_leggings": {
-      "tier": 5,
-      "nom": "DEFENDER-LEGS",
-      "protection": "jambes | armure 7 | robustesse 2 | recul 0.05 | score 14.167 | tier proposé 4",
-      "recette": [
-        {
-          "id": "zombie_extreme:steel_plate",
-          "count": 4,
-          "nom": "Plaque d'acier"
-        },
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 4,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 4,
-          "nom": "Caoutchouc"
-        }
-      ]
+    "lrarmor:joker_armed_helmet": {
+      "tier": 0,
+      "nom": "\"Joker\" Armored Helmet",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
     "lrarmor:attacker_helmet": {
       "tier": 4,
@@ -975,10 +537,45 @@
         }
       ]
     },
-    "lrarmor:sniper_helmet": {
-      "tier": 4,
-      "nom": "Masque de faucheur",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
+    "lrarmor:irs_boots": {
+      "tier": 0,
+      "nom": "Basket",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:chemical_protective_helmet": {
+      "tier": 0,
+      "nom": "Masque de protection NRBC",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:joker_chestplate": {
+      "tier": 0,
+      "nom": "\"Joker\" Jacket",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+    },
+    "lrarmor:fbi_boots": {
+      "tier": 0,
+      "nom": "Sand Sneakers",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:fbi_armed_boots": {
+      "tier": 0,
+      "nom": "Bottes de mercenaire",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:fbi_armed_helmet": {
+      "tier": 0,
+      "nom": "Casque de mercenaire",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "lrarmor:dea_boots": {
+      "tier": 0,
+      "nom": "Black Shoes",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:medical_helmet": {
+      "tier": 5,
+      "nom": "MEDICAL-HELMET",
+      "protection": "tête | armure 4 | robustesse 2 | recul 0.04 | score 15.733 | tier proposé 5",
       "recette": [
         {
           "id": "zombie_extreme:steel_plate",
@@ -986,9 +583,9 @@
           "nom": "Plaque d'acier"
         },
         {
-          "id": "zombie_extreme:cloth",
+          "id": "zombie_extreme:ignot_aluminum",
           "count": 4,
-          "nom": "Tissu"
+          "nom": "Lingot d'aluminium"
         },
         {
           "id": "zombie_extreme:filter",
@@ -996,11 +593,350 @@
           "nom": "Cartouche filtrante"
         },
         {
-          "id": "zombie_extreme:ignot_aluminum",
+          "id": "zombie_extreme:batteries",
           "count": 2,
-          "nom": "Lingot d'aluminium"
+          "nom": "Batterie"
         }
       ]
+    },
+    "lrarmor:attacker_leggings": {
+      "tier": 4,
+      "nom": "Treillis légionnaire",
+      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
+      "recette": [
+        {
+          "id": "zombie_extreme:steel_plate",
+          "count": 2,
+          "nom": "Plaque d'acier"
+        },
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 4,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 6,
+          "nom": "Cuir"
+        }
+      ]
+    },
+    "lrarmor:armored_chemical_helmet": {
+      "tier": 3,
+      "nom": "Masque renforcé NRBC",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 2,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "zombie_extreme:filter",
+          "count": 4,
+          "nom": "Cartouche filtrante"
+        },
+        {
+          "id": "zombie_extreme:plastic",
+          "count": 4,
+          "nom": "Plastique"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 4,
+          "nom": "Caoutchouc"
+        }
+      ]
+    },
+    "lrarmor:atf_helmet": {
+      "tier": 0,
+      "nom": "Casquette de service",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:attacker_boots": {
+      "tier": 4,
+      "nom": "Bottes légionnaire",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 4,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 6,
+          "nom": "Cuir"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 2,
+          "nom": "Caoutchouc"
+        }
+      ]
+    },
+    "lrarmor:medical_leggings": {
+      "tier": 5,
+      "nom": "MEDICAL-LEGS",
+      "protection": "jambes | armure 6 | robustesse 2 | recul 0.04 | score 12.4 | tier proposé 4",
+      "recette": [
+        {
+          "id": "zombie_extreme:steel_plate",
+          "count": 2,
+          "nom": "Plaque d'acier"
+        },
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 4,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 8,
+          "nom": "Tissu"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 2,
+          "nom": "Caoutchouc"
+        }
+      ]
+    },
+    "lrarmor:irs_chestplate": {
+      "tier": 0,
+      "nom": "Manteau",
+      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
+    },
+    "lrarmor:atf_vest_chestplate": {
+      "tier": 0,
+      "nom": "Gilet d'artilleur",
+      "protection": "torse | armure 7 | robustesse 3 | recul 0 | score 11.75 | tier proposé 4"
+    },
+    "lrarmor:dea_chestplate": {
+      "tier": 0,
+      "nom": "DEA Jacket",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+    },
+    "lrarmor:joker_boots": {
+      "tier": 0,
+      "nom": "\"Joker\" Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:chemical_protective_chestplate": {
+      "tier": 0,
+      "nom": "Veste de protection NRBC",
+      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
+    },
+    "lrarmor:scout_helmet": {
+      "tier": 3,
+      "nom": "Casque de sentinelle",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 4,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 4,
+          "nom": "Cuir"
+        },
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 2,
+          "nom": "Tissu"
+        }
+      ]
+    },
+    "lrarmor:atf_chestplate": {
+      "tier": 0,
+      "nom": "Veste de service",
+      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
+    },
+    "lrarmor:joker_armed_chestplate": {
+      "tier": 0,
+      "nom": "\"Joker\" Armored Chest",
+      "protection": "torse | armure 5 | robustesse 0 | recul 0 | score 6.25 | tier proposé 2"
+    },
+    "lrarmor:defender_leggings": {
+      "tier": 5,
+      "nom": "DEFENDER-LEGS",
+      "protection": "jambes | armure 7 | robustesse 2 | recul 0.05 | score 14.167 | tier proposé 4",
+      "recette": [
+        {
+          "id": "zombie_extreme:steel_plate",
+          "count": 4,
+          "nom": "Plaque d'acier"
+        },
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 4,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 4,
+          "nom": "Caoutchouc"
+        }
+      ]
+    },
+    "lrarmor:irs_leggings": {
+      "tier": 0,
+      "nom": "Pantalon",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:dea_leggings": {
+      "tier": 0,
+      "nom": "Green Pants",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:dea_armed_helmet": {
+      "tier": 1,
+      "nom": "Black Tactical Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2",
+      "recette": [
+        {
+          "id": "minecraft:iron_ingot",
+          "count": 4,
+          "nom": "Lingot de fer"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 4,
+          "nom": "Cuir"
+        },
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 2,
+          "nom": "Tissu"
+        }
+      ]
+    },
+    "lrarmor:joker_armed_boots": {
+      "tier": 0,
+      "nom": "\"Joker\" Combat Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:defender_helmet": {
+      "tier": 5,
+      "nom": "DEFENDER-HELMET",
+      "protection": "tête | armure 4 | robustesse 2 | recul 0.05 | score 15.833 | tier proposé 5",
+      "recette": [
+        {
+          "id": "zombie_extreme:steel_plate",
+          "count": 4,
+          "nom": "Plaque d'acier"
+        },
+        {
+          "id": "zombie_extreme:ignot_aluminum",
+          "count": 4,
+          "nom": "Lingot d'aluminium"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 2,
+          "nom": "Caoutchouc"
+        }
+      ]
+    },
+    "lrarmor:dea_armed_boots": {
+      "tier": 1,
+      "nom": "Black Combat Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1",
+      "recette": [
+        {
+          "id": "minecraft:leather",
+          "count": 6,
+          "nom": "Cuir"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 2,
+          "nom": "Caoutchouc"
+        },
+        {
+          "id": "minecraft:string",
+          "count": 2,
+          "nom": "Fil"
+        }
+      ]
+    },
+    "lrarmor:sniper_leggings": {
+      "tier": 4,
+      "nom": "Pantalon de faucheur",
+      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 4,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 10,
+          "nom": "Tissu"
+        },
+        {
+          "id": "minecraft:string",
+          "count": 4,
+          "nom": "Fil"
+        }
+      ]
+    },
+    "lrarmor:irs_helmet": {
+      "tier": 0,
+      "nom": "Lunettes de soleil",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:scout_leggings": {
+      "tier": 3,
+      "nom": "Treillis de sentinelle",
+      "protection": "jambes | armure 5 | robustesse 1 | recul 0 | score 9.333 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 4,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 8,
+          "nom": "Tissu"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 4,
+          "nom": "Cuir"
+        }
+      ]
+    },
+    "lrarmor:sniper_boots": {
+      "tier": 4,
+      "nom": "Bottes de Faucheur",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 4,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 6,
+          "nom": "Cuir"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 4,
+          "nom": "Caoutchouc"
+        }
+      ]
+    },
+    "lrarmor:fbi_armed_chestplate": {
+      "tier": 0,
+      "nom": "Plastron de de mercenaire",
+      "protection": "torse | armure 7 | robustesse 3 | recul 0 | score 11.75 | tier proposé 4"
     },
     "lrarmor:defender_chestplate": {
       "tier": 5,
@@ -1029,15 +965,57 @@
         }
       ]
     },
-    "lrarmor:fbi_boots": {
+    "lrarmor:fbi_leggings": {
       "tier": 0,
-      "nom": "Sand Sneakers",
+      "nom": "Green Combat Pants",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:atf_boots": {
+      "tier": 0,
+      "nom": "Chaussures de service",
       "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "lrarmor:atf_chestplate": {
+    "lrarmor:atf_leggings": {
       "tier": 0,
-      "nom": "Veste de service",
-      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
+      "nom": "Pantalon de service",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:atf_vest_leggings": {
+      "tier": 0,
+      "nom": "Treillis d'artilleur",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:dea_helmet": {
+      "tier": 0,
+      "nom": "Wig",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "lrarmor:medical_boots": {
+      "tier": 5,
+      "nom": "MEDICAL-BOOTS",
+      "protection": "pieds | armure 4 | robustesse 1 | recul 0.04 | score 14.733 | tier proposé 5",
+      "recette": [
+        {
+          "id": "zombie_extreme:steel_plate",
+          "count": 2,
+          "nom": "Plaque d'acier"
+        },
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 2,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 6,
+          "nom": "Cuir"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 4,
+          "nom": "Caoutchouc"
+        }
+      ]
     },
     "lrarmor:medical_chestplate": {
       "tier": 5,
@@ -1071,144 +1049,16 @@
         }
       ]
     },
-    "lrarmor:scout_boots": {
-      "tier": 3,
-      "nom": "Bottes de sentinelle",
-      "protection": "pieds | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 2,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 6,
-          "nom": "Cuir"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 4,
-          "nom": "Caoutchouc"
-        }
-      ]
-    },
-    "lrarmor:dea_helmet": {
-      "tier": 0,
-      "nom": "Wig",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "zrikons_military_armor:spec_ops_full_winter_helmet": {
+    "lrarmor:attacker_chestplate": {
       "tier": 4,
-      "nom": "SpecOPS Full Helmet Winter",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
+      "nom": "Cuirasse légionnaire",
+      "protection": "torse | armure 8 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
       "recette": [
         {
           "id": "zombie_extreme:steel_plate",
-          "count": 2,
+          "count": 4,
           "nom": "Plaque d'acier"
         },
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 2,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "zombie_extreme:ignot_aluminum",
-          "count": 4,
-          "nom": "Lingot d'aluminium"
-        },
-        {
-          "id": "zombie_extreme:batteries",
-          "count": 2,
-          "nom": "Batterie"
-        },
-        {
-          "id": "minecraft:white_wool",
-          "count": 2,
-          "nom": "Laine blanche"
-        }
-      ]
-    },
-    "zrikons_military_armor:spec_ops_full_helmet_winter_chestplate": {
-      "tier": 0,
-      "nom": "SpecOPS Middle Chestplate Winter",
-      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_full_winter_leggings": {
-      "tier": 4,
-      "nom": "SpecOPS Full Leggings Winter",
-      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 6,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 8,
-          "nom": "Tissu"
-        },
-        {
-          "id": "zombie_extreme:ignot_aluminum",
-          "count": 2,
-          "nom": "Lingot d'aluminium"
-        },
-        {
-          "id": "minecraft:white_wool",
-          "count": 4,
-          "nom": "Laine blanche"
-        }
-      ]
-    },
-    "zrikons_military_armor:spec_ops_full_helmet": {
-      "tier": 4,
-      "nom": "SpecOPS Full Helmet",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
-      "recette": [
-        {
-          "id": "zombie_extreme:steel_plate",
-          "count": 2,
-          "nom": "Plaque d'acier"
-        },
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 2,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "zombie_extreme:ignot_aluminum",
-          "count": 4,
-          "nom": "Lingot d'aluminium"
-        },
-        {
-          "id": "zombie_extreme:batteries",
-          "count": 2,
-          "nom": "Batterie"
-        }
-      ]
-    },
-    "zrikons_military_armor:spec_ops_middle_helmet_chestplate": {
-      "tier": 0,
-      "nom": "SpecOPS Middle Chestplate",
-      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:pilot_suite_leggings": {
-      "tier": 0,
-      "nom": "Pilot Leggings",
-      "protection": "jambes | armure 6 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_middle_helmet_black_chestplate": {
-      "tier": 0,
-      "nom": "SpecOPS Middle Chestplate Black",
-      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_full_boots": {
-      "tier": 4,
-      "nom": "SpecOPS Full Boots",
-      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
-      "recette": [
         {
           "id": "zombie_extreme:ignotsteel",
           "count": 4,
@@ -1218,37 +1068,12 @@
           "id": "minecraft:leather",
           "count": 6,
           "nom": "Cuir"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 4,
-          "nom": "Caoutchouc"
         }
       ]
     },
-    "zrikons_military_armor:spec_ops_middle_helmet_black_helmet": {
-      "tier": 0,
-      "nom": "SpecOPS Middle Helmet Black",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_middle_helmet_helmet": {
-      "tier": 0,
-      "nom": "SpecOPS Middle Helmet",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_light_winter_chestplate": {
-      "tier": 0,
-      "nom": "SpecOPS Light Chestplate Winter",
-      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_light_chestplate": {
-      "tier": 0,
-      "nom": "SpecOPS Light Chestplate",
-      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:spec_ops_full_winter_chestplate": {
+    "lrarmor:sniper_chestplate": {
       "tier": 4,
-      "nom": "SpecOPS Full Chestplate Winter",
+      "nom": "Veste de faucheur",
       "protection": "torse | armure 8 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
       "recette": [
         {
@@ -1258,45 +1083,45 @@
         },
         {
           "id": "zombie_extreme:ignotsteel",
-          "count": 6,
+          "count": 4,
           "nom": "Lingot d'acier"
         },
         {
-          "id": "zombie_extreme:ignot_aluminum",
-          "count": 4,
-          "nom": "Lingot d'aluminium"
-        },
-        {
           "id": "zombie_extreme:cloth",
-          "count": 8,
+          "count": 10,
           "nom": "Tissu"
         },
         {
-          "id": "minecraft:white_wool",
-          "count": 4,
-          "nom": "Laine blanche"
+          "id": "minecraft:string",
+          "count": 8,
+          "nom": "Fil"
         }
       ]
     },
-    "zrikons_military_armor:spec_ops_light_helmet": {
+    "zrikons_military_armor:spec_ops_middle_helmet_black_chestplate": {
       "tier": 0,
-      "nom": "SpecOPS Light Helmet",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:pilot_suite_helmet": {
-      "tier": 0,
-      "nom": "Pilot Helmet",
-      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+      "nom": "SpecOPS Middle Chestplate Black",
+      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
     "zrikons_military_armor:spec_ops_light_black_helmet": {
       "tier": 0,
       "nom": "SpecOPS Light Helmet Black",
       "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
-    "zrikons_military_armor:pilot_suite_chestplate": {
+    "zrikons_military_armor:spec_ops_light_chestplate": {
       "tier": 0,
-      "nom": "Pilot Chestplate",
+      "nom": "SpecOPS Light Chestplate",
       "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:spec_ops_light_winter_helmet": {
+      "tier": 0,
+      "nom": "SpecOPS Light Helmet Winter",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:spec_ops_light_helmet": {
+      "tier": 0,
+      "nom": "SpecOPS Light Helmet",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
     "zrikons_military_armor:military_armor_spec_ops_black_chestplate": {
       "tier": 4,
@@ -1330,6 +1155,262 @@
         }
       ]
     },
+    "zrikons_military_armor:spec_ops_full_winter_boots": {
+      "tier": 4,
+      "nom": "SpecOPS Full Boots Winter",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 4,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 6,
+          "nom": "Cuir"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 4,
+          "nom": "Caoutchouc"
+        },
+        {
+          "id": "minecraft:white_wool",
+          "count": 2,
+          "nom": "Laine blanche"
+        }
+      ]
+    },
+    "zrikons_military_armor:spec_ops_full_winter_chestplate": {
+      "tier": 4,
+      "nom": "SpecOPS Full Chestplate Winter",
+      "protection": "torse | armure 8 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
+      "recette": [
+        {
+          "id": "zombie_extreme:steel_plate",
+          "count": 2,
+          "nom": "Plaque d'acier"
+        },
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 6,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "zombie_extreme:ignot_aluminum",
+          "count": 4,
+          "nom": "Lingot d'aluminium"
+        },
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 8,
+          "nom": "Tissu"
+        },
+        {
+          "id": "minecraft:white_wool",
+          "count": 4,
+          "nom": "Laine blanche"
+        }
+      ]
+    },
+    "zrikons_military_armor:pilot_suite_boots": {
+      "tier": 0,
+      "nom": "Pilot Boots",
+      "protection": "pieds | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "zrikons_military_armor:spec_ops_full_winter_leggings": {
+      "tier": 4,
+      "nom": "SpecOPS Full Leggings Winter",
+      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 6,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 8,
+          "nom": "Tissu"
+        },
+        {
+          "id": "zombie_extreme:ignot_aluminum",
+          "count": 2,
+          "nom": "Lingot d'aluminium"
+        },
+        {
+          "id": "minecraft:white_wool",
+          "count": 4,
+          "nom": "Laine blanche"
+        }
+      ]
+    },
+    "zrikons_military_armor:military_armor_spec_ops_black_leggings": {
+      "tier": 4,
+      "nom": "SpecOPS Full Leggings Black",
+      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 6,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 8,
+          "nom": "Tissu"
+        },
+        {
+          "id": "zombie_extreme:ignot_aluminum",
+          "count": 2,
+          "nom": "Lingot d'aluminium"
+        },
+        {
+          "id": "minecraft:charcoal",
+          "count": 4,
+          "nom": "Charbon de bois (teinture)"
+        }
+      ]
+    },
+    "zrikons_military_armor:spec_ops_full_winter_helmet": {
+      "tier": 4,
+      "nom": "SpecOPS Full Helmet Winter",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:steel_plate",
+          "count": 2,
+          "nom": "Plaque d'acier"
+        },
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 2,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "zombie_extreme:ignot_aluminum",
+          "count": 4,
+          "nom": "Lingot d'aluminium"
+        },
+        {
+          "id": "zombie_extreme:batteries",
+          "count": 2,
+          "nom": "Batterie"
+        },
+        {
+          "id": "minecraft:white_wool",
+          "count": 2,
+          "nom": "Laine blanche"
+        }
+      ]
+    },
+    "zrikons_military_armor:pilot_suite_leggings": {
+      "tier": 0,
+      "nom": "Pilot Leggings",
+      "protection": "jambes | armure 6 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:spec_ops_light_winter_chestplate": {
+      "tier": 0,
+      "nom": "SpecOPS Light Chestplate Winter",
+      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:military_armor_spec_ops_black_boots": {
+      "tier": 4,
+      "nom": "SpecOPS Full Boots Black",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 4,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 6,
+          "nom": "Cuir"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 4,
+          "nom": "Caoutchouc"
+        },
+        {
+          "id": "minecraft:charcoal",
+          "count": 2,
+          "nom": "Charbon de bois (teinture)"
+        }
+      ]
+    },
+    "zrikons_military_armor:spec_ops_middle_helmet_black_helmet": {
+      "tier": 0,
+      "nom": "SpecOPS Middle Helmet Black",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:spec_ops_full_boots": {
+      "tier": 4,
+      "nom": "SpecOPS Full Boots",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 4,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 6,
+          "nom": "Cuir"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 4,
+          "nom": "Caoutchouc"
+        }
+      ]
+    },
+    "zrikons_military_armor:spec_ops_full_leggings": {
+      "tier": 4,
+      "nom": "SpecOPS Full Leggings",
+      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
+      "recette": [
+        {
+          "id": "zombie_extreme:ignotsteel",
+          "count": 6,
+          "nom": "Lingot d'acier"
+        },
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 8,
+          "nom": "Tissu"
+        },
+        {
+          "id": "zombie_extreme:ignot_aluminum",
+          "count": 2,
+          "nom": "Lingot d'aluminium"
+        }
+      ]
+    },
+    "zrikons_military_armor:spec_ops_middle_helmet_chestplate": {
+      "tier": 0,
+      "nom": "SpecOPS Middle Chestplate",
+      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:spec_ops_full_helmet_winter_chestplate": {
+      "tier": 0,
+      "nom": "SpecOPS Middle Chestplate Winter",
+      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:pilot_suite_chestplate": {
+      "tier": 0,
+      "nom": "Pilot Chestplate",
+      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
+    "zrikons_military_armor:pilot_suite_helmet": {
+      "tier": 0,
+      "nom": "Pilot Helmet",
+      "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
+    },
     "zrikons_military_armor:military_armor_spec_ops_black_helmet": {
       "tier": 4,
       "nom": "SpecOPS Full Helmet Black",
@@ -1362,35 +1443,30 @@
         }
       ]
     },
-    "zrikons_military_armor:spec_ops_light_black_chestplate": {
-      "tier": 0,
-      "nom": "SpecOPS Light Chestplate Black",
-      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
-    },
-    "zrikons_military_armor:military_armor_spec_ops_black_leggings": {
+    "zrikons_military_armor:spec_ops_full_helmet": {
       "tier": 4,
-      "nom": "SpecOPS Full Leggings Black",
-      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
+      "nom": "SpecOPS Full Helmet",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
       "recette": [
         {
+          "id": "zombie_extreme:steel_plate",
+          "count": 2,
+          "nom": "Plaque d'acier"
+        },
+        {
           "id": "zombie_extreme:ignotsteel",
-          "count": 6,
+          "count": 2,
           "nom": "Lingot d'acier"
         },
         {
-          "id": "zombie_extreme:cloth",
-          "count": 8,
-          "nom": "Tissu"
-        },
-        {
           "id": "zombie_extreme:ignot_aluminum",
-          "count": 2,
+          "count": 4,
           "nom": "Lingot d'aluminium"
         },
         {
-          "id": "minecraft:charcoal",
-          "count": 4,
-          "nom": "Charbon de bois (teinture)"
+          "id": "zombie_extreme:batteries",
+          "count": 2,
+          "nom": "Batterie"
         }
       ]
     },
@@ -1421,101 +1497,80 @@
         }
       ]
     },
-    "zrikons_military_armor:spec_ops_full_leggings": {
-      "tier": 4,
-      "nom": "SpecOPS Full Leggings",
-      "protection": "jambes | armure 6 | robustesse 2 | recul 0.025 | score 12.25 | tier proposé 4",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 6,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 8,
-          "nom": "Tissu"
-        },
-        {
-          "id": "zombie_extreme:ignot_aluminum",
-          "count": 2,
-          "nom": "Lingot d'aluminium"
-        }
-      ]
-    },
-    "zrikons_military_armor:military_armor_spec_ops_black_boots": {
-      "tier": 4,
-      "nom": "SpecOPS Full Boots Black",
-      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 4,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 6,
-          "nom": "Cuir"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 4,
-          "nom": "Caoutchouc"
-        },
-        {
-          "id": "minecraft:charcoal",
-          "count": 2,
-          "nom": "Charbon de bois (teinture)"
-        }
-      ]
-    },
-    "zrikons_military_armor:pilot_suite_boots": {
+    "zrikons_military_armor:spec_ops_light_black_chestplate": {
       "tier": 0,
-      "nom": "Pilot Boots",
-      "protection": "pieds | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+      "nom": "SpecOPS Light Chestplate Black",
+      "protection": "torse | armure 8 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
-    "zrikons_military_armor:spec_ops_full_winter_boots": {
-      "tier": 4,
-      "nom": "SpecOPS Full Boots Winter",
-      "protection": "pieds | armure 3 | robustesse 1 | recul 0.025 | score 11.25 | tier proposé 3",
-      "recette": [
-        {
-          "id": "zombie_extreme:ignotsteel",
-          "count": 4,
-          "nom": "Lingot d'acier"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 6,
-          "nom": "Cuir"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 4,
-          "nom": "Caoutchouc"
-        },
-        {
-          "id": "minecraft:white_wool",
-          "count": 2,
-          "nom": "Laine blanche"
-        }
-      ]
-    },
-    "zrikons_military_armor:spec_ops_light_winter_helmet": {
+    "zrikons_military_armor:spec_ops_middle_helmet_helmet": {
       "tier": 0,
-      "nom": "SpecOPS Light Helmet Winter",
+      "nom": "SpecOPS Middle Helmet",
       "protection": "tête | armure 3 | robustesse 0 | recul 0 | score 10 | tier proposé 3"
     },
-    "zombie_extreme:hazmat_suit_leggings": {
+    "zombie_extreme:combat_armor_helmet": {
       "tier": 0,
-      "nom": "Hazmat Suit Leggings",
-      "protection": "jambes | armure 5 | robustesse 0 | recul 0 | score 8.333 | tier proposé 3"
+      "nom": "Combat Helmet",
+      "protection": "tête | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
+    },
+    "zombie_extreme:civilian_suit_helmet": {
+      "tier": 0,
+      "nom": "Balaclava",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "zombie_extreme:hazmat_suit_helmet": {
+      "tier": 0,
+      "nom": "Hazmat Suit Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
     "zombie_extreme:hazmat_suit_chestplate": {
       "tier": 0,
       "nom": "Hazmat Suit Body",
       "protection": "torse | armure 6 | robustesse 0 | recul 0 | score 7.5 | tier proposé 2"
+    },
+    "zombie_extreme:exo_suit_leggings": {
+      "tier": 0,
+      "nom": "Exo Leggings",
+      "protection": "jambes | armure 9 | robustesse 1 | recul 0.1 | score 17.0 | tier proposé 5"
+    },
+    "zombie_extreme:berret_helmet": {
+      "tier": 0,
+      "nom": "Berret",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "zombie_extreme:combat_armor_leggings": {
+      "tier": 0,
+      "nom": "Combat Leggings",
+      "protection": "jambes | armure 6 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
+    },
+    "zombie_extreme:combat_armor_chestplate": {
+      "tier": 0,
+      "nom": "Combat Vest",
+      "protection": "torse | armure 7 | robustesse 1 | recul 0 | score 9.75 | tier proposé 3"
+    },
+    "zombie_extreme:civilian_suit_chestplate": {
+      "tier": 0,
+      "nom": "Civil Vest",
+      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
+    },
+    "zombie_extreme:exo_suit_helmet": {
+      "tier": 0,
+      "nom": "Exo Helmet",
+      "protection": "tête | armure 8 | robustesse 1 | recul 0.1 | score 28.667 | tier proposé 5"
+    },
+    "zombie_extreme:exo_suit_boots": {
+      "tier": 0,
+      "nom": "Exo Boots",
+      "protection": "pieds | armure 8 | robustesse 1 | recul 0.1 | score 28.667 | tier proposé 5"
+    },
+    "zombie_extreme:combat_armor_boots": {
+      "tier": 0,
+      "nom": "Combat Boots",
+      "protection": "pieds | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
+    },
+    "zombie_extreme:hazmat_suit_leggings": {
+      "tier": 0,
+      "nom": "Hazmat Suit Leggings",
+      "protection": "jambes | armure 5 | robustesse 0 | recul 0 | score 8.333 | tier proposé 3"
     },
     "zombie_extreme:hazmat_suit_boots": {
       "tier": 0,
@@ -1527,61 +1582,6 @@
       "nom": "Exo Chestplate",
       "protection": "torse | armure 10 | robustesse 1 | recul 0.1 | score 14.5 | tier proposé 5"
     },
-    "zombie_extreme:exo_suit_leggings": {
-      "tier": 0,
-      "nom": "Exo Leggings",
-      "protection": "jambes | armure 9 | robustesse 1 | recul 0.1 | score 17.0 | tier proposé 5"
-    },
-    "zombie_extreme:combat_armor_leggings": {
-      "tier": 0,
-      "nom": "Combat Leggings",
-      "protection": "jambes | armure 6 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
-    },
-    "zombie_extreme:civilian_suit_helmet": {
-      "tier": 0,
-      "nom": "Balaclava",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "zombie_extreme:berret_helmet": {
-      "tier": 0,
-      "nom": "Berret",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "zombie_extreme:exo_suit_boots": {
-      "tier": 0,
-      "nom": "Exo Boots",
-      "protection": "pieds | armure 8 | robustesse 1 | recul 0.1 | score 28.667 | tier proposé 5"
-    },
-    "zombie_extreme:civilian_suit_chestplate": {
-      "tier": 0,
-      "nom": "Civil Vest",
-      "protection": "torse | armure 4 | robustesse 0 | recul 0 | score 5 | tier proposé 2"
-    },
-    "zombie_extreme:combat_armor_boots": {
-      "tier": 0,
-      "nom": "Combat Boots",
-      "protection": "pieds | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
-    },
-    "zombie_extreme:combat_armor_helmet": {
-      "tier": 0,
-      "nom": "Combat Helmet",
-      "protection": "tête | armure 3 | robustesse 1 | recul 0 | score 11 | tier proposé 3"
-    },
-    "zombie_extreme:exo_suit_helmet": {
-      "tier": 0,
-      "nom": "Exo Helmet",
-      "protection": "tête | armure 8 | robustesse 1 | recul 0.1 | score 28.667 | tier proposé 5"
-    },
-    "zombie_extreme:hazmat_suit_helmet": {
-      "tier": 0,
-      "nom": "Hazmat Suit Helmet",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "zombie_extreme:combat_armor_chestplate": {
-      "tier": 0,
-      "nom": "Combat Vest",
-      "protection": "torse | armure 7 | robustesse 1 | recul 0 | score 9.75 | tier proposé 3"
-    },
     "superbwarfare:us_chest_iotv": {
       "tier": 0,
       "nom": "US IOTV Chest",
@@ -1591,6 +1591,11 @@
       "tier": 0,
       "nom": "Russian 6b43 Chest",
       "protection": "torse | armure 8 | robustesse 4 | recul 0.05 | score 14.5 | tier proposé 5"
+    },
+    "superbwarfare:ge_helmet_m_35": {
+      "tier": 0,
+      "nom": "German M35 Helmet",
+      "protection": "tête | armure 2 | robustesse 1 | recul 0 | score 7.667 | tier proposé 2"
     },
     "superbwarfare:ru_helmet_6b47": {
       "tier": 0,
@@ -1602,262 +1607,39 @@
       "nom": "US PASGT Helmet",
       "protection": "tête | armure 3 | robustesse 4 | recul 0.05 | score 14.5 | tier proposé 5"
     },
-    "superbwarfare:ge_helmet_m_35": {
+    "marbledsarsenal:white_gp5_gas_mask": {
       "tier": 0,
-      "nom": "German M35 Helmet",
-      "protection": "tête | armure 2 | robustesse 1 | recul 0 | score 7.667 | tier proposé 2"
-    },
-    "marbledsarsenal:black_gp5_gas_mask": {
-      "tier": 0,
-      "nom": "Black GP-5 Gas Mask",
+      "nom": "White GP-5 Gas Mask",
       "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:hazmat_armor_leggings": {
+      "tier": 0,
+      "nom": "Hazmat Armor Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:acacia_ghillie_chestplate": {
+      "tier": 0,
+      "nom": "Acacia Ghillie Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
     },
     "marbledsarsenal:acacia_ghillie_leggings": {
       "tier": 0,
       "nom": "Acacia Ghillie Leggings",
       "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:black_plate_carrier_light": {
-      "tier": 0,
-      "nom": "Light Black Plate Carrier",
-      "protection": "torse | armure 6 | robustesse 0.5 | recul 0 | score 8 | tier proposé 3"
-    },
-    "marbledsarsenal:combat_helmet": {
-      "tier": 0,
-      "nom": "Combat Helmet",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:black_juggernaut_armor_chestplate": {
-      "tier": 0,
-      "nom": "Black Juggernaut Armor Chestplate",
-      "protection": "torse | armure 9 | robustesse 3 | recul 0.2 | score 16.25 | tier proposé 5"
-    },
-    "marbledsarsenal:olive_juggernaut_armor_boots": {
-      "tier": 0,
-      "nom": "Olive Juggernaut Armor Boots",
-      "protection": "pieds | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
-    },
-    "marbledsarsenal:black_juggernaut_armor_helmet": {
-      "tier": 0,
-      "nom": "Black Juggernaut Armor Helmet",
-      "protection": "tête | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
-    },
-    "marbledsarsenal:azalea_ghillie_helmet": {
-      "tier": 0,
-      "nom": "Azalea Ghillie Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:hazmat_armor_chestplate": {
-      "tier": 0,
-      "nom": "Hazmat Armor Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:spruce_ghillie_boots": {
-      "tier": 0,
-      "nom": "Spruce Ghillie Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:azalea_ghillie_leggings": {
-      "tier": 0,
-      "nom": "Azalea Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:olive_plate_carrier_heavy": {
-      "tier": 0,
-      "nom": "Heavy Olive Plate Carrier",
-      "protection": "torse | armure 8 | robustesse 1.5 | recul 0.1 | score 12.5 | tier proposé 4"
-    },
-    "marbledsarsenal:black_plate_carrier_heavy": {
-      "tier": 0,
-      "nom": "Heavy Black Plate Carrier",
-      "protection": "torse | armure 8 | robustesse 1.5 | recul 0.1 | score 12.5 | tier proposé 4"
-    },
-    "marbledsarsenal:birch_ghillie_leggings": {
-      "tier": 0,
-      "nom": "Birch Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:white_gp5_gas_mask": {
-      "tier": 0,
-      "nom": "White GP-5 Gas Mask",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:swat_armor_chestplate": {
-      "tier": 0,
-      "nom": "SWAT Armor Chestplate",
-      "protection": "torse | armure 7 | robustesse 2 | recul 0.1 | score 11.75 | tier proposé 4"
-    },
-    "marbledsarsenal:black_juggernaut_armor_leggings": {
-      "tier": 0,
-      "nom": "Black Juggernaut Armor Leggings",
-      "protection": "jambes | armure 7 | robustesse 3 | recul 0.2 | score 16.667 | tier proposé 5"
-    },
-    "marbledsarsenal:mangrove_ghillie_boots": {
-      "tier": 0,
-      "nom": "Mangrove Ghillie Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
     "marbledsarsenal:cherry_ghillie_chestplate": {
       "tier": 0,
       "nom": "Cherry Ghillie Chestplate",
       "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
     },
-    "marbledsarsenal:mangrove_ghillie_helmet": {
+    "marbledsarsenal:helmet_cm8m_gas_mask": {
       "tier": 0,
-      "nom": "Mangrove Ghillie Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:riot_armor_helmet": {
-      "tier": 0,
-      "nom": "Riot Armor Helmet",
-      "protection": "tête | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
-    },
-    "marbledsarsenal:olive_combat_helmet": {
-      "tier": 0,
-      "nom": "Olive Combat Helmet",
+      "nom": "Helmet CM-8M Gas Mask",
       "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
-    "marbledsarsenal:olive_plate_carrier_light": {
+    "marbledsarsenal:un_helmet_cm7m_gas_mask": {
       "tier": 0,
-      "nom": "Light Olive Plate Carrier",
-      "protection": "torse | armure 6 | robustesse 0.5 | recul 0 | score 8 | tier proposé 3"
-    },
-    "marbledsarsenal:spruce_ghillie_leggings": {
-      "tier": 0,
-      "nom": "Spruce Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:desert_military_armor_helmet": {
-      "tier": 2,
-      "nom": "Desert Military Armor Helmet",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2",
-      "recette": [
-        {
-          "id": "minecraft:iron_ingot",
-          "count": 6,
-          "nom": "Lingot de fer"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 2,
-          "nom": "Cuir"
-        },
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 2,
-          "nom": "Tissu"
-        }
-      ]
-    },
-    "marbledsarsenal:cm8m_gas_mask": {
-      "tier": 0,
-      "nom": "CM-8M Gas Mask",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:riot_armor_leggings": {
-      "tier": 0,
-      "nom": "Riot Armor Leggings",
-      "protection": "jambes | armure 5 | robustesse 2 | recul 0.1 | score 11.333 | tier proposé 3"
-    },
-    "marbledsarsenal:un_combat_helmet": {
-      "tier": 0,
-      "nom": "UN Combat Helmet",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:olive_helmet_cm7m_gas_mask": {
-      "tier": 0,
-      "nom": "Olive Helmet CM-7M Gas Mask",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:oak_ghillie_helmet": {
-      "tier": 0,
-      "nom": "Oak Ghillie Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:desert_military_armor_chestplate": {
-      "tier": 2,
-      "nom": "Desert Military Armor Chestplate",
-      "protection": "torse | armure 6 | robustesse 1 | recul 0 | score 8.5 | tier proposé 3",
-      "recette": [
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 10,
-          "nom": "Tissu"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 6,
-          "nom": "Cuir"
-        },
-        {
-          "id": "minecraft:iron_ingot",
-          "count": 6,
-          "nom": "Lingot de fer"
-        }
-      ]
-    },
-    "marbledsarsenal:hazmat_armor_boots": {
-      "tier": 0,
-      "nom": "Hazmat Armor Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:acacia_ghillie_helmet": {
-      "tier": 0,
-      "nom": "Acacia Ghillie Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:winter_military_armor_helmet": {
-      "tier": 2,
-      "nom": "Winter Military Armor Helmet",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2",
-      "recette": [
-        {
-          "id": "minecraft:iron_ingot",
-          "count": 6,
-          "nom": "Lingot de fer"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 2,
-          "nom": "Cuir"
-        },
-        {
-          "id": "minecraft:white_wool",
-          "count": 2,
-          "nom": "Laine blanche"
-        }
-      ]
-    },
-    "marbledsarsenal:riot_armor_boots": {
-      "tier": 0,
-      "nom": "Riot Armor Boots",
-      "protection": "pieds | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
-    },
-    "marbledsarsenal:desert_military_armor_leggings": {
-      "tier": 2,
-      "nom": "Desert Military Armor Leggings",
-      "protection": "jambes | armure 4 | robustesse 1 | recul 0 | score 7.667 | tier proposé 2",
-      "recette": [
-        {
-          "id": "zombie_extreme:cloth",
-          "count": 8,
-          "nom": "Tissu"
-        },
-        {
-          "id": "minecraft:leather",
-          "count": 4,
-          "nom": "Cuir"
-        },
-        {
-          "id": "minecraft:iron_ingot",
-          "count": 4,
-          "nom": "Lingot de fer"
-        }
-      ]
-    },
-    "marbledsarsenal:helmet_cm6m_gas_mask": {
-      "tier": 0,
-      "nom": "Helmet CM-6M Gas Mask",
+      "nom": "UN Helmet CM-7M Gas Mask",
       "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
     "marbledsarsenal:oak_ghillie_boots": {
@@ -1865,50 +1647,15 @@
       "nom": "Oak Ghillie Boots",
       "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:dark_oak_ghillie_leggings": {
+    "marbledsarsenal:un_military_beret": {
       "tier": 0,
-      "nom": "Dark Oak Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:swat_armor_boots": {
-      "tier": 0,
-      "nom": "SWAT Armor Boots",
-      "protection": "pieds | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
-    },
-    "marbledsarsenal:cm7m_gas_mask": {
-      "tier": 0,
-      "nom": "CM-7M Gas Mask",
+      "nom": "UN Military Beret",
       "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:acacia_ghillie_chestplate": {
+    "marbledsarsenal:black_juggernaut_armor_leggings": {
       "tier": 0,
-      "nom": "Acacia Ghillie Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:dark_oak_ghillie_boots": {
-      "tier": 0,
-      "nom": "Dark Oak Ghillie Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:swat_armor_helmet": {
-      "tier": 0,
-      "nom": "SWAT Armor Helmet",
-      "protection": "tête | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
-    },
-    "marbledsarsenal:birch_ghillie_chestplate": {
-      "tier": 0,
-      "nom": "Birch Ghillie Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:red_military_beret": {
-      "tier": 0,
-      "nom": "Red Military Beret",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:jungle_ghillie_helmet": {
-      "tier": 0,
-      "nom": "Jungle Ghillie Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+      "nom": "Black Juggernaut Armor Leggings",
+      "protection": "jambes | armure 7 | robustesse 3 | recul 0.2 | score 16.667 | tier proposé 5"
     },
     "marbledsarsenal:desert_military_armor_boots": {
       "tier": 2,
@@ -1932,72 +1679,97 @@
         }
       ]
     },
-    "marbledsarsenal:olive_juggernaut_armor_helmet": {
+    "marbledsarsenal:un_helmet_cm6m_gas_mask": {
       "tier": 0,
-      "nom": "Olive Juggernaut Armor Helmet",
-      "protection": "tête | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
+      "nom": "UN Helmet CM-6M Gas Mask",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
     },
-    "marbledsarsenal:azalea_ghillie_chestplate": {
+    "marbledsarsenal:black_military_beret": {
       "tier": 0,
-      "nom": "Azalea Ghillie Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:jungle_ghillie_chestplate": {
-      "tier": 0,
-      "nom": "Jungle Ghillie Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:birch_ghillie_helmet": {
-      "tier": 0,
-      "nom": "Birch Ghillie Helmet",
+      "nom": "Black Military Beret",
       "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:winter_military_armor_boots": {
-      "tier": 2,
-      "nom": "Winter Military Armor Boots",
-      "protection": "pieds | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2",
-      "recette": [
-        {
-          "id": "minecraft:leather",
-          "count": 6,
-          "nom": "Cuir"
-        },
-        {
-          "id": "zombie_extreme:rubber",
-          "count": 4,
-          "nom": "Caoutchouc"
-        },
-        {
-          "id": "minecraft:iron_ingot",
-          "count": 2,
-          "nom": "Lingot de fer"
-        }
-      ]
-    },
-    "marbledsarsenal:un_helmet_cm8m_gas_mask": {
+    "marbledsarsenal:black_gp5_gas_mask": {
       "tier": 0,
-      "nom": "UN Helmet CM-8M Gas Mask",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+      "nom": "Black GP-5 Gas Mask",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:mangrove_ghillie_helmet": {
+      "tier": 0,
+      "nom": "Mangrove Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:oak_ghillie_chestplate": {
+      "tier": 0,
+      "nom": "Oak Ghillie Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+    },
+    "marbledsarsenal:olive_plate_carrier_heavy": {
+      "tier": 0,
+      "nom": "Heavy Olive Plate Carrier",
+      "protection": "torse | armure 8 | robustesse 1.5 | recul 0.1 | score 12.5 | tier proposé 4"
+    },
+    "marbledsarsenal:swat_armor_helmet": {
+      "tier": 0,
+      "nom": "SWAT Armor Helmet",
+      "protection": "tête | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
+    },
+    "marbledsarsenal:oak_ghillie_helmet": {
+      "tier": 0,
+      "nom": "Oak Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:spruce_ghillie_helmet": {
+      "tier": 0,
+      "nom": "Spruce Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
     "marbledsarsenal:cherry_ghillie_helmet": {
       "tier": 0,
       "nom": "Cherry Ghillie Helmet",
       "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:jungle_ghillie_leggings": {
+    "marbledsarsenal:red_military_beret": {
       "tier": 0,
-      "nom": "Jungle Ghillie Leggings",
+      "nom": "Red Military Beret",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:black_juggernaut_armor_helmet": {
+      "tier": 0,
+      "nom": "Black Juggernaut Armor Helmet",
+      "protection": "tête | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
+    },
+    "marbledsarsenal:winter_military_armor_helmet": {
+      "tier": 2,
+      "nom": "Winter Military Armor Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2",
+      "recette": [
+        {
+          "id": "minecraft:iron_ingot",
+          "count": 6,
+          "nom": "Lingot de fer"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 2,
+          "nom": "Cuir"
+        },
+        {
+          "id": "minecraft:white_wool",
+          "count": 2,
+          "nom": "Laine blanche"
+        }
+      ]
+    },
+    "marbledsarsenal:olive_juggernaut_armor_helmet": {
+      "tier": 0,
+      "nom": "Olive Juggernaut Armor Helmet",
+      "protection": "tête | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
+    },
+    "marbledsarsenal:oak_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Oak Ghillie Leggings",
       "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:un_helmet_cm7m_gas_mask": {
-      "tier": 0,
-      "nom": "UN Helmet CM-7M Gas Mask",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:black_juggernaut_armor_boots": {
-      "tier": 0,
-      "nom": "Black Juggernaut Armor Boots",
-      "protection": "pieds | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
     },
     "marbledsarsenal:winter_military_armor_chestplate": {
       "tier": 2,
@@ -2026,25 +1798,308 @@
         }
       ]
     },
-    "marbledsarsenal:jungle_ghillie_boots": {
+    "marbledsarsenal:desert_military_armor_leggings": {
+      "tier": 2,
+      "nom": "Desert Military Armor Leggings",
+      "protection": "jambes | armure 4 | robustesse 1 | recul 0 | score 7.667 | tier proposé 2",
+      "recette": [
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 8,
+          "nom": "Tissu"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 4,
+          "nom": "Cuir"
+        },
+        {
+          "id": "minecraft:iron_ingot",
+          "count": 4,
+          "nom": "Lingot de fer"
+        }
+      ]
+    },
+    "marbledsarsenal:olive_plate_carrier_light": {
       "tier": 0,
-      "nom": "Jungle Ghillie Boots",
+      "nom": "Light Olive Plate Carrier",
+      "protection": "torse | armure 6 | robustesse 0.5 | recul 0 | score 8 | tier proposé 3"
+    },
+    "marbledsarsenal:desert_military_armor_chestplate": {
+      "tier": 2,
+      "nom": "Desert Military Armor Chestplate",
+      "protection": "torse | armure 6 | robustesse 1 | recul 0 | score 8.5 | tier proposé 3",
+      "recette": [
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 10,
+          "nom": "Tissu"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 6,
+          "nom": "Cuir"
+        },
+        {
+          "id": "minecraft:iron_ingot",
+          "count": 6,
+          "nom": "Lingot de fer"
+        }
+      ]
+    },
+    "marbledsarsenal:hazmat_armor_chestplate": {
+      "tier": 0,
+      "nom": "Hazmat Armor Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+    },
+    "marbledsarsenal:jungle_ghillie_chestplate": {
+      "tier": 0,
+      "nom": "Jungle Ghillie Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+    },
+    "marbledsarsenal:olive_combat_helmet": {
+      "tier": 0,
+      "nom": "Olive Combat Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:azalea_ghillie_helmet": {
+      "tier": 0,
+      "nom": "Azalea Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:olive_helmet_cm6m_gas_mask": {
+      "tier": 0,
+      "nom": "Olive Helmet CM-6M Gas Mask",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:dark_oak_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Dark Oak Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:mangrove_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Mangrove Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:desert_military_armor_helmet": {
+      "tier": 2,
+      "nom": "Desert Military Armor Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2",
+      "recette": [
+        {
+          "id": "minecraft:iron_ingot",
+          "count": 6,
+          "nom": "Lingot de fer"
+        },
+        {
+          "id": "minecraft:leather",
+          "count": 2,
+          "nom": "Cuir"
+        },
+        {
+          "id": "zombie_extreme:cloth",
+          "count": 2,
+          "nom": "Tissu"
+        }
+      ]
+    },
+    "marbledsarsenal:birch_ghillie_helmet": {
+      "tier": 0,
+      "nom": "Birch Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:spruce_ghillie_boots": {
+      "tier": 0,
+      "nom": "Spruce Ghillie Boots",
       "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:dark_oak_ghillie_helmet": {
+    "marbledsarsenal:olive_helmet_cm7m_gas_mask": {
       "tier": 0,
-      "nom": "Dark Oak Ghillie Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+      "nom": "Olive Helmet CM-7M Gas Mask",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:riot_armor_leggings": {
+      "tier": 0,
+      "nom": "Riot Armor Leggings",
+      "protection": "jambes | armure 5 | robustesse 2 | recul 0.1 | score 11.333 | tier proposé 3"
+    },
+    "marbledsarsenal:dark_oak_ghillie_chestplate": {
+      "tier": 0,
+      "nom": "Dark Oak Ghillie Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+    },
+    "marbledsarsenal:cherry_ghillie_boots": {
+      "tier": 0,
+      "nom": "Cherry Ghillie Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:azalea_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Azalea Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:un_helmet_cm8m_gas_mask": {
+      "tier": 0,
+      "nom": "UN Helmet CM-8M Gas Mask",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:swat_armor_boots": {
+      "tier": 0,
+      "nom": "SWAT Armor Boots",
+      "protection": "pieds | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
+    },
+    "marbledsarsenal:spruce_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Spruce Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:birch_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Birch Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
     "marbledsarsenal:swat_armor_leggings": {
       "tier": 0,
       "nom": "SWAT Armor Leggings",
       "protection": "jambes | armure 5 | robustesse 2 | recul 0.1 | score 11.333 | tier proposé 3"
     },
-    "marbledsarsenal:olive_helmet_cm8m_gas_mask": {
+    "marbledsarsenal:azalea_ghillie_boots": {
       "tier": 0,
-      "nom": "Olive Helmet CM-8M Gas Mask",
+      "nom": "Azalea Ghillie Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:spruce_ghillie_chestplate": {
+      "tier": 0,
+      "nom": "Spruce Ghillie Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+    },
+    "marbledsarsenal:cherry_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Cherry Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:black_juggernaut_armor_chestplate": {
+      "tier": 0,
+      "nom": "Black Juggernaut Armor Chestplate",
+      "protection": "torse | armure 9 | robustesse 3 | recul 0.2 | score 16.25 | tier proposé 5"
+    },
+    "marbledsarsenal:black_plate_carrier_light": {
+      "tier": 0,
+      "nom": "Light Black Plate Carrier",
+      "protection": "torse | armure 6 | robustesse 0.5 | recul 0 | score 8 | tier proposé 3"
+    },
+    "marbledsarsenal:olive_juggernaut_armor_chestplate": {
+      "tier": 0,
+      "nom": "Olive Juggernaut Armor Chestplate",
+      "protection": "torse | armure 9 | robustesse 3 | recul 0.2 | score 16.25 | tier proposé 5"
+    },
+    "marbledsarsenal:black_plate_carrier_heavy": {
+      "tier": 0,
+      "nom": "Heavy Black Plate Carrier",
+      "protection": "torse | armure 8 | robustesse 1.5 | recul 0.1 | score 12.5 | tier proposé 4"
+    },
+    "marbledsarsenal:hazmat_armor_helmet": {
+      "tier": 0,
+      "nom": "Hazmat Armor Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:cm7m_gas_mask": {
+      "tier": 0,
+      "nom": "CM-7M Gas Mask",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:helmet_cm7m_gas_mask": {
+      "tier": 0,
+      "nom": "Helmet CM-7M Gas Mask",
       "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:winter_military_armor_boots": {
+      "tier": 2,
+      "nom": "Winter Military Armor Boots",
+      "protection": "pieds | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2",
+      "recette": [
+        {
+          "id": "minecraft:leather",
+          "count": 6,
+          "nom": "Cuir"
+        },
+        {
+          "id": "zombie_extreme:rubber",
+          "count": 4,
+          "nom": "Caoutchouc"
+        },
+        {
+          "id": "minecraft:iron_ingot",
+          "count": 2,
+          "nom": "Lingot de fer"
+        }
+      ]
+    },
+    "marbledsarsenal:mangrove_ghillie_chestplate": {
+      "tier": 0,
+      "nom": "Mangrove Ghillie Chestplate",
+      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
+    },
+    "marbledsarsenal:black_juggernaut_armor_boots": {
+      "tier": 0,
+      "nom": "Black Juggernaut Armor Boots",
+      "protection": "pieds | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
+    },
+    "marbledsarsenal:un_combat_helmet": {
+      "tier": 0,
+      "nom": "UN Combat Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:jungle_ghillie_boots": {
+      "tier": 0,
+      "nom": "Jungle Ghillie Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:acacia_ghillie_helmet": {
+      "tier": 0,
+      "nom": "Acacia Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:dark_oak_ghillie_boots": {
+      "tier": 0,
+      "nom": "Dark Oak Ghillie Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:swat_armor_chestplate": {
+      "tier": 0,
+      "nom": "SWAT Armor Chestplate",
+      "protection": "torse | armure 7 | robustesse 2 | recul 0.1 | score 11.75 | tier proposé 4"
+    },
+    "marbledsarsenal:cm8m_gas_mask": {
+      "tier": 0,
+      "nom": "CM-8M Gas Mask",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:jungle_ghillie_leggings": {
+      "tier": 0,
+      "nom": "Jungle Ghillie Leggings",
+      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:helmet_cm6m_gas_mask": {
+      "tier": 0,
+      "nom": "Helmet CM-6M Gas Mask",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:riot_armor_helmet": {
+      "tier": 0,
+      "nom": "Riot Armor Helmet",
+      "protection": "tête | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
+    },
+    "marbledsarsenal:dark_oak_ghillie_helmet": {
+      "tier": 0,
+      "nom": "Dark Oak Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:birch_ghillie_boots": {
+      "tier": 0,
+      "nom": "Birch Ghillie Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
     "marbledsarsenal:winter_military_armor_leggings": {
       "tier": 2,
@@ -2073,19 +2128,54 @@
         }
       ]
     },
-    "marbledsarsenal:olive_juggernaut_armor_chestplate": {
+    "marbledsarsenal:acacia_ghillie_boots": {
       "tier": 0,
-      "nom": "Olive Juggernaut Armor Chestplate",
-      "protection": "torse | armure 9 | robustesse 3 | recul 0.2 | score 16.25 | tier proposé 5"
+      "nom": "Acacia Ghillie Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:spruce_ghillie_chestplate": {
+    "marbledsarsenal:olive_juggernaut_armor_boots": {
       "tier": 0,
-      "nom": "Spruce Ghillie Chestplate",
+      "nom": "Olive Juggernaut Armor Boots",
+      "protection": "pieds | armure 4 | robustesse 3 | recul 0.2 | score 18.333 | tier proposé 5"
+    },
+    "marbledsarsenal:riot_armor_boots": {
+      "tier": 0,
+      "nom": "Riot Armor Boots",
+      "protection": "pieds | armure 3 | robustesse 2 | recul 0.1 | score 13.0 | tier proposé 4"
+    },
+    "marbledsarsenal:olive_helmet_cm8m_gas_mask": {
+      "tier": 0,
+      "nom": "Olive Helmet CM-8M Gas Mask",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:birch_ghillie_chestplate": {
+      "tier": 0,
+      "nom": "Birch Ghillie Chestplate",
       "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
     },
-    "marbledsarsenal:spruce_ghillie_helmet": {
+    "marbledsarsenal:mangrove_ghillie_boots": {
       "tier": 0,
-      "nom": "Spruce Ghillie Helmet",
+      "nom": "Mangrove Ghillie Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:riot_armor_chestplate": {
+      "tier": 0,
+      "nom": "Riot Armor Chestplate",
+      "protection": "torse | armure 7 | robustesse 2 | recul 0.1 | score 11.75 | tier proposé 4"
+    },
+    "marbledsarsenal:hazmat_armor_boots": {
+      "tier": 0,
+      "nom": "Hazmat Armor Boots",
+      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+    },
+    "marbledsarsenal:combat_helmet": {
+      "tier": 0,
+      "nom": "Combat Helmet",
+      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
+    },
+    "marbledsarsenal:cm6m_gas_mask": {
+      "tier": 0,
+      "nom": "CM-6M Gas Mask",
       "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
     "marbledsarsenal:olive_juggernaut_armor_leggings": {
@@ -2093,105 +2183,15 @@
       "nom": "Olive Juggernaut Armor Leggings",
       "protection": "jambes | armure 7 | robustesse 3 | recul 0.2 | score 16.667 | tier proposé 5"
     },
-    "marbledsarsenal:mangrove_ghillie_leggings": {
+    "marbledsarsenal:jungle_ghillie_helmet": {
       "tier": 0,
-      "nom": "Mangrove Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
+      "nom": "Jungle Ghillie Helmet",
+      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     },
-    "marbledsarsenal:un_helmet_cm6m_gas_mask": {
+    "marbledsarsenal:azalea_ghillie_chestplate": {
       "tier": 0,
-      "nom": "UN Helmet CM-6M Gas Mask",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:azalea_ghillie_boots": {
-      "tier": 0,
-      "nom": "Azalea Ghillie Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:helmet_cm7m_gas_mask": {
-      "tier": 0,
-      "nom": "Helmet CM-7M Gas Mask",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:oak_ghillie_chestplate": {
-      "tier": 0,
-      "nom": "Oak Ghillie Chestplate",
+      "nom": "Azalea Ghillie Chestplate",
       "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:olive_helmet_cm6m_gas_mask": {
-      "tier": 0,
-      "nom": "Olive Helmet CM-6M Gas Mask",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:mangrove_ghillie_chestplate": {
-      "tier": 0,
-      "nom": "Mangrove Ghillie Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:hazmat_armor_leggings": {
-      "tier": 0,
-      "nom": "Hazmat Armor Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:hazmat_armor_helmet": {
-      "tier": 0,
-      "nom": "Hazmat Armor Helmet",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:oak_ghillie_leggings": {
-      "tier": 0,
-      "nom": "Oak Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:acacia_ghillie_boots": {
-      "tier": 0,
-      "nom": "Acacia Ghillie Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:black_military_beret": {
-      "tier": 0,
-      "nom": "Black Military Beret",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:helmet_cm8m_gas_mask": {
-      "tier": 0,
-      "nom": "Helmet CM-8M Gas Mask",
-      "protection": "tête | armure 2 | robustesse 0 | recul 0 | score 6.667 | tier proposé 2"
-    },
-    "marbledsarsenal:cherry_ghillie_boots": {
-      "tier": 0,
-      "nom": "Cherry Ghillie Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:dark_oak_ghillie_chestplate": {
-      "tier": 0,
-      "nom": "Dark Oak Ghillie Chestplate",
-      "protection": "torse | armure 3 | robustesse 0 | recul 0 | score 3.75 | tier proposé 1"
-    },
-    "marbledsarsenal:birch_ghillie_boots": {
-      "tier": 0,
-      "nom": "Birch Ghillie Boots",
-      "protection": "pieds | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:cherry_ghillie_leggings": {
-      "tier": 0,
-      "nom": "Cherry Ghillie Leggings",
-      "protection": "jambes | armure 2 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:cm6m_gas_mask": {
-      "tier": 0,
-      "nom": "CM-6M Gas Mask",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
-    },
-    "marbledsarsenal:riot_armor_chestplate": {
-      "tier": 0,
-      "nom": "Riot Armor Chestplate",
-      "protection": "torse | armure 7 | robustesse 2 | recul 0.1 | score 11.75 | tier proposé 4"
-    },
-    "marbledsarsenal:un_military_beret": {
-      "tier": 0,
-      "nom": "UN Military Beret",
-      "protection": "tête | armure 1 | robustesse 0 | recul 0 | score 3.333 | tier proposé 1"
     }
   }
 }
