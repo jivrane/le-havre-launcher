@@ -2,7 +2,7 @@
     "usage_time":  1,
     "number_of_uses":  1,
     "stack_size":  1,
-    "clear_bad_effects":  true,
+    "clear_bad_effects":  false,
     "effect_1":  "minecraft:instant_health 1 1",
     "effect_2":  "minecraft:regeneration 30 1",
     "effect_3":  "minecraft:hunger 60 1",

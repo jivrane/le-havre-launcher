@@ -15,9 +15,6 @@
                  "saturation":  0.6,
                  "use_mode":  "toggle",
                  "heal":  10,
-                 "remove_effects":  [
-                                        "@harmful"
-                                    ],
                  "effects":  [
                                  {
                                      "amplifier":  0,

@@ -11,9 +11,6 @@
                  "draw_time":  14,
                  "put_away_time":  6,
                  "use_mode":  "toggle",
-                 "remove_effects":  [
-                                        "minecraft:poison"
-                                    ],
                  "heal":  8
              }
 }

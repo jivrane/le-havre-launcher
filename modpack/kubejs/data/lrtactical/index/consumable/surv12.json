@@ -12,9 +12,6 @@
                  "put_away_time":  6,
                  "use_mode":  "toggle",
                  "heal":  16,
-                 "remove_effects":  [
-                                        "@harmful"
-                                    ],
                  "max_durability":  3,
                  "effects":  [
                                  {

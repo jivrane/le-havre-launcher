@@ -1,0 +1,152 @@
+{
+    "zmodfood:bint":  {
+                          "soin":  0,
+                          "retirer":  [
+
+                                      ],
+                          "effets":  [
+                                         "minecraft:regeneration 8 0"
+                                     ]
+                      },
+    "zmodfood:aspirin":  {
+                             "soin":  0,
+                             "retirer":  [
+                                             "minecraft:health_boost",
+                                             "minecraft:regeneration"
+                                         ],
+                             "effets":  [
+                                            "minecraft:regeneration 6 0"
+                                        ]
+                         },
+    "zmodfood:tabletki":  {
+                              "soin":  0,
+                              "retirer":  [
+                                              "minecraft:regeneration"
+                                          ],
+                              "effets":  [
+                                             "minecraft:regeneration 8 0"
+                                         ]
+                          },
+    "zmodfood:antiradin":  {
+                               "soin":  0,
+                               "retirer":  [
+                                               "minecraft:regeneration"
+                                           ],
+                               "effets":  [
+                                              "minecraft:regeneration 10 0"
+                                          ]
+                           },
+    "apocaly_soin:morphine":  {
+                                  "soin":  -1,
+                                  "retirer":  [
+
+                                              ],
+                                  "effets":  [
+
+                                             ],
+                                  "contrecoupDelai":  60,
+                                  "contrecoupMessage":  "§4☠ Contrecoup : manque d'opioïdes. Ton corps réclame sa dose…",
+                                  "contrecoup":  [
+                                                     "minecraft:nausea 20 0",
+                                                     "minecraft:blindness 5 0",
+                                                     "minecraft:weakness 180 1",
+                                                     "minecraft:slowness 120 1",
+                                                     "minecraft:mining_fatigue 180 1",
+                                                     "minecraft:hunger 180 2"
+                                                 ]
+                              },
+    "apocaly_soin:adrenaline":  {
+                                    "soin":  -1,
+                                    "retirer":  [
+
+                                                ],
+                                    "effets":  [
+
+                                               ],
+                                    "contrecoupDelai":  60,
+                                    "contrecoupMessage":  "§4☠ Contrecoup : crash d'adrénaline. Ton cœur s'emballe puis lâche…",
+                                    "contrecoup":  [
+                                                       "minecraft:nausea 15 0",
+                                                       "minecraft:blindness 4 0",
+                                                       "minecraft:slowness 60 2",
+                                                       "minecraft:weakness 150 1",
+                                                       "minecraft:mining_fatigue 150 1",
+                                                       "minecraft:hunger 150 2"
+                                                   ]
+                                },
+    "apocaly_soin:stimulant_regenerant":  {
+                                              "soin":  -1,
+                                              "retirer":  [
+
+                                                          ],
+                                              "effets":  [
+
+                                                         ],
+                                              "contrecoupDelai":  60,
+                                              "contrecoupMessage":  "§4☠ Contrecoup : épuisement cellulaire.",
+                                              "contrecoup":  [
+                                                                 "minecraft:nausea 10 0",
+                                                                 "minecraft:weakness 180 0",
+                                                                 "minecraft:slowness 120 0",
+                                                                 "minecraft:mining_fatigue 180 0",
+                                                                 "minecraft:hunger 180 1"
+                                                             ]
+                                          },
+    "apocaly_soin:serum_retablissant":  {
+                                            "soin":  -1,
+                                            "retirer":  [
+
+                                                        ],
+                                            "effets":  [
+
+                                                       ],
+                                            "contrecoupDelai":  30,
+                                            "contrecoupMessage":  "§4☠ Contrecoup : tes organes peinent à suivre le sérum.",
+                                            "contrecoup":  [
+                                                               "minecraft:nausea 20 0",
+                                                               "minecraft:weakness 240 1",
+                                                               "minecraft:slowness 150 1",
+                                                               "minecraft:mining_fatigue 200 1",
+                                                               "minecraft:hunger 200 2"
+                                                           ]
+                                        },
+    "apocaly_soin:serum_retablissant_experimental":  {
+                                                         "soin":  -1,
+                                                         "retirer":  [
+
+                                                                     ],
+                                                         "effets":  [
+
+                                                                    ],
+                                                         "contrecoupDelai":  120,
+                                                         "contrecoupMessage":  "§4☠ Contrecoup : rejet cellulaire. Le sérum expérimental se retourne contre toi…",
+                                                         "contrecoup":  [
+                                                                            "minecraft:poison 15 1",
+                                                                            "minecraft:nausea 30 0",
+                                                                            "minecraft:blindness 10 0",
+                                                                            "minecraft:weakness 300 1",
+                                                                            "minecraft:slowness 240 1",
+                                                                            "minecraft:mining_fatigue 300 2",
+                                                                            "minecraft:hunger 300 2"
+                                                                        ]
+                                                     },
+    "apocaly_soin:stimulant_de_combat":  {
+                                             "soin":  -1,
+                                             "retirer":  [
+
+                                                         ],
+                                             "effets":  [
+
+                                                        ],
+                                             "contrecoupDelai":  60,
+                                             "contrecoupMessage":  "§4☠ Contrecoup : effondrement. Tes muscles ne répondent plus…",
+                                             "contrecoup":  [
+                                                                "minecraft:nausea 30 0",
+                                                                "minecraft:blindness 8 0",
+                                                                "minecraft:weakness 240 2",
+                                                                "minecraft:slowness 120 2",
+                                                                "minecraft:mining_fatigue 240 2",
+                                                                "minecraft:hunger 240 2"
+                                                            ]
+                                         }
+}

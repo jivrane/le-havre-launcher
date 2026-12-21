@@ -11,9 +11,6 @@
                  "draw_time":  12,
                  "put_away_time":  6,
                  "use_mode":  "toggle",
-                 "remove_effects":  [
-                                        "@harmful"
-                                    ],
                  "heal":  10
              }
 }

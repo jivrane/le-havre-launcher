@@ -2,7 +2,7 @@
     "usage_time":  3,
     "number_of_uses":  3,
     "stack_size":  1,
-    "clear_bad_effects":  true,
+    "clear_bad_effects":  false,
     "effect_1":  "minecraft:regeneration 10 1",
     "effect_2":  "minecraft:resistance 15 0",
     "effect_3":  "",

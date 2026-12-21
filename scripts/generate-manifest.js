@@ -61,6 +61,9 @@ function getSha1(filePath) {
   return crypto.createHash('sha1').update(fileBuffer).digest('hex');
 }
 
+// Donnees Quick Skin du serveur (skins, capes, pseudos des joueurs) : jamais publiees, le depot est public.
+const isPrivateData = (name) => /^quickskin-/i.test(name);
+
 function copyFilteredDir(srcDir, destDir) {
   if (!fs.existsSync(srcDir)) return;
   if (!fs.existsSync(destDir)) fs.mkdirSync(destDir, { recursive: true });
@@ -68,7 +71,7 @@ function copyFilteredDir(srcDir, destDir) {
   const entries = fs.readdirSync(srcDir, { withFileTypes: true });
   for (const entry of entries) {
     // Ignorer les backups (.bak, .backup), fichiers désactivés (.disabled), logs, fichiers temporaires
-    if (/\.bak(_\w+)?$/.test(entry.name) || entry.name.endsWith('.backup') || entry.name.endsWith('.disabled') || entry.name.endsWith('.tmp') || entry.name.endsWith('.log') || entry.name.startsWith('.')) {
+    if (isPrivateData(entry.name) || /\.bak(_\w+)?$/.test(entry.name) || entry.name.endsWith('.backup') || entry.name.endsWith('.disabled') || entry.name.endsWith('.tmp') || entry.name.endsWith('.log') || entry.name.startsWith('.')) {
       continue;
     }
 
@@ -94,7 +97,7 @@ function scanModpack(baseDir, currentRelDir = '', urlBase = GITHUB_RAW_BASE) {
   const entries = fs.readdirSync(fullDir, { withFileTypes: true });
 
   for (const entry of entries) {
-    if (/\.bak(_\w+)?$/.test(entry.name) || entry.name.endsWith('.backup') || entry.name.endsWith('.disabled') || entry.name.endsWith('.tmp') || entry.name.endsWith('.log') || entry.name.startsWith('.')) {
+    if (isPrivateData(entry.name) || /\.bak(_\w+)?$/.test(entry.name) || entry.name.endsWith('.backup') || entry.name.endsWith('.disabled') || entry.name.endsWith('.tmp') || entry.name.endsWith('.log') || entry.name.startsWith('.')) {
       continue;
     }
     const relPath = path.join(currentRelDir, entry.name).replace(/\\/g, '/');

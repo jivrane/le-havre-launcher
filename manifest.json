@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-20T22:55:17.867Z",
+  "generatedAt": "2026-12-21T13:01:11.011Z",
   "staff": [
     "49472cd6caab40138f4ca7df956cbaf4",
     "468ce3a9843b4d4b83d44b07df342b24",
@@ -12,8 +12,8 @@
   "files": [
     {
       "path": "config/Apocaly Soin items/adrenaline.json",
-      "size": 449,
-      "sha1": "3bbeb15d0f87034899ae178b9908e47a8bfd4d05",
+      "size": 429,
+      "sha1": "c4ee9502ae332151f20de69720e37abdae75024c",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/Apocaly%20Soin%20items/adrenaline.json"
     },
     {
@@ -42,14 +42,14 @@
     },
     {
       "path": "config/Apocaly Soin items/cms.json",
-      "size": 382,
-      "sha1": "1391378c0aad827b64f47282e0064b7eb5bb4826",
+      "size": 383,
+      "sha1": "7d45f17702effa84bf08aea8d65079cd77876fb5",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/Apocaly%20Soin%20items/cms.json"
     },
     {
       "path": "config/Apocaly Soin items/morphine.json",
-      "size": 452,
-      "sha1": "782595e8ddcd6358e1c14ed6e84e274613bb70cf",
+      "size": 431,
+      "sha1": "c403d4fda18f5021b6d6f887f7a1ef2ae5ebaf91",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/Apocaly%20Soin%20items/morphine.json"
     },
     {
@@ -66,32 +66,32 @@
     },
     {
       "path": "config/Apocaly Soin items/serum_retablissant.json",
-      "size": 408,
-      "sha1": "fde33e38be2683088491e6c33e8d612eb66b55f7",
+      "size": 409,
+      "sha1": "b6dc0ad1ddd7c0f8911cc1a0ed4c199606654c64",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/Apocaly%20Soin%20items/serum_retablissant.json"
     },
     {
       "path": "config/Apocaly Soin items/serum_retablissant_experimental.json",
-      "size": 484,
-      "sha1": "adc976a53faa95c677cd768fdee36b39f29fa1d2",
+      "size": 485,
+      "sha1": "31a474ac48e7a838ea7a3586a925c9a479d58fe2",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/Apocaly%20Soin%20items/serum_retablissant_experimental.json"
     },
     {
       "path": "config/Apocaly Soin items/stimulant_de_combat.json",
-      "size": 448,
-      "sha1": "9d95433ca8b772d721148053eb3b64ca1fc3c405",
+      "size": 427,
+      "sha1": "1a3bbd78ba6a1a3ed5d5e0ddcf5e1e659ae5bada",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/Apocaly%20Soin%20items/stimulant_de_combat.json"
     },
     {
       "path": "config/Apocaly Soin items/stimulant_regenerant.json",
-      "size": 431,
-      "sha1": "e75771a4c9b7eef045ba419feda3639fa7f88fbb",
+      "size": 411,
+      "sha1": "d975c57493172f5b23ed6b504158bcfbcfa00a57",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/Apocaly%20Soin%20items/stimulant_regenerant.json"
     },
     {
       "path": "config/Apocaly Soin items/stimulant_regenerant_experimental.json",
-      "size": 426,
-      "sha1": "c255ac00869bdc82ca46f16576d7d6b334f84110",
+      "size": 427,
+      "sha1": "ae4e4380f4e147712400418418666d917cb497e5",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/Apocaly%20Soin%20items/stimulant_regenerant_experimental.json"
     },
     {
@@ -756,8 +756,8 @@
     },
     {
       "path": "config/lehavre/overdose.json",
-      "size": 4755,
-      "sha1": "9e1e777bc6e52321fa63d183defbf610f1e43bda",
+      "size": 13447,
+      "sha1": "b77da390b8c457d4e79826b54ec02c0ea2c1a732",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/overdose.json"
     },
     {
@@ -777,6 +777,12 @@
       "size": 3816,
       "sha1": "64034d6863efce785b0f04ef30b182c776978d1d",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/sequelles.json"
+    },
+    {
+      "path": "config/lehavre/soins_effets.json",
+      "size": 9172,
+      "sha1": "4ffb01669dfbfa32896053f76d7588b0ca2bad46",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/soins_effets.json"
     },
     {
       "path": "config/lehavre/soins_requis.json",
@@ -1092,32 +1098,32 @@
     },
     {
       "path": "kubejs/data/lrtactical/index/consumable/ai2.json",
-      "size": 658,
-      "sha1": "beb65d6e70baf646404615635de1bb5aa99d8c54",
+      "size": 519,
+      "sha1": "e859d2442be66e87e4155a3d21686aacfb283cbc",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/data/lrtactical/index/consumable/ai2.json"
     },
     {
       "path": "kubejs/data/lrtactical/index/consumable/blood_pack.json",
-      "size": 1145,
-      "sha1": "8d049716f3136fb477ea60145679abfe852c37c8",
+      "size": 1014,
+      "sha1": "1b42385485a087a77742127403abb5f8076a9039",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/data/lrtactical/index/consumable/blood_pack.json"
     },
     {
       "path": "kubejs/data/lrtactical/index/consumable/carfak.json",
-      "size": 658,
-      "sha1": "f487047b60a5003b27a21e330188d3e8f0839be6",
+      "size": 527,
+      "sha1": "9d8e04f5fa7b93f74ed40a1181cbbc5a83d8c349",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/data/lrtactical/index/consumable/carfak.json"
     },
     {
       "path": "kubejs/data/lrtactical/index/consumable/cms.json",
-      "size": 697,
-      "sha1": "2cccae06c27ae8ffd8d18453af6a8b22856e3c74",
+      "size": 566,
+      "sha1": "fe70994564fd32fade1d6066f384cd4fea92b78d",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/data/lrtactical/index/consumable/cms.json"
     },
     {
       "path": "kubejs/data/lrtactical/index/consumable/surv12.json",
-      "size": 1072,
-      "sha1": "eb0cfcc1923beac55872bda762c0064ebb2b9204",
+      "size": 941,
+      "sha1": "aff0fdefc6dd1a88e1b574e29b2fe2f1953500df",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/data/lrtactical/index/consumable/surv12.json"
     },
     {
@@ -1554,8 +1560,8 @@
     },
     {
       "path": "mods/lehavre-1.0.0.jar",
-      "size": 1708696,
-      "sha1": "689f40df74f00db8d00c3b79c8667e6def0b0524",
+      "size": 1738730,
+      "sha1": "b64e37ebaf772fdd67f70e17283ea99fa94dea11",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {
@@ -1671,6 +1677,12 @@
       "size": 52205,
       "sha1": "bcb4bbb1052f49ed4fe6e7d5d7f91f68d45c3fe3",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/Prism-1.20.1-forge-1.0.5.jar"
+    },
+    {
+      "path": "mods/Quick Skin - Forge - 1.20.1-5.0.3.jar",
+      "size": 6172572,
+      "sha1": "68b10516376cd60b56b6028b0700e01c7f465f2a",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/Quick%20Skin%20-%20Forge%20-%201.20.1-5.0.3.jar"
     },
     {
       "path": "mods/rechiseled-1.2.5-forge-mc1.20.1.jar",
