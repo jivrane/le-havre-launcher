@@ -1,5 +1,7 @@
 import React from 'react';
 import { Minus, Square, X, ShieldAlert, Radio } from 'lucide-react';
+// Version changée par scripts/publier-launcher.mjs avant chaque build : toujours celle installée
+import { version } from '../../package.json';
 
 export default function TitleBar({ serverOnline }) {
   const handleMinimize = () => window.electronAPI?.minimizeWindow();
@@ -13,7 +15,7 @@ export default function TitleBar({ serverOnline }) {
         <div className="flex items-center space-x-1.5 font-stencil font-bold tracking-wider text-amber-500">
           <ShieldAlert className="w-4 h-4 text-amber-500 animate-pulse" />
           <span>LE HAVRE</span>
-          <span className="text-gray-500 text-[10px] font-mono-tech tracking-normal">B.A.S.E. v1.0.0</span>
+          <span className="text-gray-500 text-[10px] font-mono-tech tracking-normal">B.A.S.E. v{version}</span>
         </div>
 
         <div className="h-3 w-px bg-gray-800"></div>
