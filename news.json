@@ -1,23 +1,71 @@
 {
-  "_aide": "Transmissions affichées dans le launcher. Badges : URGENT (rouge), DIRECTIVE (orange), SYSTÈME (vert), autre (bleu). Publier avec scripts/sync-and-push.ps1.",
+  "_aide": "Mises à jour du serveur affichées dans le launcher, la plus récente en premier (20 maximum). Badges : NOUVEAUTÉ (vert), ÉQUILIBRAGE (orange), URGENT (rouge), autre (bleu). Publier avec scripts/sync-and-push.bat.",
   "news": [
     {
-      "badge": "URGENT",
-      "title": "Transmission #104 : Cargaison TACZ reçue",
-      "date": "24 NOV 2026",
-      "content": "De nouveaux fusils et accessoires tactiques ont été découverts dans les décombres du secteur portuaire. Pensez à calibrer vos optiques."
+      "badge": "NOUVEAUTÉ",
+      "title": "Métiers et grades",
+      "date": "25 DÉC 2026",
+      "content": "Cinq métiers : Médecin, Artisan, Agroalimentaire, Garde et Scientifique, avec 5 grades chacun. Ton grade ajoute de +4 à +20 à tes /roll liés au métier. Tape /metier pour voir les tiens."
     },
     {
-      "badge": "DIRECTIVE",
-      "title": "Protocole d'évacuation des zones contaminées",
-      "date": "21 NOV 2026",
-      "content": "Des pics de radiations ont été détectés en périphérie. Munissez-vous impérativement de filtres et de kits médicaux avant toute expédition."
+      "badge": "ÉQUILIBRAGE",
+      "title": "Armes et accessoires",
+      "date": "25 DÉC 2026",
+      "content": "Les viseurs LesRaisins ne multiplient plus les dégâts. Les HK416, les P90 spéciaux et le Vector violet perdent moins de dégâts à longue distance."
     },
     {
-      "badge": "SYSTÈME",
-      "title": "Mise à niveau du SAS de synchronisation",
-      "date": "18 NOV 2026",
-      "content": "Le launcher vérifie désormais vos configurations et textures d'armes sans aucun temps mort. Bon déploiement à tous les survivants."
+      "badge": "NOUVEAUTÉ",
+      "title": "Porter un joueur",
+      "date": "21 DÉC 2026",
+      "content": "Accroupi + clic droit à main nue sur un joueur pour le porter sur l'épaule, pareil pour le poser. Le porteur ne peut plus se servir de ses mains. Le porté peut se débattre en restant accroupi 4 secondes."
+    },
+    {
+      "badge": "ÉQUILIBRAGE",
+      "title": "Soins : effets selon le palier",
+      "date": "21 DÉC 2026",
+      "content": "Plus un soin est avancé, plus il soigne, mais plus il charge l'overdose. Les soins de tier 5 ont un gros contrecoup quand leur bonus s'arrête. Plus rien ne retire un effet négatif : il faut attendre qu'il passe."
+    },
+    {
+      "badge": "ÉQUILIBRAGE",
+      "title": "Naloxone",
+      "date": "20 DÉC 2026",
+      "content": "Elle stoppe toujours l'overdose, mais ne retire plus que la moitié de la toxicité et immobilise le patient pendant 2 min 30."
+    },
+    {
+      "badge": "ÉQUILIBRAGE",
+      "title": "Crafts et Fonderie",
+      "date": "15 DÉC 2026",
+      "content": "Tous les ingrédients se récoltent ou se fabriquent, sans dépendre des monstres. Les lingots ne sortent plus que de la Fonderie : 4 minerais bruts et du charbon pour 1 lingot. L'acier se fabrique avec du fer et du charbon."
+    },
+    {
+      "badge": "NOUVEAUTÉ",
+      "title": "Récolte et bûcheronnage",
+      "date": "14 DÉC 2026",
+      "content": "Les ressources se récoltent au clic droit avec le bon outil, puis les points épuisés se régénèrent. Une hache est obligatoire pour le bois."
+    },
+    {
+      "badge": "NOUVEAUTÉ",
+      "title": "Table de création d'armure",
+      "date": "13 DÉC 2026",
+      "content": "Les armuriers fabriquent les tenues sur une table dédiée, classées du tier 1 au tier 5."
+    },
+    {
+      "badge": "ÉQUILIBRAGE",
+      "title": "Armures et dégâts des armes",
+      "date": "13 DÉC 2026",
+      "content": "Chaque tier d'armure a sa protection et sa durabilité (600 à 1500). Les dégâts sont réglés par catégorie : pistolets et SMG 4-5, fusils et mitrailleuses 6-7, snipers 12-15, fusils à pompe 24 de près. Quelques armes spéciales font exception."
+    },
+    {
+      "badge": "NOUVEAUTÉ",
+      "title": "Fonderie, pioches et minage",
+      "date": "11 DÉC 2026",
+      "content": "Une grande fonderie en briques pour fondre les métaux, trois pioches (fer, acier, acier renforcé) et un minage au clic droit avec des filons qui réapparaissent."
+    },
+    {
+      "badge": "NOUVEAUTÉ",
+      "title": "Système médical",
+      "date": "10 DÉC 2026",
+      "content": "Table de Médecine à 5 paliers, laboratoire, séquelles et overdoses : le système médical est maintenant un mod du serveur."
     }
   ]
 }
