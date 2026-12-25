@@ -1,5 +1,5 @@
 // ========================================================
-// SYSTÈME ROLEPLAY : /roll (8 catégories uniques) & /me
+// SYSTÈME ROLEPLAY : /roll (9 catégories uniques) & /me
 // Format sobre & épuré - Portée locale (10 blocs max)
 // Mode Staff (/staff, /modestaff, /staffmode) pour visionner les actions & rolls
 // Serveur EternalZ (Forge 1.20.1 - KubeJS)
@@ -7,7 +7,7 @@
 
 const RP_MAX_DISTANCE = 10; // Portée maximale normale en blocs (10 blocs max)
 
-// Les 8 catégories uniques officielles de roll
+// Les 9 catégories uniques officielles de roll
 const ROLL_CONFIG = {
     'classique':  { name: 'Classique',  color: '§6', isBlessure: false },
     'blessure':   { name: 'Blessure',   color: '§4', isBlessure: true  },
@@ -15,8 +15,9 @@ const ROLL_CONFIG = {
     'creations':  { name: 'Créations',  color: '§a', isBlessure: false },
     'infections': { name: 'Infections', color: '§5', isBlessure: false },
     'artisana':   { name: 'Artisana',   color: '§e', isBlessure: false },
-    'survie':     { name: 'Survie',     color: '§2', isBlessure: false },
-    'combat':     { name: 'Combat',     color: '§c', isBlessure: false }
+    'comprehension': { name: 'Compréhension', color: '§9', isBlessure: false },
+    'recolte':    { name: 'Récolte',    color: '§2', isBlessure: false },
+    'force':      { name: 'Force',      color: '§c', isBlessure: false }
 };
 
 /**
@@ -176,7 +177,19 @@ function performRoll(source, key) {
         let cfg = ROLL_CONFIG[key] || ROLL_CONFIG['classique'];
 
         // Tirage aléatoire entre 1 et 100
-        let score = Math.floor(Math.random() * 100) + 1;
+        let naturel = Math.floor(Math.random() * 100) + 1;
+
+        // Bonus de métier (metier_system.js) : s'ajoute au dé, plafonné à 100.
+        // Un dé naturel de 10 ou moins ne reçoit pas de bonus : il reste un échec critique (ou RPK), quel que soit le grade.
+        let bonus = 0;
+        try {
+            if (source.player && typeof global.getMetierRollBonus === 'function') {
+                bonus = Number(global.getMetierRollBonus(source.player, key)) || 0;
+            }
+        } catch (e) {
+            console.error('Bonus de métier ignoré : ' + e);
+        }
+        let score = naturel <= 10 ? naturel : Math.min(100, naturel + bonus);
         let resultText = '';
         let scoreColor = '§f';
 
@@ -218,7 +231,7 @@ function performRoll(source, key) {
         // Récupération sécurisée du Nom / Pseudo RP
         let playerName = getRPName(source.player, source);
 
-        // Formatage sobre et élégant du roll
+        // Formatage sobre et élégant du roll : seul le score final, bonus compris, est affiché
         let msg = `§7[${cfg.color}Roll ${cfg.name}§7] §f${playerName} §8» ${scoreColor}${score}§7/100 §8| ${resultText}`;
 
         // Diffusion locale (10 blocs) + vision globale pour les staffs en Mode Staff
@@ -234,7 +247,7 @@ ServerEvents.commandRegistry(event => {
     const { commands: Commands, arguments: Arguments } = event;
 
     // ==========================================
-    // COMMANDE /roll (Exactement 8 catégories)
+    // COMMANDE /roll (Exactement 9 catégories)
     // ==========================================
     let rollCommand = Commands.literal('roll')
         .executes(c => performRoll(c.source, 'classique'))
@@ -244,8 +257,9 @@ ServerEvents.commandRegistry(event => {
         .then(Commands.literal('creations').executes(c => performRoll(c.source, 'creations')))
         .then(Commands.literal('infections').executes(c => performRoll(c.source, 'infections')))
         .then(Commands.literal('artisana').executes(c => performRoll(c.source, 'artisana')))
-        .then(Commands.literal('survie').executes(c => performRoll(c.source, 'survie')))
-        .then(Commands.literal('combat').executes(c => performRoll(c.source, 'combat')));
+        .then(Commands.literal('comprehension').executes(c => performRoll(c.source, 'comprehension')))
+        .then(Commands.literal('recolte').executes(c => performRoll(c.source, 'recolte')))
+        .then(Commands.literal('force').executes(c => performRoll(c.source, 'force')));
 
     event.register(rollCommand);
 

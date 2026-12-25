@@ -29,41 +29,41 @@
     {
       "tier": 1,
       "titre": "Couture de survie",
-      "sousTitre": "Apprenti",
+      "sousTitre": "Couture de survie",
       "couleur": "§a",
-      "badge": "§a[Tier 1 - Apprenti]",
+      "badge": "§a[Tier 1 - Apprenti(e) Armurier]",
       "description": "Vêtements renforcés, cuir et protections de fortune."
     },
     {
       "tier": 2,
       "titre": "Protections légères",
-      "sousTitre": "Armurier",
+      "sousTitre": "Protections légères",
       "couleur": "§b",
-      "badge": "§b[Tier 2 - Armurier]",
+      "badge": "§b[Tier 2 - Novice Armurier]",
       "description": "Gilets souples, casques légers et tenues de terrain."
     },
     {
       "tier": 3,
       "titre": "Équipement militaire",
-      "sousTitre": "Armurier confirmé",
+      "sousTitre": "Équipement militaire",
       "couleur": "§e",
-      "badge": "§e[Tier 3 - Confirmé]",
+      "badge": "§e[Tier 3 - Confirmé(e) Armurier]",
       "description": "Gilets pare-balles, casques militaires et plaques d'acier."
     },
     {
       "tier": 4,
       "titre": "Protections lourdes",
-      "sousTitre": "Maître armurier",
+      "sousTitre": "Protections lourdes",
       "couleur": "§6",
-      "badge": "§6[Tier 4 - Maître]",
+      "badge": "§6[Tier 4 - Expert(e) Armurier]",
       "description": "Plaques céramique, armures lourdes et équipements spéciaux."
     },
     {
       "tier": 5,
       "titre": "Armement d'élite",
-      "sousTitre": "Armurier d'élite",
+      "sousTitre": "Armement d'élite",
       "couleur": "§d",
-      "badge": "§d§l[Tier 5 - Élite]",
+      "badge": "§d§l[Tier 5 - Maître Armurier]",
       "description": "Équipements tactiques de pointe et armures expérimentales."
     }
   ],

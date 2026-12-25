@@ -1,7 +1,7 @@
 {
   "douleur": {
     "minTier": 1,
-    "tierName": "Tier 1 (Débutant)",
+    "tierName": "Tier 1 (Apprenti(e) Médecin)",
     "items": [
       "zmodfood:aspirin",
       "apocaly_soin:baume_golden_star",
@@ -11,7 +11,7 @@
   },
   "epuisement": {
     "minTier": 1,
-    "tierName": "Tier 1 (Débutant)",
+    "tierName": "Tier 1 (Apprenti(e) Médecin)",
     "items": [
       "zmodfood:tabletki",
       "minecraft:honey_bottle",
@@ -21,7 +21,7 @@
   },
   "poison": {
     "minTier": 1,
-    "tierName": "Tier 1 (Débutant)",
+    "tierName": "Tier 1 (Apprenti(e) Médecin)",
     "items": [
       "minecraft:milk_bucket",
       "zmodfood:antiradin",
@@ -31,7 +31,7 @@
   },
   "hemorragie": {
     "minTier": 2,
-    "tierName": "Tier 2 (Intermédiaire)",
+    "tierName": "Tier 2 (Novice Médecin)",
     "items": [
       "apocaly_soin:pansement_hemostatique",
       "lrtactical:consumable",
@@ -41,7 +41,7 @@
   },
   "infection": {
     "minTier": 2,
-    "tierName": "Tier 2 (Intermédiaire)",
+    "tierName": "Tier 2 (Novice Médecin)",
     "items": [
       "lrtactical:consumable",
       "zmodfood:aspirin",
@@ -51,7 +51,7 @@
   },
   "traumatisme": {
     "minTier": 2,
-    "tierName": "Tier 2 (Intermédiaire)",
+    "tierName": "Tier 2 (Novice Médecin)",
     "items": [
       "apocaly_soin:antidouleurs",
       "zmodfood:aspirin",
@@ -61,7 +61,7 @@
   },
   "brulure": {
     "minTier": 2,
-    "tierName": "Tier 2 (Intermédiaire)",
+    "tierName": "Tier 2 (Novice Médecin)",
     "items": [
       "lrtactical:consumable",
       "apocaly_soin:baume_golden_star",
@@ -71,7 +71,7 @@
   },
   "inconscient": {
     "minTier": 5,
-    "tierName": "Tier 5 (Sommet Médical)",
+    "tierName": "Tier 5 (Maître Médecin)",
     "items": [
       "apocaly_soin:adrenaline",
       "lrtactical:consumable"
@@ -80,7 +80,7 @@
   },
   "fracture": {
     "minTier": 3,
-    "tierName": "Tier 3 (Expert - Chirurgie)",
+    "tierName": "Tier 3 (Confirmé(e) Médecin - Chirurgie)",
     "items": [
       "apocaly_soin:cms",
       "lrtactical:consumable"
@@ -89,7 +89,7 @@
   },
   "irradie": {
     "minTier": 3,
-    "tierName": "Tier 3 (Expert - Chirurgie)",
+    "tierName": "Tier 3 (Confirmé(e) Médecin - Chirurgie)",
     "items": [
       "zmodfood:antiradin",
       "lrtactical:consumable"
@@ -98,7 +98,7 @@
   },
   "amputation": {
     "minTier": 4,
-    "tierName": "Tier 4 (Exceptionnel)",
+    "tierName": "Tier 4 (Expert(e) Médecin)",
     "items": [
       "lrtactical:consumable",
       "apocaly_soin:stimulant_regenerant_experimental"

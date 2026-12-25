@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-21T13:01:11.011Z",
+  "generatedAt": "2026-12-25T12:22:41.013Z",
   "staff": [
     "49472cd6caab40138f4ca7df956cbaf4",
     "468ce3a9843b4d4b83d44b07df342b24",
@@ -786,14 +786,14 @@
     },
     {
       "path": "config/lehavre/soins_requis.json",
-      "size": 2688,
-      "sha1": "6c6b2c6ee0f632228cb2d4f68c054a57cedfd68d",
+      "size": 2762,
+      "sha1": "b1db6b8b1b971a3897010742a6065df402f69505",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/soins_requis.json"
     },
     {
       "path": "config/lehavre/table_armure.json",
-      "size": 67721,
-      "sha1": "fae4975d9a3d9d919de0bd59565ab775bb5d3e43",
+      "size": 67801,
+      "sha1": "9bc70f8e10a74892c1afb037f85e69cd844e62c2",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/table_armure.json"
     },
     {
@@ -804,8 +804,8 @@
     },
     {
       "path": "config/lehavre/tiers.json",
-      "size": 2233,
-      "sha1": "0f4b9aa0be0adfe5a50730f86df40edd141547df",
+      "size": 2257,
+      "sha1": "2eeaff9fbe4fa3cbf21e1aa38edaea46ded98431",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/tiers.json"
     },
     {
@@ -1169,6 +1169,12 @@
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/medicine_table.js"
     },
     {
+      "path": "kubejs/server_scripts/metier_system.js",
+      "size": 8044,
+      "sha1": "44eac4d6e8fae40cf1e95fd66eac0a785a804b71",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/metier_system.js"
+    },
+    {
       "path": "kubejs/server_scripts/narration_system.js",
       "size": 8701,
       "sha1": "b16a7d981440edc23ce3d135f30f1c6d0e63fcef",
@@ -1206,8 +1212,8 @@
     },
     {
       "path": "kubejs/server_scripts/rp_system.js",
-      "size": 13782,
-      "sha1": "1bb4dac0e80407a2dc15d9e8025c4e86f4adb7b0",
+      "size": 14626,
+      "sha1": "0193eb43f2865aff03e5c0dd815c3acada4150f5",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/server_scripts/rp_system.js"
     },
     {
