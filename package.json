@@ -1,6 +1,6 @@
 {
   "name": "le-havre-launcher",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Launcher officiel pour le serveur Minecraft Post-Apocalyptique Le Havre",
   "author": "Le Havre",
   "main": "electron/main.js",
