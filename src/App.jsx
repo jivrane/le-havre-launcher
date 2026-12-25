@@ -50,6 +50,25 @@ export default function App() {
     return () => window.removeEventListener('focus', refreshSkin);
   }, [user, gameRunning]);
 
+  // Notes publiées en ligne (repli : liste intégrée)
+  const refreshNews = () => {
+    window.electronAPI?.getNews().then((items) => {
+      if (Array.isArray(items) && items.length > 0) setNews(items);
+    }).catch(() => {});
+  };
+
+  // Relues au retour sur le launcher et toutes les 5 min : GitHub peut servir l'ancien fichier
+  // pendant quelques minutes après une publication
+  useEffect(() => {
+    refreshNews();
+    window.addEventListener('focus', refreshNews);
+    const timer = setInterval(refreshNews, 5 * 60 * 1000);
+    return () => {
+      window.removeEventListener('focus', refreshNews);
+      clearInterval(timer);
+    };
+  }, []);
+
   // Charger profil et paramètres au démarrage
   useEffect(() => {
     async function init() {
@@ -69,11 +88,6 @@ export default function App() {
         // Mise à jour automatique du launcher
         window.electronAPI.onUpdateStatus(setUpdateStatus);
         window.electronAPI.getUpdateStatus().then((s) => s && setUpdateStatus(s)).catch(() => {});
-
-        // Transmissions publiées en ligne (repli : liste intégrée)
-        window.electronAPI.getNews().then((items) => {
-          if (Array.isArray(items) && items.length > 0) setNews(items);
-        }).catch(() => {});
 
         // Écoute de la progression de synchronisation
         window.electronAPI.onSyncProgress((data) => {
@@ -294,7 +308,7 @@ export default function App() {
               <ServerStatusCard 
                 serverStatus={serverStatus}
                 serverInfo={isStaff ? serverInfo : null}
-                onRefresh={() => refreshServer()} 
+                onRefresh={() => { refreshServer(); refreshNews(); }} 
               />
               <div className="flex-1 min-h-0 overflow-hidden">
                 <NewsTransmissions news={news} />
