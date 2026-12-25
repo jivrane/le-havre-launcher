@@ -2,6 +2,7 @@ import React from 'react';
 import { Activity, Wifi, WifiOff, Users, RadioTower } from 'lucide-react';
 
 export default function ServerStatusCard({ serverStatus, serverInfo, onRefresh }) {
+  // serverInfo n'est fourni que pour le staff : l'adresse ne s'affiche jamais chez un joueur
   const address = serverInfo?.ip
     ? `${serverInfo.ip}${serverInfo.port && serverInfo.port !== 25565 ? `:${serverInfo.port}` : ''}`
     : '---';
@@ -66,9 +67,13 @@ export default function ServerStatusCard({ serverStatus, serverInfo, onRefresh }
 
       {/* Message de transmission d'urgence (MOTD) */}
       <div className="mt-3 pt-2.5 border-t border-gray-800/60 flex items-center justify-between text-[11px] font-mono-tech">
-        <span className="text-gray-500">FRÉQUENCE: <span className="text-gray-300 select-text">{address}</span>
-          {serverInfo?.custom && <span className="text-sky-400 ml-1">(adresse staff)</span>}
-        </span>
+        {serverInfo ? (
+          <span className="text-gray-500">FRÉQUENCE: <span className="text-gray-300 select-text">{address}</span>
+            {serverInfo.custom && <span className="text-sky-400 ml-1">(adresse staff)</span>}
+          </span>
+        ) : (
+          <span className="text-gray-500">FRÉQUENCE: <span className="text-gray-300">CLASSIFIÉE</span></span>
+        )}
         <span className="text-amber-500/90 flex items-center">
           <Activity className="w-3 h-3 mr-1 animate-pulse" />
           FORGE 1.20.1

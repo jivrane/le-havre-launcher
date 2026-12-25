@@ -24,6 +24,7 @@ export default function App() {
   const [updateError, setUpdateError] = useState(null);
   const [isStaff, setIsStaff] = useState(false);
   const [serverInfo, setServerInfo] = useState(null);
+  const [skin, setSkin] = useState(null); // skin Quick Skin (data URL), null = skin officiel
 
   const refreshStaff = () => {
     window.electronAPI?.getStaffStatus()
@@ -33,6 +34,21 @@ export default function App() {
       })
       .catch(() => setIsStaff(false));
   };
+
+  const refreshSkin = () => {
+    window.electronAPI?.getSkin().then(setSkin).catch(() => setSkin(null));
+  };
+
+  // Le skin a pu changer en jeu : on le relit quand le joueur revient sur le launcher
+  useEffect(() => {
+    if (!user) {
+      setSkin(null);
+      return undefined;
+    }
+    refreshSkin();
+    window.addEventListener('focus', refreshSkin);
+    return () => window.removeEventListener('focus', refreshSkin);
+  }, [user, gameRunning]);
 
   // Charger profil et paramètres au démarrage
   useEffect(() => {
@@ -125,6 +141,8 @@ export default function App() {
     }
     setUser(null);
     setIsStaff(false);
+    setServerInfo(null);
+    refreshServer();
   };
 
   const handleStaffPackChange = (useStaffPack) => {
@@ -275,7 +293,7 @@ export default function App() {
             <div className="col-span-7 flex flex-col space-y-4 h-full min-h-0">
               <ServerStatusCard 
                 serverStatus={serverStatus}
-                serverInfo={serverInfo}
+                serverInfo={isStaff ? serverInfo : null}
                 onRefresh={() => refreshServer()} 
               />
               <div className="flex-1 min-h-0 overflow-hidden">
@@ -287,6 +305,7 @@ export default function App() {
             <div className="col-span-5 flex flex-col justify-between space-y-4 h-full">
               <SurvivorProfileCard 
                 user={user} 
+                skin={skin}
                 onLogin={handleLogin} 
                 onLogout={handleLogout} 
                 loading={authLoading}

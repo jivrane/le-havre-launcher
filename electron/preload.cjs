@@ -11,6 +11,7 @@ contextBridge.exposeInMainWorld('electronAPI', {
   logout: () => ipcRenderer.invoke('auth-logout'),
   getUserProfile: () => ipcRenderer.invoke('auth-get-user'),
   getStaffStatus: () => ipcRenderer.invoke('staff-get'),
+  getSkin: () => ipcRenderer.invoke('skin-get'),
 
   // Paramètres & Config
   getSettings: () => ipcRenderer.invoke('settings-get'),

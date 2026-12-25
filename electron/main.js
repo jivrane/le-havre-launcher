@@ -4,9 +4,11 @@ import fs from 'fs';
 import { fileURLToPath } from 'url';
 import { createRequire } from 'module';
 import net from 'net';
+import dns from 'dns/promises';
 import { Auth } from 'msmc';
 import { synchronizeGameFiles, isStaffMember } from './syncManager.js';
 import { launchMinecraft } from './gameLauncher.js';
+import { getQuickSkin } from './quickSkin.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -344,7 +346,9 @@ ipcMain.handle('settings-save', async (_event, settings) => {
   }
   return saveSettings(settings);
 });
+// L'adresse n'est transmise à l'interface que pour le staff : un joueur ne doit pas la voir.
 ipcMain.handle('server-info', async () => {
+  if (!(await isCurrentUserStaff())) return null;
   const { ip, port, custom } = await getEffectiveServer();
   return { ip, port, custom };
 });
@@ -394,6 +398,18 @@ ipcMain.handle('staff-get', async () => ({ isStaff: await isCurrentUserStaff() }
 // IPC : Profil utilisateur
 ipcMain.handle('auth-get-user', () => publicProfile(readProfile()));
 
+// IPC : skin choisi en jeu avec Quick Skin (null = skin officiel du compte)
+ipcMain.handle('skin-get', async () => {
+  const profile = readProfile();
+  if (!profile) return null;
+  try {
+    return await getQuickSkin({ gameDir: loadSettings().gameDir, appData: app.getPath('appData'), uuid: profile.uuid });
+  } catch (e) {
+    console.warn('Skin Quick Skin illisible:', e.message);
+    return null;
+  }
+});
+
 ipcMain.handle('auth-logout', () => {
   try {
     if (fs.existsSync(userFile)) {
@@ -440,11 +456,26 @@ ipcMain.handle('auth-microsoft-login', async () => {
   }
 });
 
+// Comme Minecraft : un nom de domaine sur le port par défaut peut renvoyer vers un autre hôte
+// et un autre port (enregistrement SRV, utilisé par les adresses playit sans port).
+async function resolveServer(host, port) {
+  if ((port || 25565) === 25565 && !net.isIP(host)) {
+    try {
+      const [srv] = await dns.resolveSrv(`_minecraft._tcp.${host}`);
+      if (srv) return { host: srv.name, port: srv.port };
+    } catch {
+      // pas d'enregistrement SRV : l'adresse s'utilise telle quelle
+    }
+  }
+  return { host, port: port || 25565 };
+}
+
 // IPC : Ping du serveur Minecraft
 // L'adresse vient toujours du processus principal (server.json ou réglage staff), jamais de l'interface.
 ipcMain.handle('server-ping', async () => {
-  const { ip: host, port } = await getEffectiveServer();
-  if (!host) return { online: false, ping: -1, error: 'Adresse du serveur non configurée' };
+  const server = await getEffectiveServer();
+  if (!server.ip) return { online: false, ping: -1, error: 'Adresse du serveur non configurée' };
+  const { host, port } = await resolveServer(server.ip, server.port);
   return new Promise((resolve) => {
     const socket = new net.Socket();
     const timeout = 3000;

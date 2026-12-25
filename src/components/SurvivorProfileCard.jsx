@@ -1,8 +1,10 @@
 import React from 'react';
 import { UserCheck, LogIn, LogOut, ShieldCheck, Skull, KeyRound } from 'lucide-react';
+import SkinHead from './SkinHead';
 
 export default function SurvivorProfileCard({
   user,
+  skin = null,
   onLogin,
   onLogout,
   loading,
@@ -55,14 +57,7 @@ export default function SurvivorProfileCard({
             {/* Tête de Skin Minecraft avec cadre post-apo */}
             <div className="relative">
               <div className="w-12 h-12 rounded border-2 border-amber-500/60 overflow-hidden bg-black/60 shadow-[0_0_12px_rgba(245,158,11,0.2)]">
-                <img 
-                  src={`https://mc-heads.net/avatar/${user.username}/100`} 
-                  alt={user.username}
-                  className="w-full h-full object-cover"
-                  onError={(e) => {
-                    e.target.src = 'https://mc-heads.net/avatar/MHF_Steve/100';
-                  }}
-                />
+                <SkinHead skin={skin} username={user.username} />
               </div>
               <div className="absolute -bottom-1 -right-1 w-3.5 h-3.5 bg-emerald-500 rounded-full border-2 border-[#11151c]" title="En ligne"></div>
             </div>
