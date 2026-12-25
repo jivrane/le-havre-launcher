@@ -270,15 +270,15 @@ export default function App() {
       {/* Contenu principal */}
       <div className="flex-1 p-5 overflow-hidden z-20 relative">
         {activeTab === 'console' ? (
-          <div className="grid grid-cols-12 gap-5 h-full">
+          <div className="grid grid-cols-12 grid-rows-[minmax(0,1fr)] gap-5 h-full">
             {/* Colonne gauche (7 cols) : Statut Serveur & Transmissions */}
-            <div className="col-span-7 flex flex-col space-y-4 h-full">
+            <div className="col-span-7 flex flex-col space-y-4 h-full min-h-0">
               <ServerStatusCard 
                 serverStatus={serverStatus}
                 serverInfo={serverInfo}
                 onRefresh={() => refreshServer()} 
               />
-              <div className="flex-1 overflow-hidden">
+              <div className="flex-1 min-h-0 overflow-hidden">
                 <NewsTransmissions news={news} />
               </div>
             </div>

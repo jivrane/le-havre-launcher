@@ -1,8 +1,12 @@
 import React from 'react';
-import { Newspaper, BellRing, Crosshair, Sparkles } from 'lucide-react';
+import { Newspaper, BellRing } from 'lucide-react';
+// Copie embarquée au build, affichée si le news.json en ligne est injoignable
+import embedded from '../../news.json';
 
 // Couleur du badge selon son libellé (news.json ne transporte que le texte)
 const BADGE_COLORS = {
+  'NOUVEAUTÉ': 'bg-emerald-950 text-emerald-400 border-emerald-800',
+  'ÉQUILIBRAGE': 'bg-amber-950 text-amber-400 border-amber-800',
   URGENT: 'bg-red-950 text-red-400 border-red-800',
   DIRECTIVE: 'bg-amber-950 text-amber-400 border-amber-800',
   'SYSTÈME': 'bg-emerald-950 text-emerald-400 border-emerald-800'
@@ -10,34 +14,8 @@ const BADGE_COLORS = {
 const DEFAULT_BADGE_COLOR = 'bg-sky-950 text-sky-400 border-sky-800';
 
 export default function NewsTransmissions({ news: remoteNews }) {
-  const builtInNews = [
-    {
-      id: 1,
-      badge: 'URGENT',
-      badgeColor: 'bg-red-950 text-red-400 border-red-800',
-      title: 'Transmission #104 : Cargaison TACZ reçue',
-      date: '24 NOV 2026',
-      content: 'De nouveaux fusils et accessoires tactiques ont été découverts dans les décombres du secteur portuaire. Pensez à calibrer vos optiques.'
-    },
-    {
-      id: 2,
-      badge: 'DIRECTIVE',
-      badgeColor: 'bg-amber-950 text-amber-400 border-amber-800',
-      title: 'Protocole d\'évacuation des zones contaminées',
-      date: '21 NOV 2026',
-      content: 'Des pics de radiations ont été détectés en périphérie. Munissez-vous impérativement de filtres et de kits médicaux avant toute expédition.'
-    },
-    {
-      id: 3,
-      badge: 'SYSTÈME',
-      badgeColor: 'bg-emerald-950 text-emerald-400 border-emerald-800',
-      title: 'Mise à niveau du SAS de synchronisation',
-      date: '18 NOV 2026',
-      content: 'Le launcher vérifie désormais vos configurations et textures d\'armes sans aucun temps mort. Bon déploiement à tous les survivants.'
-    }
-  ];
-
-  const news = (remoteNews && remoteNews.length > 0 ? remoteNews : builtInNews).map((item) => ({
+  const news = (remoteNews && remoteNews.length > 0 ? remoteNews : embedded.news).map((item, i) => ({
+    id: i + 1,
     ...item,
     badgeColor: item.badgeColor || BADGE_COLORS[(item.badge || '').toUpperCase()] || DEFAULT_BADGE_COLOR
   }));
@@ -47,15 +25,15 @@ export default function NewsTransmissions({ news: remoteNews }) {
       <div className="flex items-center justify-between mb-3 pb-2 border-b border-gray-800/80">
         <span className="font-stencil text-xs text-gray-300 tracking-wider flex items-center space-x-1.5">
           <Newspaper className="w-3.5 h-3.5 text-amber-500" />
-          <span>JOURNAL DU REFUGE // TRANSMISSIONS</span>
+          <span>JOURNAL DU REFUGE // MISES À JOUR</span>
         </span>
         <span className="text-[10px] font-mono-tech text-gray-500 flex items-center">
           <BellRing className="w-3 h-3 text-amber-400 mr-1" />
-          {news.length} FLUX
+          {news.length} NOTES
         </span>
       </div>
 
-      <div className="space-y-3 overflow-y-auto pr-1 flex-1">
+      <div className="space-y-3 overflow-y-auto pr-1 flex-1 min-h-0">
         {news.map((item) => (
           <div 
             key={item.id} 
