@@ -156,9 +156,9 @@
     },
     "joinedPlayers": {
       "value": [
-        "94014b45-a237-3943-a764-fbd48ea59e20",
-        "a324f4eb-9bde-32db-9ac3-3d326088b36b",
-        "d8a1f086-08a4-3690-a4e3-0d0f92c55f13"
+        "49472cd6-caab-4013-8f4c-a7df956cbaf4",
+        "468ce3a9-843b-4d4b-83d4-4b07df342b24",
+        "1de7aa9d-16da-463f-8d34-464cdad26bbb"
       ],
       "comment": "Listing of players that have joined this world.  Players will be given the manual on their first join."
     }

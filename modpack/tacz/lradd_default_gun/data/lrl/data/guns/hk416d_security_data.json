@@ -42,11 +42,11 @@
                                                               },
                                                               {
                                                                   "distance":  60,
-                                                                  "damage":  5
+                                                                  "damage":  6
                                                               },
                                                               {
                                                                   "distance":  "infinite",
-                                                                  "damage":  4
+                                                                  "damage":  6
                                                               }
                                                           ]
                                     },

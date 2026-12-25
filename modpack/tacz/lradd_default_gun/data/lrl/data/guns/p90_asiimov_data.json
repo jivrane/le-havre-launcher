@@ -4,16 +4,16 @@
   "bullet": {
     "life": 0.4,
     "bullet_amount": 1,
-    "damage": 6.2,
+    "damage": 6.5,
     "tracer_count_interval": 0,
     "extra_damage": {
       "armor_ignore": 0.3,
       "head_shot_multiplier": 1.5,
       "damage_adjust": [
-        {"distance": 20, "damage": 6.2},
-        {"distance": 35, "damage": 5.4},
-        {"distance": 55, "damage": 4.4},
-        {"distance": "infinite", "damage": 3.6}
+        {"distance": 20, "damage": 6.5},
+        {"distance": 35, "damage": 6.5},
+        {"distance": 55, "damage": 5.9},
+        {"distance": "infinite", "damage": 5.5}
       ]
     },
     "speed": 200,

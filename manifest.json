@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-25T12:22:41.013Z",
+  "generatedAt": "2026-12-25T12:25:01.163Z",
   "staff": [
     "49472cd6caab40138f4ca7df956cbaf4",
     "468ce3a9843b4d4b83d44b07df342b24",
@@ -835,7 +835,7 @@
     {
       "path": "config/mtsconfig.json",
       "size": 13566,
-      "sha1": "a53465c55cb71c59be025688bf3ea2757c699bc5",
+      "sha1": "5b8e36fb8afa8b06e8cf30e3797ca2683e8c0746",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/mtsconfig.json"
     },
     {
@@ -1259,6 +1259,12 @@
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/overdose_events.js"
     },
     {
+      "path": "kubejs/startup_scripts/roulette_russe.js",
+      "size": 5929,
+      "sha1": "d74c1c054faf2eada697830fd6b4a1f33be0f9aa",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/startup_scripts/roulette_russe.js"
+    },
+    {
       "path": "kubejs/startup_scripts/tab_rename.js",
       "size": 1281,
       "sha1": "c4df7271d30165d4bace8ac85ac4281f62bd8fd1",
@@ -1377,6 +1383,12 @@
       "size": 10846030,
       "sha1": "088d7c7066e0471cb2f538a9cf1c2a5471cca0ad",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260227.jar"
+    },
+    {
+      "path": "mods/CustomPlayerModels-1.20-0.6.28a.jar",
+      "size": 2814362,
+      "sha1": "535f327cfa34ddea18ea2af882f4812607b6c53b",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/CustomPlayerModels-1.20-0.6.28a.jar"
     },
     {
       "path": "mods/daffas_arsenal-3.6.0.jar",
@@ -1842,14 +1854,14 @@
     },
     {
       "path": "tacz/ChaosCraft's Apocalyptic Arsenal/assets/lrtactical/display/melee/fire_axe.json",
-      "size": 1983,
-      "sha1": "49912bfcee567a06ae550523c73ae92c828124df",
+      "size": 1986,
+      "sha1": "297c019603692bb72315fe642f9e4dd722e43f19",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/ChaosCraft's%20Apocalyptic%20Arsenal/assets/lrtactical/display/melee/fire_axe.json"
     },
     {
       "path": "tacz/ChaosCraft's Apocalyptic Arsenal/assets/lrtactical/display/melee/hardened_katana.json",
-      "size": 1324,
-      "sha1": "adf717f143c67a4e24123e47898186ee69b992e7",
+      "size": 1327,
+      "sha1": "871eab5dfd1453b8def1bd8f88441c84a3f07264",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/ChaosCraft's%20Apocalyptic%20Arsenal/assets/lrtactical/display/melee/hardened_katana.json"
     },
     {
@@ -8977,13 +8989,13 @@
     {
       "path": "tacz/daffas/data/daffas_arsenal/data/guns/hk416_data.json",
       "size": 7412,
-      "sha1": "8ea9df10f2a62cad6b0b5a78e9eb83ebca61d770",
+      "sha1": "09b2d60ef5e494ad7a929aa5ce51eead2610d648",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/daffas/data/daffas_arsenal/data/guns/hk416_data.json"
     },
     {
       "path": "tacz/daffas/data/daffas_arsenal/data/guns/hk416_sup_data.json",
       "size": 7412,
-      "sha1": "8ea9df10f2a62cad6b0b5a78e9eb83ebca61d770",
+      "sha1": "09b2d60ef5e494ad7a929aa5ce51eead2610d648",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/daffas/data/daffas_arsenal/data/guns/hk416_sup_data.json"
     },
     {
@@ -18648,20 +18660,20 @@
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/attachments/grip_bipod_data.json",
-      "size": 168,
-      "sha1": "8ef93838cb9f2c7922412c65161886e95fb3a082",
+      "size": 708,
+      "sha1": "843524b377826407abf297ce089946c8b15f12ef",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/attachments/grip_bipod_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/attachments/grip_cqr_g2_data.json",
-      "size": 168,
-      "sha1": "42e74e2523464a033b4b896ef20886da81be033c",
+      "size": 708,
+      "sha1": "315202103ac813279b1f35c03f896d471f7c15bf",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/attachments/grip_cqr_g2_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/attachments/grip_minivert_data.json",
-      "size": 168,
-      "sha1": "4a3eb9e5263102a350c50cab526e184fc6668c3f",
+      "size": 707,
+      "sha1": "fa81305ba910212eb8edaa79280b024537a9ef97",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/attachments/grip_minivert_data.json"
     },
     {
@@ -18678,56 +18690,56 @@
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/attachments/muzzle_191em_data.json",
-      "size": 205,
-      "sha1": "db6d5a028550ea23580fbdb59069fcb0cc8d1cd8",
+      "size": 751,
+      "sha1": "8e42c1ebfb0e48f2cd19218bd30a4d26c120fe83",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/attachments/muzzle_191em_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/attachments/muzzle_mk47_data.json",
-      "size": 206,
-      "sha1": "4374b041434c801aca78d70d086528db5c603aa7",
+      "size": 751,
+      "sha1": "8e42c1ebfb0e48f2cd19218bd30a4d26c120fe83",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/attachments/muzzle_mk47_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/attachments/muzzle_s_c784_data.json",
-      "size": 288,
-      "sha1": "9a19cf0aa711747457e97aa5c30ba32195ee8939",
+      "size": 830,
+      "sha1": "7ea3976888a3b75bb9a326cef4959c5ed645cee1",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/attachments/muzzle_s_c784_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/attachments/nsic_sight_data.json",
-      "size": 335,
-      "sha1": "effc5e25a626b5bd65ec2a40e408234d1368865f",
+      "size": 194,
+      "sha1": "cb3210df192c728146919105ad03ea4326cb33a3",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/attachments/nsic_sight_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/attachments/scope_holosun_data.json",
-      "size": 139,
-      "sha1": "af2f15a680ee5d981dd69573cfd804d3dea0c591",
+      "size": 186,
+      "sha1": "83f62f429a8fc52b96539d1d251641a844449a84",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/attachments/scope_holosun_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/attachments/scope_re_data.json",
-      "size": 312,
-      "sha1": "4a55695e3952f79ad140221bf2cf287ce026db15",
+      "size": 182,
+      "sha1": "56c57da41632ad4d6ea62f43e91fc3bd5d068c8a",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/attachments/scope_re_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/attachments/scope_strikefire2_data.json",
-      "size": 150,
-      "sha1": "5d59366b8ac5230219c77733d1374746ecb5537b",
+      "size": 194,
+      "sha1": "cb3210df192c728146919105ad03ea4326cb33a3",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/attachments/scope_strikefire2_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/attachments/sight_holosun_reddot_data.json",
-      "size": 150,
-      "sha1": "4fd0e472669612b4f21266835f16ee9657abe996",
+      "size": 194,
+      "sha1": "cb3210df192c728146919105ad03ea4326cb33a3",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/attachments/sight_holosun_reddot_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lradd/data/attachments/sight_romeo1_data.json",
-      "size": 150,
-      "sha1": "1ffc6fda658807b8bef23d8c7bfb65361cbffe76",
+      "size": 194,
+      "sha1": "cb3210df192c728146919105ad03ea4326cb33a3",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lradd/data/attachments/sight_romeo1_data.json"
     },
     {
@@ -19759,19 +19771,19 @@
     {
       "path": "tacz/lradd_default_gun/data/lrl/data/guns/hk416d_blackice_data.json",
       "size": 7412,
-      "sha1": "8ea9df10f2a62cad6b0b5a78e9eb83ebca61d770",
+      "sha1": "09b2d60ef5e494ad7a929aa5ce51eead2610d648",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lrl/data/guns/hk416d_blackice_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lrl/data/guns/hk416d_ocean_data.json",
       "size": 7412,
-      "sha1": "8ea9df10f2a62cad6b0b5a78e9eb83ebca61d770",
+      "sha1": "09b2d60ef5e494ad7a929aa5ce51eead2610d648",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lrl/data/guns/hk416d_ocean_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lrl/data/guns/hk416d_security_data.json",
       "size": 7412,
-      "sha1": "8ea9df10f2a62cad6b0b5a78e9eb83ebca61d770",
+      "sha1": "09b2d60ef5e494ad7a929aa5ce51eead2610d648",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lrl/data/guns/hk416d_security_data.json"
     },
     {
@@ -19861,19 +19873,19 @@
     {
       "path": "tacz/lradd_default_gun/data/lrl/data/guns/p90_asiimov_data.json",
       "size": 2182,
-      "sha1": "1fe6b35d5778ce8d0c356b5e4731b5603b493812",
+      "sha1": "deb801cacf1a7dbbf0050619f9e3f294f0ba7179",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lrl/data/guns/p90_asiimov_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lrl/data/guns/p90_cold_blooded_data.json",
       "size": 2182,
-      "sha1": "1fe6b35d5778ce8d0c356b5e4731b5603b493812",
+      "sha1": "deb801cacf1a7dbbf0050619f9e3f294f0ba7179",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lrl/data/guns/p90_cold_blooded_data.json"
     },
     {
       "path": "tacz/lradd_default_gun/data/lrl/data/guns/p90_industries_data.json",
       "size": 2182,
-      "sha1": "1fe6b35d5778ce8d0c356b5e4731b5603b493812",
+      "sha1": "deb801cacf1a7dbbf0050619f9e3f294f0ba7179",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lrl/data/guns/p90_industries_data.json"
     },
     {
@@ -19951,7 +19963,7 @@
     {
       "path": "tacz/lradd_default_gun/data/lrl/data/guns/vector45_silverpurple_data.json",
       "size": 1870,
-      "sha1": "358270aebc1073a05557a764660ae43d03fb7647",
+      "sha1": "d12e90e1818cd6762fd9628ec68439ae7b53fab5",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/lradd_default_gun/data/lrl/data/guns/vector45_silverpurple_data.json"
     },
     {
@@ -44485,7 +44497,7 @@
     {
       "path": "tacz/tacz_default_gun/data/tacz/data/guns/hk416d_data.json",
       "size": 7412,
-      "sha1": "8ea9df10f2a62cad6b0b5a78e9eb83ebca61d770",
+      "sha1": "09b2d60ef5e494ad7a929aa5ce51eead2610d648",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/tacz/tacz_default_gun/data/tacz/data/guns/hk416d_data.json"
     },
     {

@@ -4,7 +4,7 @@
   "state_machine": "lrtactical:default_melee_state_machine",
   "texture": "lrtactical:melee/fire_axe_uv",
   "slot_texture": "lrtactical:melee/slot/fire_axe_slot",
-  "display": {
+  "transforms": {
     "thirdperson_righthand": {
       "rotation": [
         -12.15,
