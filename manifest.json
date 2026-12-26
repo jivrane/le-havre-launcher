@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-26T12:37:28.867Z",
+  "generatedAt": "2026-12-26T13:04:07.672Z",
   "staff": [
     "49472cd6caab40138f4ca7df956cbaf4",
     "468ce3a9843b4d4b83d44b07df342b24",
@@ -1536,8 +1536,8 @@
     },
     {
       "path": "mods/lehavre-1.0.0.jar",
-      "size": 1738730,
-      "sha1": "b64e37ebaf772fdd67f70e17283ea99fa94dea11",
+      "size": 1805851,
+      "sha1": "c989a727da75d65494fc72f0215d97de266952a2",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {
