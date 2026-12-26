@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-26T13:13:16.907Z",
+  "generatedAt": "2026-12-26T13:29:36.665Z",
   "staff": [
     "49472cd6caab40138f4ca7df956cbaf4",
     "468ce3a9843b4d4b83d44b07df342b24",
@@ -750,8 +750,8 @@
     },
     {
       "path": "config/lehavre/minage.json",
-      "size": 8114,
-      "sha1": "8f3526fdf079330f38fcd21f346440e5798efc18",
+      "size": 9756,
+      "sha1": "aefbfa743e5db5064431139a3521b70046af10ba",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/minage.json"
     },
     {
@@ -1536,8 +1536,8 @@
     },
     {
       "path": "mods/lehavre-1.0.0.jar",
-      "size": 1910056,
-      "sha1": "4ea64abb4b26fe5eee218c4ae5fcbe46284000ac",
+      "size": 1952948,
+      "sha1": "240269146d9ce84e91ec3ba5be6f89adf86d1dcb",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {

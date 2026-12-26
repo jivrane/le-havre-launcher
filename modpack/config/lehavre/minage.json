@@ -197,6 +197,71 @@
       ]
     },
     {
+      "label": "§dAllium",
+      "outil": "main",
+      "blocks": ["minecraft:allium"],
+      "tags": [],
+      "hits": 1,
+      "xp": 0,
+      "replaceWith": "minecraft:air",
+      "respawnChance": 0.015,
+      "drops": [
+        { "id": "minecraft:allium", "chance": 1.0, "min": 1, "max": 2 }
+      ]
+    },
+    {
+      "label": "§fMuguet",
+      "outil": "main",
+      "blocks": ["minecraft:lily_of_the_valley"],
+      "tags": [],
+      "hits": 1,
+      "xp": 0,
+      "replaceWith": "minecraft:air",
+      "respawnChance": 0.015,
+      "drops": [
+        { "id": "minecraft:lily_of_the_valley", "chance": 1.0, "min": 1, "max": 2 }
+      ]
+    },
+    {
+      "label": "§bHoustonie bleue",
+      "outil": "main",
+      "blocks": ["minecraft:azure_bluet"],
+      "tags": [],
+      "hits": 1,
+      "xp": 0,
+      "replaceWith": "minecraft:air",
+      "respawnChance": 0.015,
+      "drops": [
+        { "id": "minecraft:azure_bluet", "chance": 1.0, "min": 1, "max": 2 }
+      ]
+    },
+    {
+      "label": "§cChampignon rouge",
+      "outil": "main",
+      "blocks": ["minecraft:red_mushroom"],
+      "tags": [],
+      "hits": 1,
+      "xp": 0,
+      "replaceWith": "minecraft:air",
+      "respawnChance": 0.01,
+      "drops": [
+        { "id": "minecraft:red_mushroom", "chance": 1.0, "min": 1, "max": 1 }
+      ]
+    },
+    {
+      "label": "§2Lianes",
+      "outil": "cisailles",
+      "blocks": ["minecraft:vine"],
+      "tags": [],
+      "hits": 2,
+      "xp": 0,
+      "replaceWith": "garder",
+      "respawnChance": 0.01,
+      "drops": [
+        { "id": "minecraft:vine", "chance": 1.0, "min": 1, "max": 2 }
+      ]
+    },
+    {
       "label": "§aHerbes Sauvages",
       "outil": "cisailles",
       "blocks": ["minecraft:grass", "minecraft:fern"],
