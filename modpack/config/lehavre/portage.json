@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "prendreSecondes": 1.5,
+  "debattreSecondes": 4.0,
+  "ralentissement": 0.35,
+  "distance": 2.5
+}

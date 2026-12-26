@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-25T12:25:01.163Z",
+  "generatedAt": "2026-12-26T12:37:28.867Z",
   "staff": [
     "49472cd6caab40138f4ca7df956cbaf4",
     "468ce3a9843b4d4b83d44b07df342b24",
@@ -761,6 +761,12 @@
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/overdose.json"
     },
     {
+      "path": "config/lehavre/portage.json",
+      "size": 120,
+      "sha1": "42cd44195b1d17d6fcee25c7b8d4f8d0a8a25d85",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/portage.json"
+    },
+    {
       "path": "config/lehavre/recolte_naturelle.json",
       "size": 3,
       "sha1": "cd0d4cc32346750408f7d4f5e78ec9a6e5b79a0d",
@@ -1437,54 +1443,6 @@
       "size": 676887,
       "sha1": "55c8a7db3b4ddd28485c4d2bab7381a756b771c6",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/entity_texture_features_forge_1.20.1-6.2.9.jar"
-    },
-    {
-      "path": "mods/EternalZ-Core-Items-V1.jar",
-      "size": 45616,
-      "sha1": "b0708c59aaebddf040ffc8ffe5694a23218bfd89",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/EternalZ-Core-Items-V1.jar"
-    },
-    {
-      "path": "mods/eternalzchestregenclient-1.0.0.jar",
-      "size": 63576,
-      "sha1": "c11446981ae1aed8b779772acafa74d58d68d3f4",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/eternalzchestregenclient-1.0.0.jar"
-    },
-    {
-      "path": "mods/eternalzdisplays-0.1.0-forge-1.20.1.jar",
-      "size": 388250,
-      "sha1": "eabbdd45bb874fa5f1043a08aae41eec1619c8a1",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/eternalzdisplays-0.1.0-forge-1.20.1.jar"
-    },
-    {
-      "path": "mods/eternalzlargages-0.1.0-forge-1.20.1.jar",
-      "size": 193779,
-      "sha1": "eaf16ec26ee97d4edb2eb0897fc4e22faa91f777",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/eternalzlargages-0.1.0-forge-1.20.1.jar"
-    },
-    {
-      "path": "mods/EternalZMinimap-1.1.0.jar",
-      "size": 6749153,
-      "sha1": "a97702218c7b5f3753602de77dbf4feb2cc754b7",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/EternalZMinimap-1.1.0.jar"
-    },
-    {
-      "path": "mods/EternalZUI-0.3.5.jar",
-      "size": 2670683,
-      "sha1": "eacc5d776f8b4830d18a7bd7f2c8b3bd8bbbda5c",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/EternalZUI-0.3.5.jar"
-    },
-    {
-      "path": "mods/eternalz_incursions-0.1.0-forge-1.20.1.jar",
-      "size": 5577572,
-      "sha1": "40ec3e8e4da7cfa4717be96eb0fa3d9db2fa7484",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/eternalz_incursions-0.1.0-forge-1.20.1.jar"
-    },
-    {
-      "path": "mods/eternalz_radiation-1.0.0-forge-1.20.1.jar",
-      "size": 152763,
-      "sha1": "5cf8b045d70d78e37e78da773f757c8d6db70d95",
-      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/eternalz_radiation-1.0.0-forge-1.20.1.jar"
     },
     {
       "path": "mods/FarmersDelight-1.20.1-1.3.2.jar",
