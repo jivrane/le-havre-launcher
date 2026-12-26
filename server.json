@@ -1,6 +1,6 @@
 {
   "_aide": "Adresse officielle du serveur pour tous les joueurs (ping du launcher et connexion directe si autoConnect). Les joueurs ne peuvent pas la modifier ; un membre du staff peut la remplacer sur son PC dans CONFIG. Publier avec scripts/sync-and-push.bat.",
-  "ip": "",
+  "ip": "scooter-cola.tun.ply.gg",
   "port": 25565,
   "autoConnect": false
 }
