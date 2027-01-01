@@ -10,6 +10,7 @@ import { synchronizeGameFiles, isStaffMember } from './syncManager.js';
 import { launchMinecraft } from './gameLauncher.js';
 import { getQuickSkin } from './quickSkin.js';
 import { pingServer } from './serverPing.js';
+import { readKeybinds, writeKeybind } from './keybinds.js';
 import { copyScreenshot, listScreenshots, readScreenshot, screenshotsDir } from './screenshots.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -360,6 +361,26 @@ ipcMain.on('open-game-dir', () => {
     fs.mkdirSync(settings.gameDir, { recursive: true });
   }
   shell.openPath(settings.gameDir);
+});
+
+// IPC : guide du Fanal tel qu'installé avec le modpack (null = copie embarquée du launcher)
+ipcMain.handle('guide-get', () => {
+  try {
+    const file = path.join(loadSettings().gameDir, 'config', 'lehavre', 'fanal_guide.json');
+    const sheets = JSON.parse(fs.readFileSync(file, 'utf-8'))
+      .filter((s) => typeof s?.titre === 'string' && typeof s?.texte === 'string')
+      .map(({ titre, texte }) => ({ titre, texte }));
+    return sheets.length > 0 ? sheets : null;
+  } catch {
+    return null;
+  }
+});
+
+// IPC : touches du jeu (options.txt). Jeu ouvert : refusé, il réécrirait le fichier en se fermant.
+ipcMain.handle('keys-get', () => readKeybinds(loadSettings().gameDir));
+ipcMain.handle('keys-set', (_event, id, key) => {
+  if (gameRunning || launchInProgress) throw new Error('Jeu en cours');
+  return writeKeybind(loadSettings().gameDir, id, key);
 });
 
 // IPC : captures d'écran du jeu (F2)

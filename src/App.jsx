@@ -8,6 +8,7 @@ import LaunchDeck, { LaunchProgress } from './components/LaunchDeck';
 import NewsTransmissions from './components/NewsTransmissions';
 import GuidePanel from './components/GuidePanel';
 import GalleryPanel from './components/GalleryPanel';
+import KeysPanel from './components/KeysPanel';
 import MenuDrawer from './components/MenuDrawer';
 import SettingsModal from './components/SettingsModal';
 
@@ -20,7 +21,7 @@ export default function App() {
   const [isLaunching, setIsLaunching] = useState(false);
   const [syncProgress, setSyncProgress] = useState(null);
   const [gameRunning, setGameRunning] = useState(false);
-  const [page, setPage] = useState('home'); // 'home' | 'news' | 'gallery' | 'guide'
+  const [page, setPage] = useState('home'); // 'home' | 'keys' | 'news' | 'gallery' | 'guide'
   const [showMenu, setShowMenu] = useState(false);
   const [news, setNews] = useState(null); // null = transmissions intégrées
   const [updateStatus, setUpdateStatus] = useState({ state: 'idle' });
@@ -274,6 +275,7 @@ export default function App() {
             />
           </div>
         )}
+        {page === 'keys' && <KeysPanel locked={isLaunching || gameRunning} />}
         {page === 'news' && <NewsTransmissions news={news} />}
         {page === 'gallery' && <GalleryPanel />}
         {page === 'guide' && <GuidePanel />}

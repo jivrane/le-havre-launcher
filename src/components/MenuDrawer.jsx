@@ -1,12 +1,13 @@
 import React, { useEffect } from 'react';
-import { Camera, Crosshair, MessageSquare, Newspaper, Settings, X } from 'lucide-react';
+import { Camera, Keyboard, MessageSquare, Newspaper, Pickaxe, Settings, X } from 'lucide-react';
 // Version changée par scripts/publier-launcher.mjs avant chaque build : toujours celle installée
 import { version } from '../../package.json';
 
 const PAGES = [
+  ['keys', 'Touches', Keyboard],
   ['news', 'Nouveautés', Newspaper],
   ['gallery', 'Captures', Camera],
-  ['guide', 'Guide des armes', Crosshair]
+  ['guide', 'Guide de survie', Pickaxe]
 ];
 
 // Tout ce qui n'est pas indispensable pour jouer. `children` : profil et mémoire.

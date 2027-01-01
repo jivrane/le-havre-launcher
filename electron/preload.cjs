@@ -19,6 +19,13 @@ contextBridge.exposeInMainWorld('electronAPI', {
   openGameDir: () => ipcRenderer.send('open-game-dir'),
   openCrashReport: () => ipcRenderer.invoke('open-crash-report'),
 
+  // Guide du Fanal
+  getGuide: () => ipcRenderer.invoke('guide-get'),
+
+  // Touches du jeu
+  getKeybinds: () => ipcRenderer.invoke('keys-get'),
+  setKeybind: (id, key) => ipcRenderer.invoke('keys-set', id, key),
+
   // Captures d'écran
   getScreenshots: () => ipcRenderer.invoke('screenshots-list'),
   readScreenshot: (name) => ipcRenderer.invoke('screenshot-read', name),
