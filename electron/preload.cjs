@@ -19,6 +19,12 @@ contextBridge.exposeInMainWorld('electronAPI', {
   openGameDir: () => ipcRenderer.send('open-game-dir'),
   openCrashReport: () => ipcRenderer.invoke('open-crash-report'),
 
+  // Captures d'écran
+  getScreenshots: () => ipcRenderer.invoke('screenshots-list'),
+  readScreenshot: (name) => ipcRenderer.invoke('screenshot-read', name),
+  copyScreenshot: (name) => ipcRenderer.invoke('screenshot-copy', name),
+  openScreenshotsDir: () => ipcRenderer.send('open-screenshots-dir'),
+
   // Mise à jour automatique du launcher
   getUpdateStatus: () => ipcRenderer.invoke('update-get-status'),
   installUpdate: () => ipcRenderer.invoke('update-install'),

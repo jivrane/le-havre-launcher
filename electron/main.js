@@ -9,6 +9,8 @@ import { Auth } from 'msmc';
 import { synchronizeGameFiles, isStaffMember } from './syncManager.js';
 import { launchMinecraft } from './gameLauncher.js';
 import { getQuickSkin } from './quickSkin.js';
+import { pingServer } from './serverPing.js';
+import { copyScreenshot, listScreenshots, readScreenshot, screenshotsDir } from './screenshots.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -214,7 +216,7 @@ function createWindow() {
     minWidth: 980,
     minHeight: 620,
     frame: false, // Fenêtre personnalisée borderless
-    backgroundColor: '#0b0d10',
+    backgroundColor: '#0a1c1f',
     title: 'LE HAVRE — Launcher Officiel',
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),
@@ -360,6 +362,16 @@ ipcMain.on('open-game-dir', () => {
   shell.openPath(settings.gameDir);
 });
 
+// IPC : captures d'écran du jeu (F2)
+ipcMain.handle('screenshots-list', () => listScreenshots(loadSettings().gameDir));
+ipcMain.handle('screenshot-read', (_event, name) => readScreenshot(loadSettings().gameDir, name));
+ipcMain.handle('screenshot-copy', (_event, name) => copyScreenshot(loadSettings().gameDir, name));
+ipcMain.on('open-screenshots-dir', () => {
+  const dir = screenshotsDir(loadSettings().gameDir);
+  fs.mkdirSync(dir, { recursive: true });
+  shell.openPath(dir);
+});
+
 // IPC : rapport du dernier crash (chemin connu du seul processus principal)
 ipcMain.handle('open-crash-report', async () => {
   const target = lastCrashReport && fs.existsSync(lastCrashReport)
@@ -476,38 +488,7 @@ ipcMain.handle('server-ping', async () => {
   const server = await getEffectiveServer();
   if (!server.ip) return { online: false, ping: -1, error: 'Adresse du serveur non configurée' };
   const { host, port } = await resolveServer(server.ip, server.port);
-  return new Promise((resolve) => {
-    const socket = new net.Socket();
-    const timeout = 3000;
-    let resolved = false;
-
-    socket.setTimeout(timeout);
-
-    const startTime = Date.now();
-
-    socket.connect(port || 25565, host || '127.0.0.1', () => {
-      const ping = Date.now() - startTime;
-      resolved = true;
-      socket.destroy();
-      resolve({ online: true, ping, players: { online: 0, max: 50 }, motd: 'Serveur Le Havre - Post-Apocalypse' });
-    });
-
-    socket.on('error', () => {
-      if (!resolved) {
-        resolved = true;
-        socket.destroy();
-        resolve({ online: false, ping: -1, error: 'Serveur hors-ligne' });
-      }
-    });
-
-    socket.on('timeout', () => {
-      if (!resolved) {
-        resolved = true;
-        socket.destroy();
-        resolve({ online: false, ping: -1, error: 'Délai d\'attente dépassé' });
-      }
-    });
-  });
+  return pingServer(host, port);
 });
 
 // IPC : Lancement du jeu et Synchronisation des fichiers
