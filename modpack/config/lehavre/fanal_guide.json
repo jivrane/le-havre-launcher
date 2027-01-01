@@ -1,0 +1,10 @@
+[
+  { "titre": "Premiers pas", "texte": "Cette tablette suit votre état, sert de boussole et garde vos notes.\n\nDans l'inventaire, elle s'ouvre avec la touche I (réglable dans les options).\n\nLes notes sont enregistrées dans l'appareil. Si vous le perdez, celui qui le ramasse les lira." },
+  { "titre": "Messages", "texte": "Canal public : tous ceux qui portent un Fanal le lisent.\n\nConversation privée : choisissez une personne dans la liste, vous seuls lisez les messages.\n\nVous pouvez écrire à une personne absente : elle verra le message en rallumant son Fanal.\n\nVotre nom RP est affiché. Pour le choisir : /rename rp <nom>." },
+  { "titre": "Récolte", "texte": "Les minerais se récoltent au clic droit avec une pioche, en plusieurs coups. Un point épuisé finit par se régénérer.\n\nSable et argile : pelle. Herbes et toiles d'araignée : cisailles." },
+  { "titre": "Bois", "texte": "Sans hache, un tronc est incassable.\n\nClic droit avec une hache sur un arbre naturel : vous prélevez des bûches et l'écorce repousse avec le temps." },
+  { "titre": "Toxicité", "texte": "Chaque soin peut augmenter la toxicité. Elle baisse seule avec le temps : espacez les prises.\n\nÀ 100, c'est l'overdose. La naloxone la stoppe et retire la moitié de la toxicité, mais immobilise le patient 2 min 30." },
+  { "titre": "Blessures", "texte": "Aucun soin ne retire un effet négatif : il faut attendre qu'il se dissipe.\n\nLes séquelles sont listées dans l'application Santé. Un médecin peut vous aider." },
+  { "titre": "Métal", "texte": "L'acier se coule uniquement à la fonderie.\n\nLes armures se fabriquent à la table de création d'armure, réservée aux armuriers." },
+  { "titre": "Portage", "texte": "Accroupi, à main nue, clic droit sur un joueur pour le charger sur l'épaule.\n\nAccroupi + clic droit pour le reposer." }
+]

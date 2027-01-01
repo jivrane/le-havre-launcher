@@ -159,7 +159,7 @@
 	#Spawning options for minecraft:drowned
 	[minecraft.drowned]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -324,7 +324,7 @@
 	#Spawning options for minecraft:husk
 	[minecraft.husk]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -830,7 +830,7 @@
 	#Spawning options for minecraft:zombie
 	[minecraft.zombie]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -852,7 +852,7 @@
 	#Spawning options for minecraft:zombie_villager
 	[minecraft.zombie_villager]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -980,7 +980,7 @@
 	#Spawning options for zombie_extreme:infected
 	[zombie_extreme.infected]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -991,7 +991,7 @@
 	#Spawning options for zombie_extreme:runner
 	[zombie_extreme.runner]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1002,7 +1002,7 @@
 	#Spawning options for zombie_extreme:infected_police
 	[zombie_extreme.infected_police]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1013,7 +1013,7 @@
 	#Spawning options for zombie_extreme:infected_hazmat
 	[zombie_extreme.infected_hazmat]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1024,7 +1024,7 @@
 	#Spawning options for zombie_extreme:infected_military
 	[zombie_extreme.infected_military]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1035,7 +1035,7 @@
 	#Spawning options for zombie_extreme:infected_juggernaut
 	[zombie_extreme.infected_juggernaut]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1046,7 +1046,7 @@
 	#Spawning options for zombie_extreme:boomer
 	[zombie_extreme.boomer]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1057,7 +1057,7 @@
 	#Spawning options for zombie_extreme:crawler
 	[zombie_extreme.crawler]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1068,7 +1068,7 @@
 	#Spawning options for zombie_extreme:demolisher
 	[zombie_extreme.demolisher]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1079,7 +1079,7 @@
 	#Spawning options for zombie_extreme:ram
 	[zombie_extreme.ram]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1090,7 +1090,7 @@
 	#Spawning options for zombie_extreme:chainsaw
 	[zombie_extreme.chainsaw]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1101,7 +1101,7 @@
 	#Spawning options for zombie_extreme:explosive_infected
 	[zombie_extreme.explosive_infected]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1112,7 +1112,7 @@
 	#Spawning options for zombie_extreme:night_hunter
 	[zombie_extreme.night_hunter]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1123,7 +1123,7 @@
 	#Spawning options for zombie_extreme:rat_king
 	[zombie_extreme.rat_king]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1134,7 +1134,7 @@
 	#Spawning options for zombie_extreme:clicker
 	[zombie_extreme.clicker]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1145,7 +1145,7 @@
 	#Spawning options for zombie_extreme:inflated
 	[zombie_extreme.inflated]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1156,7 +1156,7 @@
 	#Spawning options for zombie_extreme:faceless
 	[zombie_extreme.faceless]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1167,7 +1167,7 @@
 	#Spawning options for zombie_extreme:goon
 	[zombie_extreme.goon]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1178,7 +1178,7 @@
 	#Spawning options for zombie_extreme:revived
 	[zombie_extreme.revived]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1189,7 +1189,7 @@
 	#Spawning options for zombie_extreme:divided
 	[zombie_extreme.divided]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1200,7 +1200,7 @@
 	#Spawning options for zombie_extreme:devestated
 	[zombie_extreme.devestated]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1222,7 +1222,7 @@
 	#Spawning options for zombie_extreme:zero_patient
 	[zombie_extreme.zero_patient]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1233,7 +1233,7 @@
 	#Spawning options for zombie_extreme:fetus
 	[zombie_extreme.fetus]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1537,7 +1537,7 @@
 	#Spawning options for eggszombies:firefighter_zombie
 	[eggszombies.firefighter_zombie]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1548,7 +1548,7 @@
 	#Spawning options for eggszombies:hazmat_zombie
 	[eggszombies.hazmat_zombie]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1559,7 +1559,7 @@
 	#Spawning options for eggszombies:military_zombie
 	[eggszombies.military_zombie]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1570,7 +1570,7 @@
 	#Spawning options for eggszombies:riot_zombie
 	[eggszombies.riot_zombie]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1581,7 +1581,7 @@
 	#Spawning options for eggszombies:bulldog_zombie
 	[eggszombies.bulldog_zombie]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1592,7 +1592,7 @@
 	#Spawning options for eggszombies:crawler_zombie
 	[eggszombies.crawler_zombie]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1603,7 +1603,7 @@
 	#Spawning options for eggszombies:flayed_zombie
 	[eggszombies.flayed_zombie]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1614,7 +1614,7 @@
 	#Spawning options for eggszombies:puker_zombie
 	[eggszombies.puker_zombie]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?
@@ -1625,7 +1625,7 @@
 	#Spawning options for eggszombies:rusher_zombie
 	[eggszombies.rusher_zombie]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
 		allowSpawners = true
 		#Should spawn eggs be able to spawn the entity?

@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2026-12-26T19:38:33.506Z",
+  "generatedAt": "2027-01-01T15:49:21.525Z",
   "staff": [
     "49472cd6caab40138f4ca7df956cbaf4",
     "468ce3a9843b4d4b83d44b07df342b24",
@@ -108,8 +108,8 @@
     },
     {
       "path": "config/badmobs-common.toml",
-      "size": 106716,
-      "sha1": "2b644fc3d104f645195488a73a25879eda26899a",
+      "size": 106752,
+      "sha1": "bcb974e1c0d854228f9ccbe31b7c5162e27ee72f",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/badmobs-common.toml"
     },
     {
@@ -737,6 +737,12 @@
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/bucheronnage.json"
     },
     {
+      "path": "config/lehavre/fanal_guide.json",
+      "size": 1865,
+      "sha1": "ac7cec434a7e4f9430b7226b215228479f051bc0",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/fanal_guide.json"
+    },
+    {
       "path": "config/lehavre/fonderie.json",
       "size": 18140,
       "sha1": "d985c21835650ec4c4e0ca554ed76f6880f672e6",
@@ -759,6 +765,12 @@
       "size": 13447,
       "sha1": "b77da390b8c457d4e79826b54ec02c0ea2c1a732",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/overdose.json"
+    },
+    {
+      "path": "config/lehavre/poisons.json",
+      "size": 8028,
+      "sha1": "883f7f0d78a7dd992e81a0dbe0c0ac3afb12897b",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/lehavre/poisons.json"
     },
     {
       "path": "config/lehavre/portage.json",
@@ -1025,6 +1037,168 @@
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/customnpcs/pack.mcmeta"
     },
     {
+      "path": "kubejs/assets/eggszombies/textures/entity/bulldog/bulldog_zombie.png",
+      "size": 103849,
+      "sha1": "1f074a5a62825e3b5b5d165c6995b8f0174b7537",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/bulldog/bulldog_zombie.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/crawler/crawler_zombie.png",
+      "size": 53424,
+      "sha1": "f0badfef8219c049267a5def9dd93d7f542662fc",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/crawler/crawler_zombie.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/crawler/crawler_zombie_1.png",
+      "size": 50212,
+      "sha1": "35d736dd99434eee955c3515e37771b57ca3a00c",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/crawler/crawler_zombie_1.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/crawler/crawler_zombie_2.png",
+      "size": 50665,
+      "sha1": "5f77f8511c23515b4720b8e0be23b13e3e39c118",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/crawler/crawler_zombie_2.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/crawler/crawler_zombie_3.png",
+      "size": 53477,
+      "sha1": "b752c79908c7955b2c2544d830f0ecd9da2a7a83",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/crawler/crawler_zombie_3.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/crawler/crawler_zombie_4.png",
+      "size": 51854,
+      "sha1": "cfa23ec830a51d16ea5311d4c504f5e4a6343c72",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/crawler/crawler_zombie_4.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/firefighter_zombie/firefighter_zombie.png",
+      "size": 83431,
+      "sha1": "d2109da62a98016532553a50d14141f410ea62ab",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/firefighter_zombie/firefighter_zombie.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/firefighter_zombie/firefighter_zombie_1.png",
+      "size": 82884,
+      "sha1": "7258cc823341371fef19f0b4b14120b8a54e7031",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/firefighter_zombie/firefighter_zombie_1.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/firefighter_zombie/firefighter_zombie_2.png",
+      "size": 84379,
+      "sha1": "08a170f0bd00363c3fb86eb5bcc31f7e60f3ccdd",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/firefighter_zombie/firefighter_zombie_2.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/flayed/flayed_zombie.png",
+      "size": 55489,
+      "sha1": "00acc9bcd996659e39f1e6f09f79922ca8c2a191",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/flayed/flayed_zombie.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/flayed/flayed_zombie_1.png",
+      "size": 48773,
+      "sha1": "aeb462e61fa6077bcce8dc7df5588fe3277a9b4b",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/flayed/flayed_zombie_1.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/flayed/flayed_zombie_2.png",
+      "size": 58778,
+      "sha1": "1396d232de6195bafb6c33f5d281052e80ae9e06",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/flayed/flayed_zombie_2.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/hazmat_zombie/hazmat_zombie.png",
+      "size": 91268,
+      "sha1": "6df5294eb3c811e0c9a6d7432f0c819f137fe5dd",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/hazmat_zombie/hazmat_zombie.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/hazmat_zombie/hazmat_zombie_1.png",
+      "size": 91017,
+      "sha1": "ea4a6e0c0fa58b50c99eab201cf9887620a45350",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/hazmat_zombie/hazmat_zombie_1.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/hazmat_zombie/hazmat_zombie_2.png",
+      "size": 91180,
+      "sha1": "96e960582045b22d1a78cf70a6d9d5655f3dc6b4",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/hazmat_zombie/hazmat_zombie_2.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/military_zombie/military_zombie.png",
+      "size": 75881,
+      "sha1": "294cf210a76aebcf7a6e18915a94c64852ecc979",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/military_zombie/military_zombie.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/military_zombie/military_zombie_1.png",
+      "size": 73044,
+      "sha1": "a88729ad6f4681ece205e3ee9a5af3bcbfe7f316",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/military_zombie/military_zombie_1.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/military_zombie/military_zombie_2.png",
+      "size": 73106,
+      "sha1": "8dff801445f1d436b48a83cc364a4d1e3dff3144",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/military_zombie/military_zombie_2.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/puker/puker_zombie.png",
+      "size": 89442,
+      "sha1": "366ff7deee35084d2df0418740b061096ab208ce",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/puker/puker_zombie.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/puker/puker_zombie_1.png",
+      "size": 82652,
+      "sha1": "4a02f6c1da8b95185e17a269b2566b7aa51b1794",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/puker/puker_zombie_1.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/puker/puker_zombie_2.png",
+      "size": 83858,
+      "sha1": "7ae881ea7b61b9ffa9843f9c90cd96981ba931bb",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/puker/puker_zombie_2.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/riot_zombie/riot_zombie.png",
+      "size": 86224,
+      "sha1": "a5abff3b75ea3160e36e14f89c6155556e154141",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/riot_zombie/riot_zombie.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/riot_zombie/riot_zombie_1.png",
+      "size": 85864,
+      "sha1": "6ac56c48c84b097d9ec002f853cf166ac41b0c15",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/riot_zombie/riot_zombie_1.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/riot_zombie/riot_zombie_2.png",
+      "size": 85817,
+      "sha1": "39420eed4eb121000d285456aa7e477d8d777c98",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/riot_zombie/riot_zombie_2.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/rusher/rusher_zombie.png",
+      "size": 76898,
+      "sha1": "b06c09613e08c82322c4cc0808d1c2d85fbcae32",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/rusher/rusher_zombie.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/rusher/rusher_zombie_1.png",
+      "size": 73015,
+      "sha1": "fb01ac6bf27d6b0cd3e56b0f8f076e0e13f83c69",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/rusher/rusher_zombie_1.png"
+    },
+    {
+      "path": "kubejs/assets/eggszombies/textures/entity/rusher/rusher_zombie_2.png",
+      "size": 71299,
+      "sha1": "c671d604e1301c9093b8c2d2acc42f8cb553b47f",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/eggszombies/textures/entity/rusher/rusher_zombie_2.png"
+    },
+    {
       "path": "kubejs/assets/lehavre/font/consolab.ttf",
       "size": 391756,
       "sha1": "3339b90308996c977a9751be34a07db2da099e78",
@@ -1095,6 +1269,414 @@
       "size": 856,
       "sha1": "fa11d4171587cd437a4842c53623f3fdf824cd0a",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/lehavre/textures/gui/slot_socket.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/drowned.png",
+      "size": 63162,
+      "sha1": "20fe1fffa65c2eacd205688a413ef54ecd8decda",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/drowned.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/drowned2.png",
+      "size": 64994,
+      "sha1": "a8063a377bdffc1f33c3fe9e5148cf6952f0ff5a",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/drowned2.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/drowned3.png",
+      "size": 67386,
+      "sha1": "9c6fc4bea20097184947a59216e8ac25a629d030",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/drowned3.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/drowned_outer_layer.png",
+      "size": 10209,
+      "sha1": "56aae96aaaf6ef1423096a0b30e06d417d9562c2",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/drowned_outer_layer.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/husk.png",
+      "size": 59491,
+      "sha1": "ee1e06e814172fb9b0f6c7726c86ef3797a24de6",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/husk.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/husk2.png",
+      "size": 65554,
+      "sha1": "644122f8f48d6f70208f5bd4b02d77df7454df93",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/husk2.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/husk3.png",
+      "size": 62013,
+      "sha1": "f03a2689dd3938195991d04100d8264e9458bd27",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/husk3.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/zombie.png",
+      "size": 67510,
+      "sha1": "fec38c37d7dda344037a5f46dcca8ec32699d65b",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/zombie.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/zombie2.png",
+      "size": 61709,
+      "sha1": "905e8577cbca650f822e33db992cb4a8e530b8e1",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/zombie2.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/zombie3.png",
+      "size": 66668,
+      "sha1": "04dd0441bfa91a427b9ecb78077ff56534fc0775",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/zombie3.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/zombie4.png",
+      "size": 66045,
+      "sha1": "50aa98a5987869cf754f9f863698eeb0bd1c973e",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/zombie4.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/zombie5.png",
+      "size": 66675,
+      "sha1": "8d556bdffe21e190f99c3ef509ae89f76f61ab96",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/zombie5.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/zombie6.png",
+      "size": 63127,
+      "sha1": "15cfee9ef3c894ab02b18b2947c378d2da8555ae",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/zombie6.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/zombie7.png",
+      "size": 66874,
+      "sha1": "3ad9f048de8189b281c9dd26692484ba81800e0f",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/zombie7.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie/zombie8.png",
+      "size": 65775,
+      "sha1": "f1dbd3a7deee99972e0247b666b8e7027bce8c51",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie/zombie8.png"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/zombie_villager/zombie_villager.png",
+      "size": 54131,
+      "sha1": "41b448d08587571c97e2c57fc5e4f2335d023c9d",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/minecraft/textures/entity/zombie_villager/zombie_villager.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/chainsaw.png",
+      "size": 176598,
+      "sha1": "43b7b26edf324d3818308de15066ec54bbe81987",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/chainsaw.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/chainsaw2.png",
+      "size": 173526,
+      "sha1": "a490bdd7d47c02ce2d7c001fad25da6569471979",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/chainsaw2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/clicker.png",
+      "size": 133416,
+      "sha1": "290b7108fa2a36c2f400130dd6c791b57361fe4c",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/clicker.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/clicker2.png",
+      "size": 129870,
+      "sha1": "9c92896648296c35e8bcddf45df7d95d5d33930f",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/clicker2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/crawler.png",
+      "size": 45504,
+      "sha1": "bc564fe8225fca4d9ce6033bd1d9b2cbf34bbc46",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/crawler.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/crawler2.png",
+      "size": 44148,
+      "sha1": "20b1d9c951fac6cddb1144bf80aa2f606ad603b1",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/crawler2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/demolisher.png",
+      "size": 322127,
+      "sha1": "cd4d48414c419950f1013e85b18d9924122ad454",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/demolisher.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/demolisher2.png",
+      "size": 333784,
+      "sha1": "10827fa2956b4b2444983f48c972e4f893f7a138",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/demolisher2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/devastated.png",
+      "size": 40287,
+      "sha1": "734187018f70fc67717bf124c3b36dd5285232a1",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/devastated.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/devastated2.png",
+      "size": 40315,
+      "sha1": "4c476dd3f163951e95552d26b84d1aa686c82cef",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/devastated2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/divided.png",
+      "size": 154542,
+      "sha1": "4f42061259a67f53ca1d17120fd26e8502ebcfaf",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/divided.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/divided2.png",
+      "size": 150403,
+      "sha1": "8ab7b01278b2bd81da0a2bd7369ea9789fe8a71f",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/divided2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/explosive_infected.png",
+      "size": 141043,
+      "sha1": "a4f61d6c3356b2056b2d2d66e949052428153a74",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/explosive_infected.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/explosive_infected2.png",
+      "size": 141261,
+      "sha1": "5a66b60359c27c5b35281b73a3e8dba52a38d9ef",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/explosive_infected2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/faceless.png",
+      "size": 133224,
+      "sha1": "e351155b95e1ce653508d2e7945510e9ccc5362e",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/faceless.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/faceless2.png",
+      "size": 129515,
+      "sha1": "e00aef29674ce8035923b10c9a49bc45681406a5",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/faceless2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/fatinfected.png",
+      "size": 93837,
+      "sha1": "283b8639d1a270cea6baed8ce9bd90fb7f297fd6",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/fatinfected.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/fatinfected2.png",
+      "size": 94555,
+      "sha1": "8d7bf2a51085653707ac16dd586bb7ca99b8e0e6",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/fatinfected2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/fetus.png",
+      "size": 213518,
+      "sha1": "6a9ca7b4bd644828d248e54763aaf1c5d0e30e19",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/fetus.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/fetus2.png",
+      "size": 206877,
+      "sha1": "1fafd1d4ed41597ee58e491c986e497df81b01d8",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/fetus2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/goon.png",
+      "size": 129596,
+      "sha1": "7c080bf1b5bbaa44676ad6844928eb049079ec76",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/goon.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/goon2.png",
+      "size": 137858,
+      "sha1": "632e767b8c5ae0857cda262cab01b57768c31b8e",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/goon2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infected.png",
+      "size": 67510,
+      "sha1": "fec38c37d7dda344037a5f46dcca8ec32699d65b",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infected.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infected2.png",
+      "size": 61709,
+      "sha1": "905e8577cbca650f822e33db992cb4a8e530b8e1",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infected2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infected3.png",
+      "size": 66668,
+      "sha1": "04dd0441bfa91a427b9ecb78077ff56534fc0775",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infected3.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infected4.png",
+      "size": 66045,
+      "sha1": "50aa98a5987869cf754f9f863698eeb0bd1c973e",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infected4.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infected5.png",
+      "size": 66675,
+      "sha1": "8d556bdffe21e190f99c3ef509ae89f76f61ab96",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infected5.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infected6.png",
+      "size": 63127,
+      "sha1": "15cfee9ef3c894ab02b18b2947c378d2da8555ae",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infected6.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infected7.png",
+      "size": 66874,
+      "sha1": "3ad9f048de8189b281c9dd26692484ba81800e0f",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infected7.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infected8.png",
+      "size": 65775,
+      "sha1": "f1dbd3a7deee99972e0247b666b8e7027bce8c51",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infected8.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infectedhazmat.png",
+      "size": 215536,
+      "sha1": "717b6742e51dddc57c8832e185d81eded1cac36f",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infectedhazmat.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infectedhazmat2.png",
+      "size": 226920,
+      "sha1": "0b004afe5fa2819a32fd5e8c98b54143466fad25",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infectedhazmat2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infectedmilitary.png",
+      "size": 190404,
+      "sha1": "dea03dc702862adceab1814ed7a17f06187492ff",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infectedmilitary.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infectedmilitary2.png",
+      "size": 189582,
+      "sha1": "3b4d38213dd315658e57528b576914d0278e6205",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infectedmilitary2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infected_police.png",
+      "size": 119305,
+      "sha1": "3be1fd373f515f2983d55ada505166f82c537a9a",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infected_police.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infected_police2.png",
+      "size": 119311,
+      "sha1": "5494b836d5196185757ec2075318b25ced5fd143",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infected_police2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infected_runner.png",
+      "size": 68403,
+      "sha1": "496f2a26fc7b10d48fcdcbd46d6591af4a727656",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infected_runner.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/infected_runner2.png",
+      "size": 62741,
+      "sha1": "956fb515fc8d0eafac38f5e9b41fd3e2a7047e93",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/infected_runner2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/inflated.png",
+      "size": 192295,
+      "sha1": "e093ee4517d6300afd0851720cd35a8388db5a3d",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/inflated.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/inflated2.png",
+      "size": 188945,
+      "sha1": "062f1b8bde8f5eead429b783df7e3c2653def4c7",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/inflated2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/juggernautinfected.png",
+      "size": 235421,
+      "sha1": "013054b7497f1031fa86ecdf35e0bee49259d606",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/juggernautinfected.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/juggernautinfected2.png",
+      "size": 236417,
+      "sha1": "338fb3c1ae1c75519c6cf3030a78eac26cfaeec3",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/juggernautinfected2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/nighthunter.png",
+      "size": 107901,
+      "sha1": "1e9fca1d316ee1bc87b4e9bd190f88aba54f004f",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/nighthunter.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/nighthunter2.png",
+      "size": 106359,
+      "sha1": "16e1ef7d6e6964ddb83c80d0df155f5666f8efa4",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/nighthunter2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/ram.png",
+      "size": 155298,
+      "sha1": "5c5ccb057ba0f323c1ab7d39595ad41ff7ef3f7a",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/ram.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/ram2.png",
+      "size": 155106,
+      "sha1": "43532313777fb2b506e8e81d9b19c1be0dc5fee4",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/ram2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/ratking.png",
+      "size": 321066,
+      "sha1": "24cca4875cd1840ae31d3917176c0fa0646e0060",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/ratking.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/ratking2.png",
+      "size": 354949,
+      "sha1": "54f8d2be948525b247080b94a0f587b243410bf6",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/ratking2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/revived.png",
+      "size": 132260,
+      "sha1": "40087b032218f80f30acbb0f79838b21114b8663",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/revived.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/revived2.png",
+      "size": 132651,
+      "sha1": "c36791010cc32b4a8fddb74f64a644eceab31880",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/revived2.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/zeropatient.png",
+      "size": 253936,
+      "sha1": "18ba78e099585b53cec07b49bd9c419a6295147e",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/zeropatient.png"
+    },
+    {
+      "path": "kubejs/assets/zombie_extreme/textures/entities/zeropatient2.png",
+      "size": 248435,
+      "sha1": "9eef3d8b3244c71875f42cbadafa7520ef07efd2",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/kubejs/assets/zombie_extreme/textures/entities/zeropatient2.png"
     },
     {
       "path": "kubejs/config/common.properties",
@@ -1536,8 +2118,8 @@
     },
     {
       "path": "mods/lehavre-1.0.0.jar",
-      "size": 2058947,
-      "sha1": "026c04e8722e1d2f216bba1316bacbc90123bf7d",
+      "size": 5227558,
+      "sha1": "d6b264eb0f4e2c89d95eb5a27f8f2b11ac5ad046",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {

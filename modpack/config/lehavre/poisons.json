@@ -1,0 +1,141 @@
+{
+  "enabled": true,
+  "doseMax": 3,
+  "bonusDegatsParDose": 0.5,
+  "coupsParLame": 3,
+  "diagnosticPalier": 3,
+  "bloquerRegeneration": true,
+  "armes": ["lrtactical:melee"],
+  "exclus": [],
+  "recettes": [
+    { "objet": "lehavre:poison_belladone", "costs": [
+      { "id": "minecraft:allium", "count": 6, "name": "Allium" },
+      { "id": "minecraft:red_mushroom", "count": 2, "name": "Champignon rouge" },
+      { "id": "zombie_extreme:vodka", "count": 1, "name": "Alcool distillé" },
+      { "id": "minecraft:glass_bottle", "count": 1, "name": "Fiole en verre" }
+    ] },
+    { "objet": "lehavre:poison_curare", "costs": [
+      { "id": "minecraft:vine", "count": 8, "name": "Lianes" },
+      { "id": "minecraft:lily_of_the_valley", "count": 4, "name": "Muguet" },
+      { "id": "medicalmod:clean_water", "count": 1, "name": "Eau distillée" },
+      { "id": "minecraft:glass_bottle", "count": 1, "name": "Fiole en verre" }
+    ] },
+    { "objet": "lehavre:poison_cigue", "costs": [
+      { "id": "minecraft:azure_bluet", "count": 8, "name": "Houstonie bleue" },
+      { "id": "minecraft:lily_of_the_valley", "count": 4, "name": "Muguet" },
+      { "id": "minecraft:paper", "count": 2, "name": "Papier filtre" },
+      { "id": "medicalmod:clean_water", "count": 2, "name": "Eau distillée" },
+      { "id": "minecraft:glass_bottle", "count": 1, "name": "Fiole en verre" }
+    ] },
+    { "objet": "lehavre:poison_arsenic", "costs": [
+      { "id": "minecraft:raw_copper", "count": 8, "name": "Cuivre brut" },
+      { "id": "survival_instinct:sulfur", "count": 6, "name": "Soufre brut" },
+      { "id": "minecraft:charcoal", "count": 4, "name": "Charbon actif" },
+      { "id": "zombie_extreme:acid_bottle", "count": 1, "name": "Acide de synthèse" },
+      { "id": "minecraft:glass_bottle", "count": 1, "name": "Fiole en verre" }
+    ] },
+    { "objet": "lehavre:poison_cyanure", "costs": [
+      { "id": "minecraft:apple", "count": 12, "name": "Pommes (pépins)" },
+      { "id": "zombie_extreme:acid_bottle", "count": 2, "name": "Acide de synthèse" },
+      { "id": "zombie_extreme:vodka", "count": 2, "name": "Alcool distillé" },
+      { "id": "zombie_extreme:filter", "count": 1, "name": "Cartouche filtrante" },
+      { "id": "minecraft:glass_bottle", "count": 1, "name": "Fiole en verre" }
+    ] },
+    { "objet": "lehavre:contrepoison_belladone", "costs": [
+      { "id": "minecraft:allium", "count": 2, "name": "Allium" },
+      { "id": "minecraft:charcoal", "count": 4, "name": "Charbon actif" },
+      { "id": "minecraft:honey_bottle", "count": 1, "name": "Fiole de miel" },
+      { "id": "medicalmod:clean_water", "count": 1, "name": "Eau distillée" },
+      { "id": "minecraft:glass_bottle", "count": 1, "name": "Fiole en verre" }
+    ] },
+    { "objet": "lehavre:contrepoison_curare", "costs": [
+      { "id": "minecraft:lily_of_the_valley", "count": 2, "name": "Muguet" },
+      { "id": "minecraft:charcoal", "count": 4, "name": "Charbon actif" },
+      { "id": "minecraft:sugar", "count": 2, "name": "Sucre" },
+      { "id": "medicalmod:clean_water", "count": 1, "name": "Eau distillée" },
+      { "id": "minecraft:glass_bottle", "count": 1, "name": "Fiole en verre" }
+    ] },
+    { "objet": "lehavre:contrepoison_cigue", "costs": [
+      { "id": "minecraft:azure_bluet", "count": 2, "name": "Houstonie bleue" },
+      { "id": "minecraft:charcoal", "count": 6, "name": "Charbon actif" },
+      { "id": "minecraft:honey_bottle", "count": 2, "name": "Fiole de miel" },
+      { "id": "medicalmod:clean_water", "count": 1, "name": "Eau distillée" },
+      { "id": "minecraft:glass_bottle", "count": 1, "name": "Fiole en verre" }
+    ] },
+    { "objet": "lehavre:contrepoison_arsenic", "costs": [
+      { "id": "survival_instinct:sulfur", "count": 2, "name": "Soufre brut" },
+      { "id": "minecraft:charcoal", "count": 8, "name": "Charbon actif" },
+      { "id": "minecraft:clay_ball", "count": 4, "name": "Argile" },
+      { "id": "medicalmod:clean_water", "count": 2, "name": "Eau distillée" },
+      { "id": "minecraft:glass_bottle", "count": 1, "name": "Fiole en verre" }
+    ] },
+    { "objet": "lehavre:contrepoison_cyanure", "costs": [
+      { "id": "minecraft:charcoal", "count": 8, "name": "Charbon actif" },
+      { "id": "zombie_extreme:acid_bottle", "count": 1, "name": "Acide de synthèse" },
+      { "id": "zombie_extreme:filter", "count": 1, "name": "Cartouche filtrante" },
+      { "id": "medicalmod:clean_water", "count": 2, "name": "Eau distillée" },
+      { "id": "medicalmod:syringe", "count": 1, "name": "Seringue" }
+    ] }
+  ],
+  "poisons": {
+    "belladone": {
+      "nom": "Extrait de belladone",
+      "couleur": "§5",
+      "desc": "Délire, vertiges et perte de la vue. Non mortel.",
+      "mortel": false,
+      "incubation": 45,
+      "phases": [
+        { "duree": 60, "message": "§7§oVotre bouche est sèche et la lumière vous fait mal aux yeux...", "effets": ["minecraft:nausea 0"] },
+        { "duree": 120, "message": "§5§oTout devient flou. Vous entendez des voix qui n'existent pas.", "effets": ["minecraft:nausea 0", "minecraft:blindness 0", "minecraft:slowness 0"] },
+        { "duree": 60, "message": "§7§oLe délire retombe peu à peu, vous êtes épuisé.", "effets": ["minecraft:weakness 0"] }
+      ]
+    },
+    "curare": {
+      "nom": "Curare",
+      "couleur": "§6",
+      "desc": "Paralysie rapide des muscles. Non mortel.",
+      "mortel": false,
+      "incubation": 5,
+      "phases": [
+        { "duree": 20, "message": "§7§oVos jambes s'engourdissent...", "effets": ["minecraft:slowness 1", "minecraft:weakness 0"] },
+        { "duree": 40, "message": "§6§oVos muscles ne répondent presque plus !", "effets": ["minecraft:slowness 5", "minecraft:weakness 3", "minecraft:mining_fatigue 2"] },
+        { "duree": 30, "message": "§7§oLes sensations reviennent lentement dans vos membres.", "effets": ["minecraft:slowness 1", "minecraft:weakness 0"] }
+      ]
+    },
+    "cigue": {
+      "nom": "Extrait de ciguë",
+      "couleur": "§2",
+      "desc": "Paralysie progressive jusqu'à l'étouffement. Mortel.",
+      "mortel": true,
+      "incubation": 60,
+      "phases": [
+        { "duree": 60, "message": "§7§oVos pieds sont lourds et froids...", "effets": ["minecraft:slowness 0"] },
+        { "duree": 90, "message": "§2§oLe froid remonte dans vos jambes, vous titubez.", "effets": ["minecraft:slowness 2", "minecraft:mining_fatigue 1"] },
+        { "duree": 120, "message": "§4§oVotre poitrine se bloque, vous étouffez !", "effets": ["minecraft:slowness 4", "minecraft:mining_fatigue 2", "minecraft:weakness 2"], "degats": 1, "intervalle": 4 }
+      ]
+    },
+    "arsenic": {
+      "nom": "Arsenic",
+      "couleur": "§f",
+      "desc": "Agit lentement et passe pour une maladie. Mortel.",
+      "mortel": true,
+      "incubation": 180,
+      "phases": [
+        { "duree": 120, "message": "§7§oVous avez mal au ventre. Quelque chose que vous avez mangé ?", "effets": ["minecraft:hunger 1", "minecraft:nausea 0"] },
+        { "duree": 180, "message": "§6§oLes crampes empirent, vous êtes brûlant de fièvre.", "effets": ["minecraft:hunger 1", "minecraft:weakness 0"], "degats": 1, "intervalle": 12 },
+        { "duree": 180, "message": "§4§oVos organes lâchent les uns après les autres...", "effets": ["minecraft:hunger 2", "minecraft:weakness 1", "minecraft:slowness 1", "minecraft:nausea 0"], "degats": 2, "intervalle": 8 }
+      ]
+    },
+    "cyanure": {
+      "nom": "Cyanure",
+      "couleur": "§b",
+      "desc": "Foudroyant : l'antidote doit être pris tout de suite. Mortel.",
+      "mortel": true,
+      "incubation": 8,
+      "phases": [
+        { "duree": 10, "message": "§7§oUn goût d'amande amère... votre tête tourne.", "effets": ["minecraft:nausea 0", "minecraft:weakness 1"] },
+        { "duree": 40, "message": "§4§oVous n'arrivez plus à respirer !", "effets": ["minecraft:slowness 3", "minecraft:blindness 0", "minecraft:weakness 2"], "degats": 2, "intervalle": 3 }
+      ]
+    }
+  }
+}
