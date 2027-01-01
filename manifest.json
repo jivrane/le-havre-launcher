@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2027-01-01T19:27:06.129Z",
+  "generatedAt": "2027-01-01T21:02:09.690Z",
   "staff": [
     "49472cd6caab40138f4ca7df956cbaf4",
     "468ce3a9843b4d4b83d44b07df342b24",
@@ -1869,6 +1869,12 @@
       "size": 83885823,
       "sha1": "1ac6f734ca821508816c77736e15f6190c710a6b",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/AmbientSounds_FORGE_v6.1.6_mc1.20.1.jar"
+    },
+    {
+      "path": "mods/ParCool-1.20.1-3.4.3.3.jar",
+      "size": 1154052,
+      "sha1": "55f8b8a9fd9e23cd0dccff56461a8ae88464caed",
+      "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/ParCool-1.20.1-3.4.3.3.jar"
     },
     {
       "path": "mods/apocalypsefood-1.0.jar",
