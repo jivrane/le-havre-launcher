@@ -107,7 +107,11 @@
 .key[aria-pressed='true'] { background: var(--amber); color: var(--abyss); }
 .key:disabled { opacity: .6; }
 .key-row .icon-btn:disabled { visibility: hidden; }
-.keys-message { position: sticky; top: -36px; z-index: 1; min-height: 34px; padding: 6px 0; background: var(--panel); color: var(--amber); font-size: 15px; font-weight: 600; }
+.keys-bar { position: sticky; top: -36px; z-index: 1; display: flex; align-items: center; gap: 20px; margin-top: 12px; padding: 10px 0; background: var(--panel); }
+.keys-bar p { color: var(--amber); font-size: 15px; font-weight: 600; line-height: 1.3; }
+.keys-search { flex: none; width: 320px; display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 12px; border-radius: 6px; border: 1px solid #47696a; background: var(--abyss); color: var(--mute); }
+.keys-search input { flex: 1; min-width: 0; outline: none; color: var(--ink); user-select: text; }
+.keys-search:focus-within { border-color: var(--amber); }
 
 /* Captures */
 .gallery-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }

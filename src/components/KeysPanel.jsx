@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from 'react';
-import { X } from 'lucide-react';
-import { KEY_GROUPS, UNBOUND, keyFromCode, keyFromMouse, keyLabel } from '../data/keys';
+import { Search, X } from 'lucide-react';
+import { groupsFor, UNBOUND, keyFromCode, keyFromMouse, keyLabel } from '../data/keys';
 
-const ACTIONS = KEY_GROUPS.flatMap(([, actions]) => actions);
+// Recherche sans tenir compte des accents ni des majuscules
+const plain = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 // `locked` : le jeu tourne ou se lance. Il réécrirait options.txt en se fermant.
 export default function KeysPanel({ locked }) {
@@ -10,6 +11,7 @@ export default function KeysPanel({ locked }) {
   const [layout, setLayout] = useState(null);
   const [capturing, setCapturing] = useState(null); // identifiant de l'action en attente d'une touche
   const [message, setMessage] = useState('');
+  const [query, setQuery] = useState('');
 
   // Relues au retour sur le launcher : elles ont pu être changées en jeu
   useEffect(() => {
@@ -27,12 +29,20 @@ export default function KeysPanel({ locked }) {
   }, [locked]);
 
   const valueOf = ([id, , fallback]) => binds[id] || fallback;
-  const visible = (action) => Boolean(valueOf(action));
+  const groups = binds ? groupsFor(binds) : [];
+  const actions = groups.flatMap(([, list]) => list);
+
+  // On cherche une action (« viser »), un groupe (« carte ») ou une touche (« V »)
+  const search = plain(query.trim());
+  const matches = (title, action) => !search
+    || (search.length > 1 && (plain(title).includes(search) || plain(action[1]).includes(search)))
+    || plain(keyLabel(valueOf(action), layout)) === search;
+  const shown = groups.map(([title, list]) => [title, list.filter((a) => matches(title, a))]).filter(([, list]) => list.length > 0);
 
   const assign = async (id, key) => {
     setCapturing(null);
-    const name = ACTIONS.find((a) => a[0] === id)[1];
-    const others = key === UNBOUND ? [] : ACTIONS.filter((a) => a[0] !== id && visible(a) && valueOf(a) === key).map((a) => a[1]);
+    const name = actions.find((a) => a[0] === id)[1];
+    const others = key === UNBOUND ? [] : actions.filter((a) => a[0] !== id && valueOf(a) === key).map((a) => a[1]);
     try {
       const updated = window.electronAPI ? await window.electronAPI.setKeybind(id, key) : { ...binds, [id]: key };
       setBinds(updated);
@@ -76,7 +86,7 @@ export default function KeysPanel({ locked }) {
     };
   }, [capturing, binds, layout]);
 
-  const hasModKeys = binds && ACTIONS.some((a) => !a[2] && binds[a[0]]);
+  const hasUnknownDefaults = actions.some((a) => !valueOf(a));
 
   return (
     <section className="guide">
@@ -86,13 +96,21 @@ export default function KeysPanel({ locked }) {
           ? 'Ferme Minecraft pour changer tes touches ici.'
           : 'Clique sur une touche, puis appuie sur la nouvelle. Échap pour annuler.'}
       </p>
-      <p className="keys-message" role="status">{message}</p>
+      <div className="keys-bar">
+        <label className="keys-search">
+          <Search size={17} />
+          <input id="keys-search" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Chercher une action ou une touche" aria-label="Chercher une action ou une touche" />
+        </label>
+        <p role="status">{message}</p>
+      </div>
 
-      {binds && KEY_GROUPS.filter(([, actions]) => actions.some(visible)).map(([title, actions]) => (
+      {binds && shown.length === 0 && <p className="guide-intro">Aucune touche ne correspond.</p>}
+
+      {shown.map(([title, list]) => (
         <div key={title}>
           <h2>{title}</h2>
           <div className="keys">
-            {actions.filter(visible).map((action) => {
+            {list.map((action) => {
               const [id, name] = action;
               const value = valueOf(action);
               return (
@@ -124,8 +142,8 @@ export default function KeysPanel({ locked }) {
         </div>
       ))}
 
-      {binds && !hasModKeys && (
-        <p className="guide-intro">Lance le jeu une première fois pour régler aussi les armes, la tablette et le chat vocal.</p>
+      {hasUnknownDefaults && (
+        <p className="guide-intro">« Par défaut » : la touche prévue par le mod. Elle s'affichera ici après un premier lancement du jeu.</p>
       )}
     </section>
   );

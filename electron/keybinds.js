@@ -29,7 +29,7 @@ export function readKeybinds(gameDir) {
 }
 
 export function writeKeybind(gameDir, id, key) {
-  if (typeof id !== 'string' || !/^key\.[\w.]+$/.test(id)) throw new Error('Action inconnue');
+  if (typeof id !== 'string' || /[:\r\n]/.test(id)) throw new Error('Action inconnue');
   if (typeof key !== 'string' || !/^key\.(keyboard|mouse)\.[a-z0-9.]+$/.test(key)) throw new Error('Touche inconnue');
 
   const current = readOptions(gameDir);
@@ -40,7 +40,8 @@ export function writeKeybind(gameDir, id, key) {
   const prefix = `key_${id}:`;
   const index = lines.findIndex((l) => l.startsWith(prefix));
   if (index >= 0) lines[index] = prefix + key;
-  else lines.push(prefix + key);
+  else if (/^(key|keybind|iris)\.[\w.]+$/.test(id)) lines.push(prefix + key);
+  else throw new Error('Action inconnue'); // un nom libre de mod doit déjà exister dans le fichier
 
   // Écriture à côté puis remplacement : une coupure ne laisse jamais un fichier à moitié écrit
   fs.mkdirSync(gameDir, { recursive: true });
