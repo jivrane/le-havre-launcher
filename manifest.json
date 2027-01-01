@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "forgeVersion": "47.4.28",
   "minecraftVersion": "1.20.1",
-  "generatedAt": "2027-01-01T15:49:21.525Z",
+  "generatedAt": "2027-01-01T19:27:06.129Z",
   "staff": [
     "49472cd6caab40138f4ca7df956cbaf4",
     "468ce3a9843b4d4b83d44b07df342b24",
@@ -840,8 +840,8 @@
     },
     {
       "path": "config/medicalmod-common.toml",
-      "size": 1815,
-      "sha1": "b40d074363b3605091f5ff96717c557a852d69bb",
+      "size": 1816,
+      "sha1": "d3f64ca749363c7a7b7cef575626a1131e643365",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/config/medicalmod-common.toml"
     },
     {
@@ -2118,8 +2118,8 @@
     },
     {
       "path": "mods/lehavre-1.0.0.jar",
-      "size": 5227558,
-      "sha1": "d6b264eb0f4e2c89d95eb5a27f8f2b11ac5ad046",
+      "size": 5228819,
+      "sha1": "c1e8d15ce4320964f5b063d014ff24d7a15501f4",
       "url": "https://raw.githubusercontent.com/jivrane/le-havre-launcher/main/modpack/mods/lehavre-1.0.0.jar"
     },
     {
